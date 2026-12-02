@@ -362,12 +362,13 @@
         <img src="./office.png" alt="핑구 비서실 일러스트" />
       </div>
       <div class="hero-info">
-        <div class="badge">🌸 2026.12.01 (화) · 핑구 비서실</div>
+        <div class="badge">🌸 2026.12.02 (수) · 핑구 비서실</div>
         <h1>어서 오세요, 핑구 작업실 💕</h1>
         <p class="hero-desc">
-          모바일에서 시키신 쇼츠 대본·소스 링크·오늘 챙길 일들을 PC에서 바로 꺼내 쓰실 수 있게 정리해 뒀어요!
+          오늘은 <strong>핑티비 한국예능 2편</strong>이 새로 들어왔어요. 원본 영상 링크·구간·자막 대본까지 그대로 복사해서 편집만 하면 됩니다!
         </p>
         <div class="status-pills">
+          <div class="pill">📺 핑티비 한국예능<strong>2편 준비 완료</strong></div>
           <div class="pill">🎬 뉴코크 쇼츠<strong>올인원 완성</strong></div>
           <div class="pill">🧵 10시 스레드<strong>임시저장 1건</strong></div>
           <div class="pill">👕 코이리스 후기<strong>오늘 17:00 마감</strong></div>
@@ -378,13 +379,295 @@
 
     <!-- Tabs -->
     <nav class="tabs">
-      <button class="tab-btn active" onclick="openTab('shorts', this)">🎬 유튜브 쇼츠 작업실</button>
+      <button class="tab-btn active" onclick="openTab('pingtv', this)">📺 핑티비 (한국예능 2편)</button>
+      <button class="tab-btn" onclick="openTab('shorts', this)">🎬 유튜브 쇼츠 작업실</button>
       <button class="tab-btn" onclick="openTab('today', this)">⏰ 오늘 할 일 &amp; 설문</button>
       <button class="tab-btn" onclick="openTab('side', this)">🧵 스레드 · 부업 현황</button>
     </nav>
 
+    <!-- Panel 0: 핑티비 (한국예능) -->
+    <section id="pingtv" class="panel active">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">📺 핑티비 1편 · 내려오면 실격인데 / 바지부터 내려갔다 ㅋㅋ</div>
+            <div class="card-sub">SBS 런닝맨 공식 채널 · 조회수 1,055만 · 원본 2:40 중 <strong>1:21~2:19 (58초)</strong> · 원음+자막 구조</div>
+          </div>
+          <button class="copy-btn" onclick="copyText('sub-1')">자막 대본 전체 복사</button>
+        </div>
+
+        <div class="grid-2">
+          <div class="copy-box">
+            <div class="copy-label">
+              <span>📌 영상 상단 2줄 &amp; 업로드 제목 (동일)</span>
+              <button class="copy-btn" onclick="copyValue('내려오면 실격인데 바지부터 내려갔다 ㅋㅋ')">복사</button>
+            </div>
+            <div><strong>1줄(노랑):</strong> 내려오면 실격인데<br /><strong>2줄(빨강):</strong> 바지부터 내려갔다 ㅋㅋ</div>
+          </div>
+
+          <div class="copy-box">
+            <div class="copy-label">
+              <span>🔗 원본 영상 (클릭하면 1:21부터 재생)</span>
+              <button class="copy-btn" onclick="copyValue('https://www.youtube.com/watch?v=uontAonT3VQ')">URL 복사</button>
+            </div>
+            <div style="font-size:13px;">https://www.youtube.com/watch?v=uontAonT3VQ<br />
+              <a class="link-btn" style="margin-top:8px;" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=81s" target="_blank">1:21부터 바로 보기 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">
+            <span>😆 왜 웃긴지 (기획 의도)</span>
+          </div>
+          <div style="font-size:13.5px;">
+            철봉에 한 번 매달리면 <strong>내려오는 순간 실격</strong>이라는 규칙. 유재석은 끝까지 버티는데, 멤버들이 다리를 잡아당기는 순간 <strong>바지가 먼저 내려가고</strong> 촬영장이 뒤집힙니다.
+            마지막엔 이광수가 그 큰 키 그대로 <strong>수직 낙하</strong>, 유재석은 광수 머리를 밟고 이동 ㅋㅋ 규칙 · 몸개그 · 배신이 3초 안에 다 터지는 장면이라 첫 컷부터 비명으로 시작합니다.
+          </div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">
+            <span>📝 유튜브 설명란</span>
+            <button class="copy-btn" onclick="copyText('desc-1')">복사</button>
+          </div>
+          <div id="desc-1">철봉에 매달리면 내려오는 순간 실격인 게임. 그런데 유재석 바지가 먼저 내려갔습니다 ㅋㅋ 이광수는 수직으로 물에 빠지고, 유재석은 광수 머리를 밟고 건너갑니다. (SBS 런닝맨 2013.12.08 방송)
+#런닝맨 #유재석 #이광수 #철봉 #예능레전드 #웃긴영상 #shorts</div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">
+            <span>🏷️ 태그 (쉼표 구분)</span>
+            <button class="copy-btn" onclick="copyValue('런닝맨, 유재석, 이광수, 철봉, 예능레전드, 웃긴영상, 한국예능, 쇼츠, 핑티비')">복사</button>
+          </div>
+          <div>런닝맨, 유재석, 이광수, 철봉, 예능레전드, 웃긴영상, 한국예능, 쇼츠, 핑티비</div>
+        </div>
+
+        <div id="sub-1" style="display:none;">안 돼! 안 돼! 형 빨리 내려와요!
+바지 입혀!
+아 이거 어떡해!
+아니 이거 어떡하냐! 형.</div>
+
+        <h3 style="font-size:15px; font-weight:800; margin:18px 0 12px;">🎞️ 컷 구성표 (원본 타임 → 쇼츠 타임)</h3>
+        <div class="cut-list">
+          <div class="cut-item">
+            <div class="cut-time">컷 1<br />1:21 → 0:00<br />~0:17</div>
+            <div>
+              <div class="cut-tts">"안 돼! 안 돼! 형 빨리 내려와요!"</div>
+              <div class="cut-meta">화면: 철봉에 매달린 유재석, 아래에서 멤버들이 다리 붙잡고 비명 · BGM 0% (원음 그대로)</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=81s" target="_blank">1:21 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 2<br />1:38 → 0:17<br />~0:25</div>
+            <div>
+              <div class="cut-tts">"바지 입혀!" / "아 이거 어떡해!"</div>
+              <div class="cut-meta">화면: 유재석 바지가 내려가는 순간, 스태프까지 난리 · 여기서 웃음 1차 폭발</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=98s" target="_blank">1:38 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 3<br />1:46 → 0:25<br />~0:33</div>
+            <div>
+              <div class="cut-tts">"아니 이거 어떡하냐! 형."</div>
+              <div class="cut-meta">화면: 한 손으로 철봉 버티며 당황한 유재석 클로즈업</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=106s" target="_blank">1:46 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 4<br />1:54 → 0:33<br />~0:49</div>
+            <div>
+              <div class="cut-tts">(자막 없음 · 웃음소리)</div>
+              <div class="cut-meta">화면: 멤버들 폭소 + 유재석 매달려 버티는 리액션 · 길면 0:45에서 잘라도 OK</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=114s" target="_blank">1:54 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 5<br />2:10 → 0:49<br />~0:55</div>
+            <div>
+              <div class="cut-tts">(자막 없음 · 물소리)</div>
+              <div class="cut-meta">화면: 이광수 수직 낙하 + 물기둥 · 여기가 두 번째 킬포인트</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=130s" target="_blank">2:10 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 6<br />2:16 → 0:55<br />~0:58</div>
+            <div>
+              <div class="cut-tts">(자막 없음)</div>
+              <div class="cut-meta">화면: 유재석이 광수 머리 밟고 이동 → 바로 끝 (마무리 자막 없이 끊는 게 더 웃김)</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=uontAonT3VQ&amp;t=136s" target="_blank">2:16 ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">📺 핑티비 2편 · 천 하나만 대면 돼 / 이 말에 지드래곤도 터졌다 ㅋㅋ</div>
+            <div class="card-sub">MBCentertainment 공식 · 조회수 891만 · 원본 3:18 중 <strong>1:56~2:52 (56초)</strong> · 원음+자막 구조</div>
+          </div>
+          <button class="copy-btn" onclick="copyText('sub-2')">자막 대본 전체 복사</button>
+        </div>
+
+        <div class="grid-2">
+          <div class="copy-box">
+            <div class="copy-label">
+              <span>📌 영상 상단 2줄 &amp; 업로드 제목 (동일)</span>
+              <button class="copy-btn" onclick="copyValue('천 하나만 대면 돼 이 말에 지드래곤도 터졌다 ㅋㅋ')">복사</button>
+            </div>
+            <div><strong>1줄(노랑):</strong> 천 하나만 대면 돼<br /><strong>2줄(빨강):</strong> 이 말에 지드래곤도 터졌다 ㅋㅋ</div>
+          </div>
+
+          <div class="copy-box">
+            <div class="copy-label">
+              <span>🔗 원본 영상 (클릭하면 1:56부터 재생)</span>
+              <button class="copy-btn" onclick="copyValue('https://www.youtube.com/watch?v=9BhrvgZsECQ')">URL 복사</button>
+            </div>
+            <div style="font-size:13px;">https://www.youtube.com/watch?v=9BhrvgZsECQ<br />
+              <a class="link-btn" style="margin-top:8px;" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=116s" target="_blank">1:56부터 바로 보기 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">
+            <span>😆 왜 웃긴지 (기획 의도)</span>
+          </div>
+          <div style="font-size:13.5px;">
+            정형돈·지드래곤과 동묘에 가기로 한 날, 데프콘이 흥정 3단 콤보를 쏟아냅니다. <strong>"동묘는 우리한테 가로수길이야" → "천 하나만 대면 돼" → "꾸미고 오면 도매상인 줄 알고 비싸게 받아요"</strong>.
+            10년 넘게 회자되는 드립인데, 정작 옆에서 지드래곤이 빵 터지는 표정이 이 클립의 절반입니다.
+          </div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">
+            <span>📝 유튜브 설명란</span>
+            <button class="copy-btn" onclick="copyText('desc-2')">복사</button>
+          </div>
+          <div id="desc-2">동묘에 가기로 했는데, 데프콘이 흥정 3단 콤보를 준비해 왔습니다. 동묘는 우리한테 가로수길이야 → 천 하나만 대면 돼 → 꾸미고 오면 도매상인 줄 알고 비싸게 받아요 ㅋㅋ 옆에서 지드래곤도 터졌습니다. (MBC 무한도전 2013.10.12 방송)
+#무한도전 #데프콘 #지드래곤 #정형돈 #동묘 #예능레전드 #shorts</div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">
+            <span>🏷️ 태그 (쉼표 구분)</span>
+            <button class="copy-btn" onclick="copyValue('무한도전, 데프콘, 지드래곤, 정형돈, 동묘, 예능레전드, 웃긴영상, 한국예능, 쇼츠, 핑티비')">복사</button>
+          </div>
+          <div>무한도전, 데프콘, 지드래곤, 정형돈, 동묘, 예능레전드, 웃긴영상, 한국예능, 쇼츠, 핑티비</div>
+        </div>
+
+        <div id="sub-2" style="display:none;">아니, 진짜 동묘는 우리한테 가로수길이야
+야, 너 가로수길 가. 왜 동묘 가려 그래
+거기 가면 천 하나만 대면 돼
+너무 막 꾸미고 오지 마
+이렇게 꾸미고 오면 이분들이 도매상인 줄 알고 비싸게 받아요</div>
+
+        <h3 style="font-size:15px; font-weight:800; margin:18px 0 12px;">🎞️ 컷 구성표 (원본 타임 → 쇼츠 타임)</h3>
+        <div class="cut-list">
+          <div class="cut-item">
+            <div class="cut-time">컷 1<br />1:56 → 0:00<br />~0:05</div>
+            <div>
+              <div class="cut-tts">"아니, 진짜 동묘는 우리한테 가로수길이야"</div>
+              <div class="cut-meta">화면: 동묘 골목 앞 세 사람 · 오프닝 없이 대사부터 시작 (3초 후킹)</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=116s" target="_blank">1:56 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 2<br />2:01 → 0:05<br />~0:09</div>
+            <div>
+              <div class="cut-tts">"야, 너 가로수길 가. 왜 동묘 가려 그래"</div>
+              <div class="cut-meta">화면: 손사래 치는 데프콘 · 제목 2줄과 같은 말이 나오는 구간</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=121s" target="_blank">2:01 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 3<br />2:05 → 0:09<br />~0:20</div>
+            <div>
+              <div class="cut-tts">"거기 가면 천 하나만 대면 돼"</div>
+              <div class="cut-meta">화면: 능청스러운 데프콘 + 어이없는 정형돈 · 여기서 1차 폭발</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=125s" target="_blank">2:05 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 4<br />2:16 → 0:20<br />~0:32</div>
+            <div>
+              <div class="cut-tts">(자막 없음 · 폭소)</div>
+              <div class="cut-meta">화면: 세 사람 터지는 리액션, 지드래곤 빵 터지는 표정 살리기</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=136s" target="_blank">2:16 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 5<br />2:35 → 0:32<br />~0:44</div>
+            <div>
+              <div class="cut-tts">"너무 막 꾸미고 오지 마"</div>
+              <div class="cut-meta">화면: 정형돈 옷매무새 만지는 컷</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=155s" target="_blank">2:35 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 6<br />2:40 → 0:44<br />~0:52</div>
+            <div>
+              <div class="cut-tts">"이렇게 꾸미고 오면 이분들이 도매상인 줄 알고 비싸게 받아요"</div>
+              <div class="cut-meta">화면: 노점 어르신들 컷 인서트 · 마지막 대박 드립</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=160s" target="_blank">2:40 ↗</a>
+          </div>
+
+          <div class="cut-item">
+            <div class="cut-time">컷 7<br />2:46 → 0:52<br />~0:56</div>
+            <div>
+              <div class="cut-tts">(자막 없음 · 폭소로 마무리)</div>
+              <div class="cut-meta">화면: 세 사람 웃음 → 바로 끊기 (구독 유도 자막 1초만, 선택)</div>
+            </div>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=9BhrvgZsECQ&amp;t=166s" target="_blank">2:46 ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">⚠️ 편집 전에 꼭 확인할 4가지</div>
+          </div>
+        </div>
+        <div class="todo-list">
+          <div class="todo-item">
+            <div><strong>1. 이번 2편은 원음+자막 구조예요</strong><br /><span style="font-size:12px; color:var(--muted);">나레이션(TTS)을 넣으면 자막과 어긋나니까 넣지 마세요. 화면에 뜨는 자막 = 실제 들리는 대사, 한 글자도 안 바꾸는 게 원칙이에요.</span></div>
+            <span class="tag">음성=자막</span>
+          </div>
+          <div class="todo-item">
+            <div><strong>2. BGM은 0~10%만</strong><br /><span style="font-size:12px; color:var(--muted);">원음이 주인공이라 배경음악 깔면 웃음소리가 죽어요. 효과음도 물 튀는 소리 정도만.</span></div>
+            <span class="tag">사운드</span>
+          </div>
+          <div class="todo-item">
+            <div><strong>3. 2편 타임코드는 ±1~2초 차이날 수 있어요</strong><br /><span style="font-size:12px; color:var(--muted);">1편은 방송 자막 트랙 그대로라 정확하고, 2편은 영상 자동자막 기준이라 편집하면서 소리 들으며 맞추면 돼요.</span></div>
+            <span class="tag">타임코드</span>
+          </div>
+          <div class="todo-item">
+            <div><strong>4. 화면에 출처 한 줄 넣기</strong><br /><span style="font-size:12px; color:var(--muted);">하단에 "출처: SBS 런닝맨" / "출처: MBC 무한도전" 작게. 예능 클립은 저작권 경고 3회면 채널 정지라 출처 표기가 안전해요.</span></div>
+            <span class="tag">저작권</span>
+          </div>
+          <div class="todo-item">
+            <div><strong>+ 썸네일은 어그로</strong><br /><span style="font-size:12px; color:var(--muted);">1편은 바지 내려간 정지컷, 2편은 지드래곤 웃는 얼굴. 보색 대비 + 센 한 줄.</span></div>
+            <span class="tag">썸네일</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Panel 1: Shorts -->
-    <section id="shorts" class="panel active">
+    <section id="shorts" class="panel">
       <div class="card">
         <div class="card-header">
           <div>
@@ -513,6 +796,24 @@
               <div class="cut-meta">자막: 결말: 클래식이 다 이김 / 여러분은 어느 콜라?</div>
             </div>
             <a class="link-btn" href="https://www.pexels.com/video/different-beverages-in-a-vending-machine-5758027/" target="_blank">자판기 음료 16:9 ↗</a>
+          </div>
+        </div>
+
+        <div class="copy-box" style="margin-top:16px;">
+          <div class="copy-label">
+            <span>🖼️ 컷 9 결말용 이미지 (실제 사진·그래픽 편집본 / AI 표시 불필요)</span>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:14px; margin-top:10px;">
+            <div style="flex:1; min-width:220px; background:#fff; border:1px solid var(--border); border-radius:14px; padding:12px;">
+              <img src="assets/cola_podium_real.png" alt="코카콜라 클래식 1위 시상대" style="width:100%; border-radius:10px; display:block; margin-bottom:8px;" />
+              <div style="font-size:13px; font-weight:700; margin-bottom:6px;">1) 1위 코카콜라 vs 펩시·뉴코크 시상대</div>
+              <a class="link-btn" href="assets/cola_podium_real.png" download="coke_podium_1986.png">이미지 저장 ↓</a>
+            </div>
+            <div style="flex:1; min-width:220px; background:#fff; border:1px solid var(--border); border-radius:14px; padding:12px;">
+              <img src="assets/time_new_coke_classic.jpg" alt="1985년 실제 AP 보도사진" style="width:100%; border-radius:10px; display:block; margin-bottom:8px;" />
+              <div style="font-size:13px; font-weight:700; margin-bottom:6px;">2) 1985년 실제 AP 보도사진 (클래식 vs 뉴코크)</div>
+              <a class="link-btn" href="assets/time_new_coke_classic.jpg" download="new_coke_vs_classic_1985.jpg">이미지 저장 ↓</a>
+            </div>
           </div>
         </div>
       </div>

@@ -457,6 +457,16 @@
     }
     .frame-dl:hover { background: var(--pink-500); }
 
+    .frame-dl-wrap { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+    .frame-dl-wrap .frame-dl { margin-top: 0; }
+    .frame-dl.alt {
+      background: #fff;
+      color: var(--pink-500);
+      border: 1.5px solid var(--pink-300);
+      box-shadow: 0 4px 12px rgba(232, 74, 118, .14);
+    }
+    .frame-dl.alt:hover { background: #fff0f5; }
+
     .frame-note { font-size: 11.5px; color: var(--muted); margin-top: 8px; }
 
     @media (max-width: 780px) {
@@ -493,7 +503,7 @@
           <div class="pill ok">🗂️ 목록 → 눌러서 상세<strong>새 UI</strong></div>
           <div class="pill">🎬 핑킥 신규<strong>6편</strong></div>
           <div class="pill">📺 핑티비 신규<strong>5편</strong></div>
-          <div class="pill">🖼️ 새 프레임<strong>v2</strong></div>
+          <div class="pill">🖼️ 새 프레임<strong>v3</strong></div>
           <div class="pill wait">⏳ 깡촌캉스2<strong>대기</strong></div>
         </div>
       </div>
@@ -510,21 +520,22 @@
     <!-- 쇼츠 기본 프레임 예시 -->
     <section id="listView">
       <div class="frame-card">
-        <a class="frame-shot" href="assets/pingtv_shorts_frame_v2_preview.png" target="_blank" rel="noopener">
-          <img src="assets/pingtv_shorts_frame_v2_preview.png" alt="핑티비 쇼츠 기본 프레임 v2 미리보기 (가운데 격자 칸이 영상 자리)" loading="lazy" />
+        <a class="frame-shot" href="assets/pingtv_shorts_frame_v3_preview.png" target="_blank" rel="noopener">
+          <img src="assets/pingtv_shorts_frame_v3_preview.png" alt="핑티비 쇼츠 기본 프레임 v3 미리보기 (위 여백 480px, 가운데 격자 칸이 1140px 영상 자리)" loading="lazy" />
         </a>
         <div>
-          <div class="frame-title">🖼️ 쇼츠 기본 프레임 예시 (핑티비 v2)</div>
+          <div class="frame-title">🖼️ 쇼츠 기본 프레임 (v3 · 큰 제목 2줄 맞춤)</div>
           <div class="frame-sub">
-            캡컷에서 영상 <strong>위에 얹는</strong> 1080×1920 투명 PNG예요. 격자로 보이는 가운데 칸이 영상이 들어갈 투명 자리(1200px)입니다.
+            캡컷에서 영상 <strong>위에 얹는</strong> 1080×1920 투명 PNG예요. 위 검정 여백을 <strong>480px</strong>로 넓혀서 큰 제목을 두 줄로 써도 영상 윗선과 겹치지 않습니다. 격자로 보이는 가운데 칸이 영상이 들어갈 투명 자리(1140px)입니다.
           </div>
           <div class="frame-diff">
-            <span>위 여백 600 → <b>420px</b></span>
-            <span>영상 창 1010 → <b>1200px</b></span>
-            <span>아래 310 → <b>300px</b> · 댓글 자리 확보</span>
+            <span>위 여백 480px <b>(큰 2줄 OK)</b></span>
+            <span>영상+댓글 창 <b>1140px</b></span>
+            <span>아래 <b>300px</b> · 댓글 자리 확보</span>
           </div>
-          <div>
-            <a class="frame-dl" href="assets/pingtv_shorts_frame_v2.png" download="pingtv_shorts_frame_v2.png">⬇️ 투명 PNG 원본 저장</a>
+          <div class="frame-dl-wrap">
+            <a class="frame-dl" href="assets/pingtv_shorts_frame_v3.png" download="pingtv_shorts_frame_v3.png">⬇️ 핑티비 v3 투명 PNG</a>
+            <a class="frame-dl alt" href="assets/pingkick_shorts_frame_v3.png" download="pingkick_shorts_frame_v3.png">⬇️ 핑킥 v3 투명 PNG</a>
           </div>
           <div class="frame-note">PC는 누르면 바로 내려받아져요. 아이폰은 열린 이미지를 길게 눌러 「사진에 저장」하면 됩니다.</div>
         </div>

@@ -1078,11 +1078,11 @@
       return next ? start + '~' + next : start;
     };
 
-    dvBody(item, main, cutLinkOf, rangeOf);
+    dvBody(item, main, cutLinkOf, rangeOf, srcLabelOf);
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
 
-  function dvBody(item, main, cutLinkOf, rangeOf) {
+  function dvBody(item, main, cutLinkOf, rangeOf, srcLabelOf) {
     const titleCopy = item.titles.join('\n');
     const fullTitle = item.mainTitle.l1 + ' ' + item.mainTitle.l2;
 

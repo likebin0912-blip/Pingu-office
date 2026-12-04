@@ -532,13 +532,13 @@
         <h1>어서 오세요, 핑구 작업실 💕</h1>
         <p class="hero-desc">
           이제 <strong>목록에서 한 편만 콕 눌러</strong> 들어가면 제목 3안 · 1줄 설명 · 인트로 컷 · 컷별 타임스탬프와 복사 버튼이 한 화면에 나와요.
-          <strong>12/1~12/3에 막 올라온 핑킥 6편 · 핑티비 5편</strong>(아이돌·예능 예고·영재·보디캠)을 새로 담았고,
+          <strong>12/1~12/3에 막 올라온 핑킥 6편 · 핑티비 3편</strong>(아이브 5주년·예능 예고·영재발굴단)을 담았고,
           <strong>제목은 전부 어그로로 다시 뽑고 소재마다 레퍼런스 쇼츠 링크</strong>를 붙였어요.
         </p>
         <div class="status-pills">
           <div class="pill ok">🗂️ 목록 → 눌러서 상세<strong>새 UI</strong></div>
           <div class="pill">🎬 핑킥 신규<strong>6편</strong></div>
-          <div class="pill">📺 핑티비 신규<strong>5편</strong></div>
+          <div class="pill ok">📺 핑티비 신규<strong>3편</strong></div>
           <div class="pill">🔗 레퍼런스 쇼츠<strong>소재별 3개</strong></div>
           <div class="pill">🖼️ 새 프레임<strong>v3</strong></div>
           <div class="pill wait">⏳ 깡촌캉스2<strong>대기</strong></div>
@@ -548,7 +548,7 @@
 
     <!-- Tabs -->
     <nav class="tabs" id="tabs">
-      <button class="tab-btn active" data-tab="pingtv">📺 핑티비 5편</button>
+      <button class="tab-btn active" data-tab="pingtv">📺 핑티비 3편</button>
       <button class="tab-btn" data-tab="pingkick">🎬 핑킥 6편</button>
       <button class="tab-btn" data-tab="waiting">⏳ 대기 중</button>
       <button class="tab-btn" data-tab="today">⏰ 다음 할 일</button>
@@ -610,7 +610,7 @@
               <span class="tag wait">오늘</span>
             </div>
             <div class="todo-item">
-              <div><strong>✂️ 새 소재 중 1편부터 편집</strong><br /><span style="font-size:12px; color:var(--muted);">짧은 것부터: ILLIT(11초) → GJShortz 대회(34초) → 영재발굴단(40초)</span></div>
+              <div><strong>✂️ 새 소재 중 1편부터 편집</strong><br /><span style="font-size:12px; color:var(--muted);">짧은 것부터: GJShortz 대회(34초) → 영재발굴단(40초) → 이광수 예고(47초)</span></div>
               <span class="tag">이번 주</span>
             </div>
             <div class="todo-item">
@@ -626,6 +626,7 @@
           <div style="margin-top:16px; padding-top:14px; border-top:1px dashed var(--border);">
             <div style="font-size:13px; font-weight:800; color:var(--pink-500);">✅ 이미 끝난 일 (12/03~04)</div>
             <div style="font-size:12.5px; color:var(--muted); line-height:2; margin-top:6px;">
+              ✔️ 핑티비 · 아일릿 크리스마스 챌린지 쇼츠 업로드 완료 (12/04)<br />
               ✔️ 핑티비 첫 영상 업로드 · 피드 정상 노출 확인<br />
               ✔️ 새 핑킥 채널 개설 + 스튜디오 중급 기능(문자) 인증<br />
               ✔️ 오늘 10시 스레드 회차 임시저장(게시는 직접)
@@ -666,71 +667,11 @@
   const ITEMS = [
     /* ================= 핑티비 ================= */
     {
-      id: 'tv1', tab: 'pingtv', no: '신규 ①', kind: 'tv',
-      title: '유재석 노래 부르는데 표정이 이게 맞냐 ㅋㅋㅋ',
-      hook: '유재석·조세호가 베스티 노래를 부르는데 표정이 너무 진지함 ㅋㅋ',
-      date: '2026.12.02', views: '86만 회', len: '0:35', shortLen: '0:35', ch: '유 퀴즈 온 더 튜브 (tvN)',
-      cardTitle: '📺 핑티비 신규 ① · 유재석 노래 부르는데 표정이 이게 맞냐 ㅋㅋㅋ',
-      cardSub: 'tvN 유 퀴즈 온 더 튜브 (2026.12.02) · 〈연애의 조건〉 · 원본 0:35 · 원음+자막',
-      titles: ['유재석 노래 부르는데 표정이 이게 맞냐 ㅋㅋㅋ',
-               '13년 만에 역주행한 노래를 유퀴즈가 이렇게 불러버림 ㄷㄷ',
-               '"키 조금 크고" 이 한마디에 두 사람 눈 감음 ㅋㅋ'],
-      mainTitle: { l1: '베스티 노래 부른 유재석', l2: '표정이 이게 맞냐 ㅋㅋㅋ' },
-      desc: '베스티 〈연애의 조건〉 부르는 유재석·조세호, 표정이 너무 진지함 ㅋㅋ #유퀴즈온더블럭 #베스티 #연애의조건 #shorts',
-      why: '유 퀴즈 온 더 블럭 EP.371에서 유재석·조세호가 베스티의 2012년 곡 〈연애의 조건〉을 정식 무대처럼 소화합니다. "저 바라는 거 없어요 / 키 조금 크고 / 감동은 살짝 담고"까지 또박또박 부르는데 두 사람 표정이 진지해서 웃음이 터져요. 곡이 다시 역주행한 시점이라 10~30대 모두 반응하는 소재입니다.',
-      cuts: [
-        { t: '인트로', src: '0:26', out: '0:00', scene: '두 사람이 눈 감고 마이크 잡은 리액션만 2초 (자막 없음)', sub: '(자막 없음 · 표정만)', sfx: '효과음 "띠용" 1회 · BGM 0%', link: '0:26' },
-        { t: '컷 1', src: '0:00', out: '0:02', scene: '노래 시작, 정면 클로즈업', sub: '"저 바라는 거 없어요."', sfx: '원음 100% · BGM 0%', link: '0' },
-        { t: '컷 2', src: '0:07', out: '0:09', scene: '고개 젓는 손짓, 카메라 정면', sub: '"키 조금 크고"', sfx: '원음 100%', link: '7' },
-        { t: '컷 3', src: '0:15', out: '0:17', scene: '두 사람 하모니, 웃음 참는 표정', sub: '"감동은 살짝 담고"', sfx: '원음 100% · 여기가 킬포인트', link: '15' },
-        { t: '컷 4', src: '0:24', out: '0:26', scene: '베스티·출연진 리액션 → 바로 끊기', sub: '(자막 없음 · 웃음소리만)', sfx: '효과음 "뿅" · 구독 유도 1초(선택)', link: '24' }
-      ],
-      tags: '유퀴즈온더블럭, 유재석, 조세호, 베스티, 연애의조건, 역주행, 한국예능, 웃긴영상, 쇼츠, 핑티비',
-      comment: '"이 노래 부르는 사람 처음 봤는데 왜 이렇게 잘 불러" 계열 반응 + "베스티 다시 뜨자" 댓글이 상위. 마지막 컷에 베스티 원곡 1초만 얹으면 댓글 반응 좋아요.',
-      note: '⏱️ 자막은 실제 화면 캡션에서 확인한 가사 그대로예요(0:00 / 0:07 / 0:15). 다만 원곡 가사를 길게 자막으로 쓰면 저작권 문제가 될 수 있어서 <b>가사는 3줄까지만</b>, 원곡 음원은 짧게 쓰고 나머지는 무음 처리하는 걸 추천해요.',
-      refs: [
-        { kind: '같은 소재', ch: '뮤픽', views: '48.6만', dur: '15초', title: '"선배님 왜 하필 지금…" 베스티가 유재석을 원망한 이유', url: 'https://www.youtube.com/shorts/LvqO7u__1Pg' },
-        { kind: '같은 소재', ch: 'Mrs. Who', views: '24.6만', dur: '25초', title: 'tvN 유퀴즈 온 더 블럭 베스티 유지 연애의 조건', url: 'https://www.youtube.com/shorts/2z3MbFsWgf0' },
-        { kind: '같은 소재', ch: '1분영상창고', views: '15.1만', dur: '48초', title: '베스티, 드디어 유퀴즈에서 연애의 조건 부르다', url: 'https://www.youtube.com/shorts/8yb7--nJfKk' }
-      ],
-      sources: [{ label: '원본 (유 퀴즈 온 더 튜브 · 0:35)', url: 'https://www.youtube.com/shorts/nM9392cIh6A', start: 0, vid: 'nM9392cIh6A' }]
-    },
-    {
-      id: 'tv2', tab: 'pingtv', no: '신규 ②', kind: 'tv',
-      title: '겨울 거리에서 혼자 삐진 아이돌 ㄷㄷ (500만 뷰)',
-      hook: 'ILLIT 멤버가 트리 앞에서 팔짝, 11초에 500만 뷰 터진 밈',
-      date: '2026.12.02', views: '502만 회', len: '0:11', shortLen: '0:11', ch: 'ILLIT_official',
-      cardTitle: '📺 핑티비 신규 ② · 겨울 거리에서 혼자 삐진 아이돌 ㄷㄷ',
-      cardSub: 'ILLIT 공식 채널 (2026.12.02) · 11초 쇼츠 · 좋아요 23만 · 원음+큰 자막',
-      titles: ['트리 앞에서 혼자 삐진 아이돌 ㄷㄷ (500만 뷰)',
-               '겨울 거리에서 갑자기 \'흥\' 하는 아이돌 ㅋㅋ',
-               '이 11초가 500만 뷰? 마지막 표정 보면 이해 감'],
-      mainTitle: { l1: '겨울 거리에서 혼자 \'흥\'', l2: '500만 뷰 터진 11초 ㄷㄷ' },
-      desc: '크리스마스 조명 아래에서 "흥" 하고 서 있는 ILLIT 11초 ㅋㅋ #ILLIT #아일릿 #흥 #shorts',
-      why: 'ILLIT 공식 채널이 12/02 올린 11초짜리 쇼츠. 조명 트리가 늘어선 밤거리에서 멤버가 허리에 손을 얹고 입을 내밀며 "흥" 하는 표정만 있는 영상인데, 하루 만에 465만 뷰·좋아요 23만·댓글 4,385개가 붙었어요. 말이 없어서 해외 팬까지 그대로 따라 하는 중입니다. 자막을 크게 "흥💢💢"만 넣는 게 핵심.',
-      cuts: [
-        { t: '인트로', src: '0:06', out: '0:00', scene: '입 내밀고 팔짝하는 0.5초만 먼저 (자막 없음)', sub: '(자막 없음)', sfx: '원음 BGM 그대로 · 효과음 "띠용"', link: '6' },
-        { t: '컷 1', src: '0:00', out: '0:02', scene: '트리 앞, 허리에 손 얹고 정면 응시', sub: '흥💢', sfx: '원음 100% · 큰 이모지 자막', link: '0' },
-        { t: '컷 2', src: '0:03', out: '0:05', scene: '고개 갸웃 + 입 내밀기 클로즈업', sub: '흥💢💢', sfx: '원음 100% · 자막만 크게', link: '3' },
-        { t: '컷 3', src: '0:07', out: '0:08', scene: '돌아서서 걸어가는 뒷모습 → 끊기', sub: '(자막 없음)', sfx: '원음 페이드아웃', link: '7' }
-      ],
-      tags: 'ILLIT, 아일릿, 흥, 아이돌밈, 크리스마스, 겨울, 웃긴영상, 쇼츠, 핑티비',
-      comment: '댓글 4,385개 — "이 11초에 왜 이렇게 웃기냐", "표정이 너무 진심" 계열이 상위. 자막을 "흥💢" 하나만 크게 두는 게 반응 좋아요. 다른 멤버 버전(체포하겠어 챌린지)도 같은 주에 90만~57만 뷰라 시리즈로 묶어도 됩니다.',
-      note: '⏱️ 11초짜리라 컷을 잘게 나누지 말고 <b>인트로 1컷 + 본편 1컷</b>으로 가도 충분해요. 자막은 화면 가운데 큰 글씨 "흥💢"만, BGM은 원음 그대로 쓰면 됩니다(대사가 없는 영상이라 음성=자막 원칙과 충돌 없음).',
-      refs: [
-        { kind: '같은 그룹·같은 밈', ch: '라이브 모먼트', views: '14.5만', dur: '29초', title: '청룡영화상 레전드 찍은 아일릿 객석 퍼포먼스', url: 'https://www.youtube.com/shorts/Ie-MQSV1ty0' },
-        { kind: '같은 밈(흥 챌린지)', ch: '아이돌돌돌돌', views: '7.9만', dur: '10초', title: '기출변형 나오기 시작하는 흥 챌린지 아이돌 ver.', url: 'https://www.youtube.com/shorts/YU-RmyxwI5Y' },
-        { kind: '같은 그룹', ch: '어바웃쇼', views: '1.4만', dur: '24초', title: '하루 97만 뷰 츄 아일릿 #아일릿 #츄 #댄스챌린지', url: 'https://www.youtube.com/shorts/N37ZNlNcPqw' }
-      ],
-      sources: [{ label: '원본 (ILLIT_official · 0:11)', url: 'https://www.youtube.com/shorts/OPPPiB0SbsU', start: 0, vid: 'OPPPiB0SbsU' },
-                 { label: '같은 주 챌린지 (0:15 · 98만)', url: 'https://www.youtube.com/shorts/eL3jEpnrTsY', start: 0, vid: 'eL3jEpnrTsY' }]
-    },
-    {
-      id: 'tv3', tab: 'pingtv', no: '신규 ③', kind: 'tv',
+      id: 'tv3', tab: 'pingtv', no: '신규 ①', kind: 'tv',
       title: '벌써 5년? 아이브 5주년 영상에 댓글창 다 울고 있음 ㅠㅠ',
       hook: 'IVE 5주년 당일 올라온 33초 — 댓글에 "벌써 5년"이 절반',
       date: '2026.12.01', views: '33만 회', len: '0:33', shortLen: '0:33', ch: 'IVE (스타쉽)',
-      cardTitle: '📺 핑티비 신규 ③ · 벌써 5년? 아이브 5주년 영상에 댓글창 다 울고 있음 ㅠㅠ',
+      cardTitle: '📺 핑티비 신규 ① · 벌써 5년? 아이브 5주년 영상에 댓글창 다 울고 있음 ㅠㅠ',
       cardSub: 'IVE 공식 채널 (2026.12.01) · 데뷔 5주년 당일 · 원본 0:33 · 원음+나레이션',
       titles: ['벌써 5년? 아이브 5주년 영상에 댓글창 다 울고 있음 ㅠㅠ',
                '데뷔 5주년에 올린 33초, 댓글 641개가 전부 같은 말',
@@ -757,11 +698,11 @@
                  { label: '같은 날 롱폼 (HAPPY IVE DAY · 17:46 · 24만)', url: 'https://www.youtube.com/watch?v=w364KYdm2bg', start: 0, vid: 'w364KYdm2bg' }]
     },
     {
-      id: 'tv4', tab: 'pingtv', no: '신규 ④', kind: 'tv',
+      id: 'tv4', tab: 'pingtv', no: '신규 ②', kind: 'tv',
       title: '닭만 보고 기절하는 이광수 실화냐 ㅋㅋㅋ',
       hook: '나영석 신작 예고 — 닭만 봐도 비명인 이광수, 1:16에 웃음 세 번',
       date: '2026.12.02', views: '73만 회', len: '1:16', shortLen: '0:47', ch: '채널십오야',
-      cardTitle: '📺 핑티비 신규 ④ · 닭만 보고 기절하는 이광수 실화냐 ㅋㅋㅋ',
+      cardTitle: '📺 핑티비 신규 ② · 닭만 보고 기절하는 이광수 실화냐 ㅋㅋㅋ',
       cardSub: '채널십오야 〈우리 지금 떠Na〉 금요일 예고 (2026.12.02) · 1:16 · 좋아요 1.3만 · 원음 100%',
       titles: ['닭만 보고 기절하는 이광수 실화냐 ㅋㅋㅋ',
                '여행 가방에 스톱워치 챙긴 남자, 이유가 더 웃김',
@@ -789,11 +730,11 @@
       sources: [{ label: '원본 (채널십오야 · 1:16)', url: 'https://www.youtube.com/watch?v=XIz_403YOHQ', start: 0, vid: 'XIz_403YOHQ' }]
     },
     {
-      id: 'tv5', tab: 'pingtv', no: '신규 ⑤', kind: 'tv',
+      id: 'tv5', tab: 'pingtv', no: '신규 ③', kind: 'tv',
       title: '3살에 멘사, 열 살에 대학 강의 듣는 아이 ㄷㄷ',
       hook: 'SBS 영재발굴단 — 열 살에 우주를 설명하는 아이, 전문가도 감탄',
       date: '2026.12.03', views: '24만 회', len: '14:57', shortLen: '0:40', ch: '우와한 비디오 (SBS)',
-      cardTitle: '📺 핑티비 신규 ⑤ · 3살에 멘사, 열 살에 대학 강의 듣는 아이 ㄷㄷ',
+      cardTitle: '📺 핑티비 신규 ③ · 3살에 멘사, 열 살에 대학 강의 듣는 아이 ㄷㄷ',
       cardSub: 'SBS 〈영재발굴단 더 사이언티스트〉 1회 (12/02 방송) · 우와한 비디오 2026.12.03 · 14:57 · 좋아요 657',
       titles: ['3살에 멘사, 열 살에 대학 강의 듣는 아이 ㄷㄷ',
                '교수도 감탄한 10살 설명력, 이건 진짜 미쳤다',

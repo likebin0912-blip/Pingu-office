@@ -400,9 +400,70 @@
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+    /* 쇼츠 기본 프레임 카드 */
+    .frame-card {
+      background: linear-gradient(135deg, #fff0f5 0%, #ffffff 65%);
+      border: 1.5px solid var(--pink-200);
+      border-radius: 22px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .frame-shot {
+      display: block;
+      border-radius: 14px;
+      border: 1.5px solid var(--pink-100);
+      overflow: hidden;
+      background: #fff;
+      line-height: 0;
+      box-shadow: 0 6px 18px rgba(251, 111, 146, .12);
+    }
+    .frame-shot img { width: 100%; height: auto; display: block; }
+
+    .frame-title { font-size: 17.5px; font-weight: 800; letter-spacing: -0.01em; }
+    .frame-sub { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+    .frame-sub b { color: var(--pink-500); }
+
+    .frame-diff { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .frame-diff span {
+      font-size: 12px;
+      font-weight: 700;
+      background: #fff;
+      border: 1px dashed var(--pink-200);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 4px 11px;
+    }
+    .frame-diff span b { color: var(--pink-500); }
+
+    .frame-dl {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      background: var(--pink-400);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 11px 20px;
+      border-radius: 999px;
+      box-shadow: 0 6px 16px rgba(232, 74, 118, .28);
+    }
+    .frame-dl:hover { background: var(--pink-500); }
+
+    .frame-note { font-size: 11.5px; color: var(--muted); margin-top: 8px; }
+
     @media (max-width: 780px) {
       body { padding: 16px 12px 50px; }
       .hero { grid-template-columns: 1fr; text-align: center; padding: 18px; }
+      .frame-card { grid-template-columns: 1fr; gap: 16px; padding: 18px; }
+      .frame-shot { max-width: 170px; margin: 0 auto; }
       .hero-img-wrap { max-width: 150px; margin: 0 auto; }
       .status-pills { justify-content: center; }
       .grid-2 { grid-template-columns: 1fr; }
@@ -445,8 +506,29 @@
       <button class="tab-btn" data-tab="today">⏰ 다음 할 일</button>
     </nav>
 
-    <!-- List view -->
+    <!-- 쇼츠 기본 프레임 예시 -->
     <section id="listView">
+      <div class="frame-card">
+        <a class="frame-shot" href="assets/pingtv_shorts_frame_v2_preview.png" target="_blank" rel="noopener">
+          <img src="assets/pingtv_shorts_frame_v2_preview.png" alt="핑티비 쇼츠 기본 프레임 v2 미리보기 (가운데 격자 칸이 영상 자리)" loading="lazy" />
+        </a>
+        <div>
+          <div class="frame-title">🖼️ 쇼츠 기본 프레임 예시 (핑티비 v2)</div>
+          <div class="frame-sub">
+            캡컷에서 영상 <strong>위에 얹는</strong> 1080×1920 투명 PNG예요. 격자로 보이는 가운데 칸이 영상이 들어갈 투명 자리(1200px)입니다.
+          </div>
+          <div class="frame-diff">
+            <span>위 여백 600 → <b>420px</b></span>
+            <span>영상 창 1010 → <b>1200px</b></span>
+            <span>아래 310 → <b>300px</b> · 댓글 자리 확보</span>
+          </div>
+          <div>
+            <a class="frame-dl" href="assets/pingtv_shorts_frame_v2.png" download="pingtv_shorts_frame_v2.png">⬇️ 투명 PNG 원본 저장</a>
+          </div>
+          <div class="frame-note">PC는 누르면 바로 내려받아져요. 아이폰은 열린 이미지를 길게 눌러 「사진에 저장」하면 됩니다.</div>
+        </div>
+      </div>
+
       <div class="list-head">
         <h2 id="listTitle">📺 핑티비 · 국내 예능 · 아이돌</h2>
         <span id="listCount"></span>

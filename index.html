@@ -4058,7 +4058,7 @@
 
           ${(item.fmt || ((item.sources || []).length > 1)) ? `
           <div class="copy-box">
-            <div class="copy-label"><span>${item.fmt ? '🎬 원본 컷' : '🧩 같이 쓰는 영상'} <span class="hint">${item.fmt === 'rank3' ? '3위 → 2위 → 1위 순서로 붙이기' : '눌러서 바로 열기'}</span></span></div>
+            <div class="copy-label"><span>${item.fmt ? '🎬 원본 컷' : '🧩 같이 쓰는 영상'} <span class="hint">${(item.fmt === 'rank3' && (item.sources || []).length >= 3) ? '3위 → 2위 → 1위 순서로 붙이기' : '눌러서 바로 열기'}</span></span></div>
             <div class="src-simple">${srcRows}</div>
           </div>` : ''}
 

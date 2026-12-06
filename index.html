@@ -223,6 +223,42 @@
     .chip.kick { background: #e7f0ff; color: #2f5fb3; }
     .chip.wait { background: #fff3e2; color: #b17500; }
 
+    /* 포맷 배지 (2026.12.06) */
+    .fmt-chip {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .fmt-chip.rank3 { background: #fff2d9; color: #a26300; border-color: #f0d19a; }
+    .fmt-chip.compare { background: #e3f6ec; color: #147a4e; border-color: #b4e2cc; }
+    .fmt-chip.comment { background: #e8efff; color: #2f5fb3; border-color: #c2d4f8; }
+    .fmt-chip.single { background: #ffe6ef; color: #c20f43; border-color: #f6c3d4; }
+    .fmt-chip.fmt-big { font-size: 13px; padding: 5px 13px; }
+    .fmt-note { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+
+    .cut-list { display: flex; flex-direction: column; gap: 7px; }
+    .cut-line { display: flex; gap: 9px; font-size: 13.5px; line-height: 1.6; }
+    .cut-line i {
+      flex: 0 0 auto;
+      width: 18px; height: 18px;
+      margin-top: 2px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--pink-100);
+      color: var(--pink-500);
+      border-radius: 6px;
+      font-style: normal; font-weight: 800; font-size: 11px;
+    }
+    .src-role {
+      flex: 0 0 auto;
+      font-size: 11.5px; font-weight: 800;
+      background: var(--pink-100); color: var(--pink-500);
+      border-radius: 8px; padding: 2px 8px;
+    }
+    .src-label { flex: 1 1 150px; min-width: 130px; line-height: 1.5; }
+
     .item-no { font-size: 11.5px; font-weight: 800; color: var(--pink-400); }
 
     .item-title { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 5px; }
@@ -826,22 +862,21 @@
         <img src="./office.png" alt="핑구 비서실 일러스트" />
       </div>
       <div class="hero-info">
-        <div class="badge">🌸 2026.12.06 (일) · 미노라멘 블로그 초안 올림</div>
+        <div class="badge">🌸 2026.12.06 (일) · 새 소재 20편 반영 완료</div>
         <h1>어서 오세요, 핑구 작업실 💕</h1>
         <p class="hero-desc">
-          <strong>오늘 받은 동명동 미노라멘 사진 16장 + 후기 초안</strong>을 <strong>📝 미노라멘 초안</strong> 탭에 올렸어요. 제목·본문·해시태그 모두 복사 버튼으로 바로 붙여넣으면 돼요.<br />
-          <strong>쇼츠 31편도 읽기 쉽게 정리돼 있어요.</strong>
-          편마다 <strong>무슨 내용? → 어디 자를까? → 제목 &amp; 자막 → 주의할 점</strong> 딱 4개만 남겼어요.
-          제목은 설명 빼고 <strong>짧고 센 2개</strong>만, 영상 위 2줄 제목도 한 줄에 6~10자로 줄였어요.
-          <strong>토요일에 바로 올릴 2편</strong>엔 🔥 배지를 달았어요.
-          <br /><strong>올린 편·쓴 글은 카드의 ☑️ 이 편 올렸어요</strong>를 눌러 두세요. 체크는 서버에 저장돼서 제가 나중에 보고 정리해요.
+          <strong>핑킥은 미국 바디캠·해외 짤을 전부 빼고 새 10편으로 갈아끼웠어요.</strong> 핑티비는 최신 예능·아이돌 10편을 맨 위에 올렸어요(기존 14편은 그대로).<br />
+          <strong>쇼츠 34편 + 대기 1편.</strong> 편마다 <strong>무슨 내용? → 어디 자를까? → 제목 &amp; 자막 → 주의할 점</strong> 4개만 남겼어요.
+          새 20편엔 <strong>🏆 TOP3 랭킹 · ⚖️ 비교형 · 💬 댓글유도 · ⚡ 단일반전</strong> 포맷 배지를 달았고,
+          상세 화면에서 <strong>랭킹 3위→2위→1위 원본 링크</strong>, <strong>⚡ 인트로 전용 컷</strong>, <strong>🔗 한국어 레퍼런스 쇼츠</strong>를 바로 열 수 있어요.<br />
+          <strong>📝 미노라멘 초안</strong> 탭은 그대로 있어요. 올린 편은 카드의 ☑️ <strong>이 편 올렸어요</strong>를 눌러 두세요. 체크는 서버에 저장돼요.
         </p>
         <div class="status-pills">
           <div class="pill ok">📝 미노라멘 초안<strong>사진 16장</strong></div>
-          <div class="pill ok">🔥 토 오전 1순위<strong>떠Na 신발 3장</strong></div>
-          <div class="pill ok">🌙 토 밤 1순위<strong>과자 손 10초</strong></div>
-          <div class="pill">📺 핑티비<strong>14편</strong></div>
-          <div class="pill">🎬 핑킥<strong>16편</strong></div>
+          <div class="pill ok">🏆 TOP3 랭킹<strong>6편</strong></div>
+          <div class="pill ok">⚖️ 비교형<strong>4편</strong></div>
+          <div class="pill">📺 핑티비<strong>24편</strong></div>
+          <div class="pill">🎬 핑킥<strong>10편</strong></div>
           <div class="pill done">✅ 완료 체크<strong id="donePill">불러오는 중…</strong></div>
           <div class="pill">🎯 감정 1개<strong>전편 적용</strong></div>
           <div class="pill wait">⏳ 대기·예비<strong>1편</strong></div>
@@ -862,10 +897,10 @@
     <!-- Tabs -->
     <nav class="tabs" id="tabs">
       <button class="tab-btn active" data-tab="blog">📝 미노라멘 초안</button>
-      <button class="tab-btn" data-tab="pingtv">📺 핑티비 14편</button>
-      <button class="tab-btn" data-tab="pingkick">🎬 핑킥 16편</button>
+      <button class="tab-btn" data-tab="pingtv">📺 핑티비 24편</button>
+      <button class="tab-btn" data-tab="pingkick">🎬 핑킥 10편</button>
       <button class="tab-btn" data-tab="waiting">⏳ 대기·후보 1</button>
-      <button class="tab-btn" data-tab="today">⏰ 토요일 할 일</button>
+      <button class="tab-btn" data-tab="today">⏰ 일요일 할 일</button>
     </nav>
 
     <!-- 블로그 초안 -->
@@ -919,24 +954,24 @@
     <section id="todayView" style="display:none;">
       <div class="grid-2">
         <div class="card">
-          <div class="card-title" style="font-size:16px;">⏰ 토요일 할 일 (12/05 토 기준)</div>
-          <div class="card-sub">올리는 시간까지 정해 뒀어요 — 두 편만 하면 됩니다</div>
+          <div class="card-title" style="font-size:16px;">⏰ 일요일 할 일 (12/06 일 기준)</div>
+          <div class="card-sub">새 소재 20편은 이미 비서실에 들어와 있어요 — 오늘은 한 편만 올리면 됩니다</div>
           <div class="todo-list" style="margin-top:14px;">
             <div class="todo-item">
-              <div><strong>🔥 10:00~11:30 핑티비 업로드</strong><br /><span style="font-size:12px; color:var(--muted);">떠Na · 폰에 광수 신발 3장 → 0:46 · 핑티비 탭 [토 오전 1순위]</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:pingtv-upload" data-title="10:00~11:30 핑티비 업로드 (떠Na 신발 3장)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
-              <span class="tag">오전</span>
+              <div><strong>📺 낮에 핑티비 1편</strong><br /><span style="font-size:12px; color:var(--muted);">추천: 신규 ① 지영쌤(0:50) · ② 존박(0:45) — 26:18 / 46:42 두 구간만</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:sun-pingtv" data-title="일요일 핑티비 1편 업로드 (지영쌤)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
+              <span class="tag">낮</span>
             </div>
             <div class="todo-item">
-              <div><strong>🌙 22:30~23:00 핑킥 업로드</strong><br /><span style="font-size:12px; color:var(--muted);">형 자는 사이 과자 훔쳐가는 손 → 10초 · 핑킥 탭 [토 밤 1순위]</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:pingkick-upload" data-title="22:30~23:00 핑킥 업로드 (과자 손 10초)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
+              <div><strong>🎬 밤에 핑킥 1편</strong><br /><span style="font-size:12px; color:var(--muted);">추천: 신규 ① 몸개그 TOP3 — 3위→2위→1위, 자전거 2초 인트로</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:sun-pingkick" data-title="일요일 핑킥 1편 업로드 (몸개그 TOP3)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">밤</span>
             </div>
             <div class="todo-item">
-              <div><strong>✂️ 짧은 것부터 편집</strong><br /><span style="font-size:12px; color:var(--muted);">과자 10초 → 사슴 13초 → 근조화환 34초 → 떠Na 46초</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:edit-order" data-title="짧은 것부터 편집 (과자 10초 → 떠Na 46초)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
+              <div><strong>🔍 초 먼저 확인 (4편)</strong><br /><span style="font-size:12px; color:var(--muted);">핑티비 08·09·10, 04·05 구간 — 원본에서 대사로 위치 찾고 자막 확정</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:sun-check" data-title="초 확인 필요 4편 프레임 확인" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">틈틈이</span>
             </div>
             <div class="todo-item">
-              <div><strong>🧵 10시 스레드 초안 확인</strong><br /><span style="font-size:12px; color:var(--muted);">@pingu_0904 임시저장함 · 확인하고 직접 발행</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:thread-draft" data-title="10시 스레드 초안 확인·발행" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
-              <span class="tag">수시</span>
+              <div><strong>🧩 04·10은 같은 원본</strong><br /><span style="font-size:12px; color:var(--muted);">나혼산 클립 — 04는 침착맨 분할 비교, 10은 던·대호 단독. 편집 완전히 다르게</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:sun-split" data-title="04·10 같은 원본 다르게 편집" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
+              <span class="tag">주의</span>
             </div>
             <div class="todo-item">
               <div><strong>🚫 0뷰 영상은 그대로 두기</strong><br /><span style="font-size:12px; color:var(--muted);">업로드 24시간 안엔 손대지 않기 · 지우면 피드 0.0% 위험</span></div>
@@ -945,15 +980,14 @@
           </div>
 
           <div style="margin-top:16px; padding-top:14px; border-top:1px dashed var(--border);">
-            <div style="font-size:13px; font-weight:800; color:var(--pink-500);">✅ 이미 끝난 일 (12/03~05)</div>
+            <div style="font-size:13px; font-weight:800; color:var(--pink-500);">✅ 이미 끝난 일 (12/05~06)</div>
             <div style="font-size:12.5px; color:var(--muted); line-height:2; margin-top:6px;">
+              ✔️ 새 소재 20편 발굴 (핑티비 10 · 핑킥 10) · 한국어 레퍼런스 60건 실측 — 12/06<br />
+              ✔️ 비서실 반영: 핑킥 전면 교체(바디캠 제거) · 핑티비 최신 10편 최상단 · 포맷 배지·인트로 컷·랭킹 3링크 — 12/06<br />
               ✔️ 동명동 미노라멘 블로그 초안 + 사진 16장 비서실 업로드 — 12/06<br />
               ✔️ 쇼츠 31편 제목·정리 쉽게 개편 (무슨 내용 / 어디 자를까 / 제목·자막 / 주의) — 12/05 저녁
-              <br />✔️ 핑티비·핑킥 전체 전면 개편 (채널 시그니처 · 한 장면 · 감정 1개 · 10자 자막) — 12/05 새벽
-              <br />✔️ 새 소재 20편 발굴·비서실 반영 (핑티비 10 · 핑킥 10) — 12/05 새벽<br />
-              ✔️ 대기 탭 후보 9편 정식 카드 승격 (tv7~tv10 · kk7~kk11) — 12/05 새벽<br />
+              <br />✔️ 핑티비·핑킥 전체 전면 개편 (채널 시그니처 · 한 장면 · 감정 1개 · 10자 자막) — 12/05 새벽<br />
               ✔️ 핑티비 · 아일릿 크리스마스 챌린지 쇼츠 업로드 완료 (12/04)<br />
-              ✔️ 핑티비 첫 영상 업로드 · 피드 정상 노출 확인<br />
               ✔️ 새 핑킥 채널 개설 + 스튜디오 중급 기능(문자) 인증<br />
               ✔️ 12/04 스레드 회차 임시저장(게시는 직접)
             </div>
@@ -978,7 +1012,7 @@
     </section>
 
     <p class="foot">
-      핑구 비서실 · 2026.12.06 (일) 미노라멘 블로그 초안 추가 💕<br />
+      핑구 비서실 · 2026.12.06 (일) 새 소재 20편 반영 (핑티비 10 · 핑킥 10) 💕<br />
       완료된 건 바로 지우고, 새 소스는 2~3일 안에 올라온 것만 담아요.<br />
       <span style="color:#1f7d47; font-weight:800;">☑️ 완료 체크는 Cloudflare 서버에 저장돼요 — 핑구가 나중에 보고 정리해요.</span>
     </p>
@@ -1009,7 +1043,7 @@
       ],
       tone: '원음 100% · BGM 경쾌한 브라스 100~115BPM · 검정 바탕 흰 자막 · 하단 20~25% 비움 · 베스트 댓글 1개',
       gate: '이미 100만 뷰 넘은 쇼츠의 0~3초 훅만 참고 · 우리가 한 번도 안 올린 소재만',
-      slot: '토요일 오전 10:00~11:30 (주말 오전 피크)'
+      slot: '주말 오전 10:00~11:30 (주말 오전 피크)'
     },
     pingkick: {
       cls: 'kick', icon: '🎬', name: '핑킥', type: '해외 밈 · 실화',
@@ -1023,12 +1057,826 @@
       ],
       tone: '차분한 남성 TTS 1.1~1.2배속 · 원음 20~40% · 긴장→터짐 BGM · 파랑 계열 · 자막 10자 안팎',
       gate: '최근 3개월 내 원본 · 원본 좋아요 1만 이상 · 우리가 안 올린 소재만',
-      slot: '토요일 밤 22:30~23:00 (미국 오전 피크)'
+      slot: '주말 밤 22:30~23:00 (미국 오전 피크)'
     }
   };
 
   const ITEMS = [
     /* ================= 핑티비 ================= */
+    {
+      "id": "tv17",
+      "tab": "pingtv",
+      "no": "신규 ①",
+      "kind": "tv",
+      "fmt": "rank3",
+      "emotion": "웃음 😆",
+      "title": "지영쌤 취하면 이럼 (짠한형 EP.172)",
+      "mainTitle": {
+        "l1": "술 한 잔에",
+        "l2": "선생님이 달라짐"
+      },
+      "line": "20년 만에 술 마신 이지영쌤, 연애사→잔소리→선생님 3단 변신",
+      "summary": "수능 끝나고 20년 만에 술을 마시러 나온 1타 강사 이지영이 신동엽·정호철과 마시면서 ① 20대 연애사 ② 후배한테 듣는 잔소리 ③ 갑자기 '선생님'으로 돌변하는 3단 변화를 보여줘요. 공개 13일 만에 820만 뷰를 넘긴 이번 달 최고 화제작이고, 고정 댓글에 본인이 \"20살 이후로 이렇게 달린 것은 처음\"이라고 남겼어요.",
+      "cuts": [
+        "#3 26:18~26:26 — \"키 168cm에 몸무게 88kg이었어요\" (대학 때 전 남친 공개)",
+        "#2 36:59~37:09 — 정호철 \"근데 선생님 아무도 원샷 하라고 한 적 없어요…\"",
+        "#1 46:42~47:13 — \"어디서 개 꼰대가 나타났어\" → \"이런 세련된 꼰대가 필요해\"",
+        "쇼츠 0:50 = 인트로 2초 + 3구간 × 약 15초 + 엔딩"
+      ],
+      "titles": [
+        "지영쌤 취하면 이럼",
+        "20년 만에 술 마신 쌤"
+      ],
+      "subs": [
+        "20년 만에 한 잔",
+        "그런데 이분이",
+        "키 168에 88",
+        "그게 제 전 남친",
+        "대학 가면 잘생긴 사람",
+        "한 명도 없었어",
+        "다 사기꾼들이야",
+        "아무도 원샷 하래요?",
+        "한 적 없어요",
+        "어디서 개 꼰대가",
+        "나타났어"
+      ],
+      "hash": "#짠한형 #신동엽 #이지영 #정호철 #수능 #한국예능 #토크쇼 #웃긴영상 #쇼츠 #핑티비",
+      "warn": "욕설(\"개 꼰대\")은 비프 처리. 전 남친 신상(키·몸무게)은 방송에 나온 그대로만. 27:26 \"다 사기꾼들이야\"는 웃음 톤 유지로 자막 처리.",
+      "srcNote": "짠한형 EP.172 · 1:14:50 · 조회 8,209,889 · 쇼츠 0:50",
+      "date": "2026.11.23",
+      "views": "820만 회",
+      "len": "1:14:50",
+      "ch": "짠한형 신동엽",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "짠한형 EP.172 · 1:14:50 · 조회 8,209,889 · 좋아요 54,222 · 댓글 9,366",
+          "url": "https://www.youtube.com/watch?v=gUs71Y-m9h0",
+          "start": 1578,
+          "vid": "gUs71Y-m9h0"
+        }
+      ],
+      "introSource": {
+        "label": "신동엽·정호철을 KO시킨 이지영쌤의 주량 · 769만 · 12일 전 · 0~2초 원샷만",
+        "url": "https://www.youtube.com/shorts/mEX-tM3cFpY"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이지영 주량(같은 인물)",
+          "title": "신동엽·정호철을 KO시킨 이지영쌤의 주량",
+          "views": "769만",
+          "dur": "12일 전",
+          "url": "https://www.youtube.com/shorts/mEX-tM3cFpY"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "TEO 테오",
+          "title": "어머니가 새벽 4시에 딸을 깨운 이유",
+          "views": "707만",
+          "dur": "13일 전",
+          "url": "https://www.youtube.com/shorts/dErrjBrUM-c"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "TEO 테오",
+          "title": "가난하다고 놀려도 안 쫄았던 이유",
+          "views": "354만",
+          "dur": "11일 전",
+          "url": "https://www.youtube.com/shorts/9rFjYTvWuDs"
+        }
+      ]
+    },
+    {
+      "id": "tv18",
+      "tab": "pingtv",
+      "no": "신규 ②",
+      "kind": "tv",
+      "fmt": "rank3",
+      "emotion": "웃음 😆",
+      "title": "존박 입만 열면 웃김 (놀면 뭐하니 서울가요제)",
+      "mainTitle": {
+        "l1": "노래 한 소절에",
+        "l2": "스튜디오 뒤집힘"
+      },
+      "line": "'95 서울가요제 무대, 웃음 2번·소름 1번",
+      "summary": "'95 서울가요제 무대 모음 클립이에요. 이소라·거미·정은지가 함께 있는 자리에서 노래가 이어지고 중간중간 예능으로 판이 뒤집혀요. 어느 지점인지 시청자 댓글이 초로 찍어 줬어요.",
+      "cuts": [
+        "#3 2:03 — \"하하야 고맙다잉\" (하하가 무대를 깔아 준 장면)",
+        "#2 7:13 — \"존박 대세다 진짜 입만 열어도 너무 웃겨\"",
+        "#1 12:00 — \"정은지 고음 화음 + 마이크 거리… 성량이 얼마나 큰거냐\" (거미×정은지 듀엣)",
+        "쇼츠 0:45 = 랭킹 3개 × 12초 + 인트로 2초 + 엔딩"
+      ],
+      "titles": [
+        "존박 입만 열면 웃김",
+        "정은지 화음에 소름"
+      ],
+      "subs": [
+        "하하가 판 깔았네",
+        "입만 열어도 웃긴 사람",
+        "노래는 또 왜 잘해",
+        "이소라 앞에서",
+        "거미 옆에서",
+        "정은지 화음 터짐",
+        "마이크 멀리 잡았는데",
+        "소리가 더 커짐"
+      ],
+      "hash": "#놀면뭐하니 #서울가요제 #존박 #정은지 #거미 #이소라 #한국예능 #웃긴영상 #쇼츠 #핑티비",
+      "warn": "가사 자막은 넣지 말고 멘트·표정만(Content ID는 수익 제한으로 처리). 2:03 장면 정확한 대사는 프레임 한 번 더 확인.",
+      "srcNote": "놀면 뭐하니? (MBC 261205) · 15:33 · 조회 653,710 · 쇼츠 0:45",
+      "date": "2026.12.05",
+      "views": "65.4만 회",
+      "len": "15:33",
+      "ch": "놀면 뭐하니? (MBC)",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "MBC 놀면 뭐하니? 261205 · 15:33 · 조회 653,710 · 좋아요 2,924",
+          "url": "https://www.youtube.com/watch?v=vWVA7CrR7zw",
+          "start": 123,
+          "vid": "vWVA7CrR7zw"
+        }
+      ],
+      "introSource": {
+        "label": "코러스 등장에 치고 빠지는 박진주의 고급스킬 · 144만 · 2주 전 · 0~2초 '어?' 표정",
+        "url": "https://www.youtube.com/shorts/bDeBI1PaiSA"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "가수들한테 기립박수 받는 가미디언 유영우",
+          "title": "유영우 무대",
+          "views": "400만",
+          "dur": "2주 전",
+          "url": "https://www.youtube.com/shorts/ndF0LcZzRoY"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "박진주",
+          "title": "코러스 등장에 치고 빠지는 고급스킬",
+          "views": "144만",
+          "dur": "2주 전",
+          "url": "https://www.youtube.com/shorts/bDeBI1PaiSA"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이소라",
+          "title": "모두가 숨죽인 이소라 '흩어진 나날들'",
+          "views": "28만",
+          "dur": "2주 전",
+          "url": "https://www.youtube.com/shorts/lYLOYShNT2w"
+        }
+      ]
+    },
+    {
+      "id": "tv19",
+      "tab": "pingtv",
+      "no": "신규 ③",
+      "kind": "tv",
+      "fmt": "rank3",
+      "emotion": "웃픈 웃음 😆",
+      "title": "밥 먹다가 우는 남자 (침착맨 미생물 밥)",
+      "mainTitle": {
+        "l1": "미생물한테",
+        "l2": "밥 줬더니"
+      },
+      "line": "마녀스프 먹고 표정 무너지다 결국 우는 18분",
+      "summary": "침착맨이 '미생물'(유산균) 밥이라고 부르는 마녀스프를 직접 만들어 먹으면서 표정이 점점 어두워지고 결국 밥 먹다가 우는 18분이에요. 채널이 날짜별 먹방을 모아 만든 편이라 댓글에 \"돌아온 식욕감퇴 먹방\"이 달렸어요.",
+      "cuts": [
+        "#3 2:08 — 미생물 그래프가 냥이 모양이라는 댓글 (화면 자막 그래프 구간)",
+        "#2 4:59 — \"말투 왤케 미생물 같음\" (먹는 말투)",
+        "#1 15:25 — \"다른 미생물들은 신났어유~\" → 얼굴 감싸쥐는 장면 (초 확인 필요)",
+        "쇼츠 0:42"
+      ],
+      "titles": [
+        "밥 먹다가 우는 남자",
+        "미생물 밥 먹고 울음"
+      ],
+      "subs": [
+        "미생물 밥",
+        "오늘은 좀 낫겠지",
+        "한 입",
+        "표정이 왜 그래",
+        "그래프도 냥이야",
+        "말투까지 미생물",
+        "다른 미생물들은",
+        "신났어유",
+        "얼굴 감싸쥐고"
+      ],
+      "hash": "#침착맨 #미생물밥 #마녀스프 #먹방 #웃픈영상 #한국예능 #웃긴영상 #쇼츠 #핑티비",
+      "warn": "건강·식단 조언으로 읽히지 않게 — 자기 몸·자기 밥 얘기로만. 15:25 눈물 장면은 프레임으로 한 번 확인하고, 앞뒤 5초는 자막 최소화(웃음소리 살리기).",
+      "srcNote": "침착맨 · 18:07 · 조회 1,115,873 · 쇼츠 0:42",
+      "date": "2026.12.01",
+      "views": "111만 회",
+      "len": "18:07",
+      "ch": "침착맨",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "침착맨 · 18:07 · 조회 1,115,873 · 좋아요 4,854",
+          "url": "https://www.youtube.com/watch?v=0rAM6avf2lA",
+          "start": 128,
+          "vid": "0rAM6avf2lA"
+        }
+      ],
+      "introSource": {
+        "label": "수프 매너 · 1,413만 · 1개월 전 · 0~2초 수저 떠는 손만",
+        "url": "https://www.youtube.com/shorts/tCt6lY8KHhE"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "침착맨",
+          "title": "수프 매너",
+          "views": "1,413만",
+          "dur": "1개월 전",
+          "url": "https://www.youtube.com/shorts/tCt6lY8KHhE"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "마녀스프",
+          "title": "마녀스프는 이 영상으로 종결합니다",
+          "views": "431만",
+          "dur": "3년 전",
+          "url": "https://www.youtube.com/shorts/A56DNtPNvjk"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "요즘밈",
+          "title": "맛있었다 오늘 밥은…",
+          "views": "67만",
+          "dur": "4일 전",
+          "url": "https://www.youtube.com/shorts/rRNZCUiHf4E"
+        }
+      ]
+    },
+    {
+      "id": "tv20",
+      "tab": "pingtv",
+      "no": "신규 ④",
+      "kind": "tv",
+      "fmt": "compare",
+      "emotion": "웃음 😆",
+      "title": "미생물 밥 vs 시골 밥상 (상하 분할 비교)",
+      "mainTitle": {
+        "l1": "같이 먹는데",
+        "l2": "표정이 반대"
+      },
+      "line": "위는 무너지고 아래는 낭만 — 같은 '직접 차린 밥'",
+      "summary": "똑같이 \"직접 차린 밥\"인데 표정이 정반대인 두 장면을 위아래로 붙여요. 위는 미생물 밥 먹고 무너지는 침착맨, 아래는 마당에서 감 따고 옥상에서 꽃게찜을 차려 먹는 던·김대호의 시골 홈파티예요.",
+      "cuts": [
+        "위(침착맨) 4:59~5:12 — \"말투 미생물\" 구간 13초",
+        "아래(던·대호) 감 따기 → 상 차리기 13초 (정확한 초는 프레임으로 확인)",
+        "편집: 위/아래 번갈아 3회 컷백 → 마지막에 두 표정 동시에 2초",
+        "쇼츠 0:35"
+      ],
+      "titles": [
+        "미생물 밥 vs 시골 밥상",
+        "먹는 표정이 반대임"
+      ],
+      "subs": [
+        "직접 차린 밥",
+        "위는 미생물",
+        "아래는 시골",
+        "한 입 먹고",
+        "위는 무너짐",
+        "아래는 꽃게",
+        "같은 밥인데",
+        "표정이 반대"
+      ],
+      "hash": "#침착맨 #나혼자산다 #던 #김대호 #시골밥상 #먹방 #비교 #한국예능 #쇼츠 #핑티비",
+      "warn": "아래 클립은 방송사 화면 자막이 이미 있어 분할 위쪽 여백에만 자막. 김대호·던 얼굴이 작아지니 9:16에서 얼굴 크기 확인.",
+      "srcNote": "침착맨 18:07 (조회 1,115,873) + 엠뚜루마뚜루 〈나 혼자 산다〉 27:19 (조회 1,181,657) · 쇼츠 0:35",
+      "date": "2026.12.01",
+      "views": "111만 / 118만",
+      "len": "18:07 / 27:19",
+      "ch": "침착맨 / 엠뚜루마뚜루",
+      "sources": [
+        {
+          "role": "원본 A",
+          "label": "침착맨 · 18:07 · 조회 1,115,873 · 2026.12.01",
+          "url": "https://www.youtube.com/watch?v=0rAM6avf2lA",
+          "start": 299,
+          "vid": "0rAM6avf2lA"
+        },
+        {
+          "role": "원본 B",
+          "label": "엠뚜루마뚜루 〈나 혼자 산다〉 · 27:19 · 조회 1,181,657 · 2026.11.30 업로드(MBC 261127)",
+          "url": "https://www.youtube.com/watch?v=h-YOS1DNRew"
+        }
+      ],
+      "introSource": {
+        "label": "마녀스프 종결 · 431만 · 3년 전 · 1초만",
+        "url": "https://www.youtube.com/shorts/A56DNtPNvjk"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "침착맨",
+          "title": "수프 매너",
+          "views": "1,413만",
+          "dur": "1개월 전",
+          "url": "https://www.youtube.com/shorts/tCt6lY8KHhE"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "던·김신영",
+          "title": "세상 스윗한 감 서리",
+          "views": "181만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/sjo03BEyIOk"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "엠뚜루마뚜루",
+          "title": "먼저 터지는 게 김대호 속일까 즉석밥일까",
+          "views": "23만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/PNSOUwPKpfk"
+        }
+      ]
+    },
+    {
+      "id": "tv21",
+      "tab": "pingtv",
+      "no": "신규 ⑤",
+      "kind": "tv",
+      "fmt": "compare",
+      "emotion": "신기함 😮",
+      "title": "한국말 몰라도 따라함 (아일릿 3국 반응)",
+      "mainTitle": {
+        "l1": "이 노래 하나로",
+        "l2": "세 나라 반응"
+      },
+      "line": "한국 음방 → 일본 콜라보 → 유럽 교실, 똑같이 따라 부름",
+      "summary": "아일릿의 같은 곡이 이번 주에도 음악방송 5관왕을 하면서, 한국 음방·일본 AKB48 콜라보·유럽 초등학교 교실에서 똑같이 따라 불리는 장면을 3단으로 붙여요. 유럽 교실 영상은 \"유럽 초딩 수백 명 홀린 한국 노래\" 쇼츠로 363만 뷰가 났어요.",
+      "cuts": [
+        "① 음악중심 무대 0:00~0:10 (후렴 직전까지, 3:16 클립 기준)",
+        "② 청룡영화상 축하공연 후렴 10초 (4:13 클립, 정확한 초 확인 필요)",
+        "③ AKB48 쇼츠 후렴 10초",
+        "마지막 2초: 세 화면 동시 분할 · 쇼츠 0:35"
+      ],
+      "titles": [
+        "한국말 몰라도 따라함",
+        "유럽 애들이 부른 노래"
+      ],
+      "subs": [
+        "한국에서 먼저",
+        "일본에서도",
+        "유럽 교실에서도",
+        "같은 동작",
+        "같은 후렴",
+        "한국말 모르는데",
+        "다 따라함"
+      ],
+      "hash": "#아일릿 #ILLIT #음악중심 #청룡영화상 #AKB48 #케이팝 #릴레이댄스 #쇼츠 #핑티비",
+      "warn": "음악·안무 저작권은 수익 제한 처리, 가사 자막 금지 — 동작·표정만. 팬덤이 민감하니 \"표절·논란\" 뉘앙스 금지(사실 근거 없음). 제목에 곡명은 넣지 않기.",
+      "srcNote": "MBCkpop 음악중심 261205 3:16 (조회 711,329) + KBS 청룡영화상 4:13 (조회 1,955,893) + AKB48 쇼츠 292만 · 쇼츠 0:35",
+      "date": "2026.12.05",
+      "views": "71.1만 / 196만",
+      "len": "3:16 / 4:13",
+      "ch": "MBCkpop / KBS Entertain",
+      "sources": [
+        {
+          "role": "원본 A",
+          "label": "MBCkpop 〈쇼! 음악중심〉261205 · 3:16 · 조회 711,329 · 19시간 전",
+          "url": "https://www.youtube.com/watch?v=Kjw8Mggqyoc",
+          "start": 0,
+          "vid": "Kjw8Mggqyoc"
+        },
+        {
+          "role": "원본 B",
+          "label": "KBS Entertain 제47회 청룡영화상 축하공연 · 4:13 · 조회 1,955,893 · 10일 전",
+          "url": "https://www.youtube.com/watch?v=JHB-rgooTSo"
+        },
+        {
+          "role": "원본 C",
+          "label": "AKB48 콜라보 버전 쇼츠 · 292만 · 2일 전",
+          "url": "https://www.youtube.com/shorts/T8XWIN70irE"
+        }
+      ],
+      "introSource": {
+        "label": "유럽 초딩 수백명 홀린 한국 노래 · 363만 · 6일 전 · 0~2초 교실 함성",
+        "url": "https://www.youtube.com/shorts/k8IwxhnpXKg"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "유럽 교실",
+          "title": "유럽 초딩 수백명 홀린 한국 노래",
+          "views": "363만",
+          "dur": "6일 전",
+          "url": "https://www.youtube.com/shorts/k8IwxhnpXKg"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "AKB48 콜라보",
+          "title": "콜라보 버전",
+          "views": "292만",
+          "dur": "2일 전",
+          "url": "https://www.youtube.com/shorts/T8XWIN70irE"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "릴레이댄스",
+          "title": "릴레이댄스 하이라이트",
+          "views": "423만",
+          "dur": "3주 전",
+          "url": "https://www.youtube.com/shorts/9neNOjMjrMc"
+        }
+      ]
+    },
+    {
+      "id": "tv22",
+      "tab": "pingtv",
+      "no": "신규 ⑥",
+      "kind": "tv",
+      "fmt": "comment",
+      "emotion": "웃음 😆",
+      "title": "정호철 엄마 이름은? (짠한형 댓글 퀴즈)",
+      "mainTitle": {
+        "l1": "공자 맹자 노자",
+        "l2": "그다음이 문제"
+      },
+      "line": "방송에 실제로 나온 5지선다를 문제로만 던지는 20초",
+      "summary": "회차 마지막에 실제로 댓글 퀴즈가 나와요. 문제는 \"다음 중 개그맨 정호철의 모친 성함으로 옳은 것은?\"이고 보기가 ①공자 ②맹자 ③장자 ④노자 ⑤순자예요. 정답을 댓글로 맞힌 30명에게 짠한형 잔 세트를 준다고 방송에서 공지했어요.",
+      "cuts": [
+        "인트로 44:53 \"나 지금 중국 사상가 공자 만난 것 같은\" 1.5초만 (정답 노출 없이)",
+        "문제 제시 57:05 — 화면 자막 \"Q. 정호철의 모친 성함은? ①공자 ②맹자 ③장자 ④노자 ⑤순자\"",
+        "엔딩 57:06 — \"댓글에 정답 맞혀 주신 30분께는 짠한형 잔 세트\"",
+        "쇼츠 0:20 (참여형은 길면 이탈)"
+      ],
+      "titles": [
+        "정호철 엄마 이름은?",
+        "이거 맞히면 선물줌"
+      ],
+      "subs": [
+        "공자 맹자 노자",
+        "다음은 뭘까",
+        "정호철 엄마 이름",
+        "댓글에 적어줘",
+        "맞히면 선물"
+      ],
+      "hash": "#짠한형 #정호철 #신동엽 #퀴즈 #댓글퀴즈 #한국예능 #참여형 #쇼츠 #핑티비",
+      "warn": "정답(⑤순자)을 영상에 노출하지 않기 — 노출하면 댓글 참여가 죽어요. 우리가 선물을 준다는 식으로 쓰지 말고 \"방송에서 이렇게 냈다\"까지만.",
+      "srcNote": "짠한형 EP.172 · 1:14:50 · 조회 8,209,889 · 쇼츠 0:20",
+      "date": "2026.11.23",
+      "views": "820만 회",
+      "len": "1:14:50",
+      "ch": "짠한형 신동엽",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "짠한형 EP.172 · 1:14:50 · 57:05 퀴즈 구간",
+          "url": "https://www.youtube.com/watch?v=gUs71Y-m9h0",
+          "start": 3425,
+          "vid": "gUs71Y-m9h0"
+        }
+      ],
+      "introSource": {
+        "label": "이지영 어머니 이야기 · 707만 · 13일 전 · 0~1.5초 표정만",
+        "url": "https://www.youtube.com/shorts/dErrjBrUM-c"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이지영 주량",
+          "title": "신동엽·정호철을 KO시킨 이지영쌤의 주량",
+          "views": "769만",
+          "dur": "12일 전",
+          "url": "https://www.youtube.com/shorts/mEX-tM3cFpY"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "TEO 테오",
+          "title": "수능 풀다가 충격받고 갑자기 웃어버리는 이지영쌤",
+          "views": "747만",
+          "dur": "2주 전",
+          "url": "https://www.youtube.com/shorts/z58KvgQfz30"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "TEO 테오",
+          "title": "가난하다고 놀려도 안 쫄았던 이유",
+          "views": "354만",
+          "dur": "11일 전",
+          "url": "https://www.youtube.com/shorts/9rFjYTvWuDs"
+        }
+      ]
+    },
+    {
+      "id": "tv23",
+      "tab": "pingtv",
+      "no": "신규 ⑦",
+      "kind": "tv",
+      "fmt": "comment",
+      "emotion": "통쾌함 😎",
+      "title": "유재석이 참다가 함 (깡촌캉스2 EP.3)",
+      "mainTitle": {
+        "l1": "학부모 민원 얘기에",
+        "l2": "유느님이 한마디"
+      },
+      "line": "운동회 소음 민원에 유재석이 처음 꺼낸 소신발언",
+      "summary": "보령 시골집 둘째 날, 중간에 운동회 소음 민원 이야기가 나오고 유재석이 \"안 하던 소신발언\"을 해요. 댓글 최상위에 \"유느 소신발언 처음 들어봄\"(1.2천), \"운동회 시끄럽다고 민원 넣었다는 말에 유느님의 개념있는 한마디\"(2.2천)가 붙었어요.",
+      "cuts": [
+        "21:00 무렵 — 댓글이 타임스탬프로 찍은 지점 (운동회 민원 → 유재석 한마디)",
+        "발언 원문·정확한 초는 원본에서 21:00 전후 40초를 프레임으로 확인 먼저",
+        "쇼츠 0:35 = 발언 20초 + 질문 자막 10초 + 엔딩"
+      ],
+      "titles": [
+        "유재석이 참다가 함",
+        "운동회 민원에 한마디"
+      ],
+      "subs": [
+        "운동회 시끄럽다고",
+        "민원이 온대",
+        "유재석 표정 굳음",
+        "한마디 함",
+        "(원문 그대로)",
+        "여러분 생각은?"
+      ],
+      "hash": "#깡촌캉스 #유재석 #이동욱 #이상이 #뜬뜬 #한국예능 #소신발언 #쇼츠 #핑티비",
+      "warn": "학부모·교사·주민 누구도 편들어 비난하는 톤 금지. 유재석 발언은 원문 그대로만 쓰고 요약·각색하지 않기(이 채널은 원문 규칙).",
+      "srcNote": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · 조회 3,017,087 · 쇼츠 0:35",
+      "date": "2026.12.05",
+      "views": "302만 회",
+      "len": "1:51:18",
+      "ch": "뜬뜬",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · 조회 3,017,087 · 좋아요 29,021 · 댓글 2,527",
+          "url": "https://www.youtube.com/watch?v=2Lk0ACQBQ1U",
+          "start": 1260,
+          "vid": "2Lk0ACQBQ1U"
+        }
+      ],
+      "introSource": {
+        "label": "깡촌캉스2 이동욱 하이라이트 · 75만 · 0~2초 표정",
+        "url": "https://www.youtube.com/shorts/FXZb0R7BGfo"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "충청도식 시간 계산법",
+          "title": "식당에 10분 늦는다 하자 돌아온 충청도식 시간 계산법",
+          "views": "19만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/GzC7NuqWRRM"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이상이",
+          "title": "웃길 의도가 없는데 웃긴 이상이",
+          "views": "54만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/HqhW8IzxgRs"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이동욱",
+          "title": "깡촌캉스2 이동욱 하이라이트",
+          "views": "75만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/FXZb0R7BGfo"
+        }
+      ]
+    },
+    {
+      "id": "tv24",
+      "tab": "pingtv",
+      "no": "신규 ⑧",
+      "kind": "tv",
+      "fmt": "single",
+      "emotion": "감탄+웃음 😮😆",
+      "title": "매미 소리를 이렇게 냄 (라디오스타 최재림)",
+      "mainTitle": {
+        "l1": "뮤지컬 배우가",
+        "l2": "매미가 됨"
+      },
+      "line": "매미 소리를 뮤지컬식·트로트식으로 갈라 내는 동물 발성",
+      "summary": "뮤지컬 배우 최재림이 라디오스타에서 매미 소리를 '뮤지컬식'과 '트로트식'으로 갈라 내요. 30분 클립 중 매미 발성 부분만 떼면 30초 쇼츠가 됩니다.",
+      "cuts": [
+        "매미 발성 한 번(약 8초) + 두 번째 버전(약 8초) + 패널 리액션 4초",
+        "30:32 클립 안에서 \"매미\" 언급 지점 — 정확한 초는 원본에서 먼저 찾기",
+        "쇼츠 0:30"
+      ],
+      "titles": [
+        "매미 소리를 이렇게 냄",
+        "이걸 사람이 낸다고"
+      ],
+      "subs": [
+        "매미 소리",
+        "뮤지컬식으로",
+        "한 번 더",
+        "트로트식으로",
+        "이게 사람 소리"
+      ],
+      "hash": "#라디오스타 #최재림 #뮤지컬 #매미 #동물발성 #한국예능 #웃긴영상 #쇼츠 #핑티비",
+      "warn": "소리만으로 승부하는 컷 — 음량·잡음 확인 필수(자막보다 소리가 먼저). 30분 원본의 앞 잡담을 끌고 오면 이탈하니 반드시 발성 장면부터.",
+      "srcNote": "라디오스타 · 30:32 · 조회 292,604 · 9일 전(2026.11.25 방송) · 쇼츠 0:30",
+      "date": "2026.11.25",
+      "views": "29.3만 회",
+      "len": "30:32",
+      "ch": "라디오스타 (MBC)",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "라디오스타 · 30:32 · 조회 292,604 · 2026.11.25 방송",
+          "url": "https://www.youtube.com/watch?v=qsIafsbfDpg"
+        }
+      ],
+      "introSource": {
+        "label": "오케스트라랑 맞짱떠도 이기는 최재림 성량 · 30만 · 1년 전 · 0~2초 입 벌리는 순간",
+        "url": "https://www.youtube.com/shorts/FrnOpedTMa0"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "최재림",
+          "title": "라운드숄더 교정하다가 급발진",
+          "views": "199만",
+          "dur": "3년 전",
+          "url": "https://www.youtube.com/shorts/3WpcsSN4qqY"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "최재림",
+          "title": "오케스트라랑 맞짱떠도 이기는 최재림 성량",
+          "views": "30만",
+          "dur": "1년 전",
+          "url": "https://www.youtube.com/shorts/FrnOpedTMa0"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "최재림",
+          "title": "오페라의유령 최재림 미리보기",
+          "views": "8.5만",
+          "dur": "11일 전",
+          "url": "https://www.youtube.com/shorts/isBDH-YugL8"
+        }
+      ]
+    },
+    {
+      "id": "tv25",
+      "tab": "pingtv",
+      "no": "신규 ⑨",
+      "kind": "tv",
+      "fmt": "single",
+      "emotion": "웃음 😆",
+      "title": "10분 늦는다니까 (충청도식 계산법)",
+      "mainTitle": {
+        "l1": "10분 늦는다 하니",
+        "l2": "돌아온 대답이"
+      },
+      "line": "\"식당에 10분 늦는다\"고 했더니 돌아온 계산법",
+      "summary": "\"식당에 10분 늦는다\"고 했더니 충청도식 시간 계산법으로 돌아오는 대답이에요. 이상이 특유의 무표정·느린 말투로 계산이 굴러가서 웃음이 터지는 장면이고, 같은 회차에서 이상이 관련 쇼츠가 54만·20만 뷰로 따로 돌았어요.",
+      "cuts": [
+        "\"10분 늦는다\" 대사부터 대답까지 약 25초 (원본에서 대사로 찾기 — 초 확인 필요)",
+        "참고: 46:50 \"이상이 왤케 귀여움\" 댓글이 붙은 장면은 같은 인물 후반 컷으로 활용",
+        "쇼츠 0:30"
+      ],
+      "titles": [
+        "10분 늦는다니까",
+        "충청도식 계산법"
+      ],
+      "subs": [
+        "10분 늦는다니까",
+        "그래서 몇 시에",
+        "출발하면 돼",
+        "(대답 원문)",
+        "계산이 안 됨"
+      ],
+      "hash": "#깡촌캉스 #이상이 #유재석 #충청도 #뜬뜬 #한국예능 #웃긴영상 #쇼츠 #핑티비",
+      "warn": "사투리를 희화화하는 톤 금지 — '지역'이 아니라 '이 사람의 계산법'으로 웃기기. 19만 쇼츠와 컷이 겹치지 않게 뒤에 리액션 5초 더 붙이기.",
+      "srcNote": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · 조회 3,017,087 · 쇼츠 0:30",
+      "date": "2026.12.05",
+      "views": "302만 회",
+      "len": "1:51:18",
+      "ch": "뜬뜬",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · \"10분 늦는다\" 구간",
+          "url": "https://www.youtube.com/watch?v=2Lk0ACQBQ1U"
+        }
+      ],
+      "introSource": {
+        "label": "아무것도 모르는 이상이 때문에 폭발한 이동욱 · 7.9만 · 0~2초 이상이 무표정",
+        "url": "https://www.youtube.com/shorts/VrQi6ZZlbak"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "충청도식 시간 계산법",
+          "title": "식당에 10분 늦는다 하자 돌아온 충청도식 시간 계산법",
+          "views": "19만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/GzC7NuqWRRM"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이상이",
+          "title": "웃길 의도가 없는데 웃긴 이상이",
+          "views": "54만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/HqhW8IzxgRs"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "이상이",
+          "title": "깡촌캉스2 이상이 하이라이트",
+          "views": "20만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/bt562K3lNgA"
+        }
+      ]
+    },
+    {
+      "id": "tv26",
+      "tab": "pingtv",
+      "no": "신규 ⑩",
+      "kind": "tv",
+      "fmt": "single",
+      "emotion": "웃음 😆",
+      "title": "감 따다가 멍때림 (나 혼자 산다 던·대호)",
+      "mainTitle": {
+        "l1": "마당서 감 따고",
+        "l2": "옥상서 꽃게찜"
+      },
+      "line": "낭만 홈파티인데 갑자기 표정이 멍 — 던의 시그니처",
+      "summary": "던과 김대호가 시골집에서 마당 감을 따고 옥상에서 꽃게찜·꽃게조림을 차려 먹는 낭만 홈파티예요. 그런데 중간중간 던이 완전히 멍때리는 표정이 잡혀요. 예전에 던의 멍한 표정만 모은 쇼츠가 633만 뷰를 기록했을 만큼 이 표정은 이미 이 캐릭터의 시그니처예요.",
+      "cuts": [
+        "감 따는 장면 10초 + 멍때리는 클로즈업 3초 + 꽃게 상 7초",
+        "원본 27:19 중 마당/옥상 구간 — 정확한 초는 확인 필요",
+        "쇼츠 0:25"
+      ],
+      "titles": [
+        "감 따다가 멍때림",
+        "시골집 홈파티 난리"
+      ],
+      "subs": [
+        "마당에서 감 따고",
+        "옥상에서 꽃게찜",
+        "낭만 그 자체",
+        "근데 여기서",
+        "표정이 멍"
+      ],
+      "hash": "#나혼자산다 #던 #김대호 #시골집 #꽃게찜 #감따기 #한국예능 #웃긴영상 #쇼츠 #핑티비",
+      "warn": "방송사 화면 자막이 많아 위쪽 여백에만 자막. 인트로로 쓰는 633만 쇼츠와 장면이 겹치지 않게 본편은 꽃게·감 위주로.",
+      "srcNote": "엠뚜루마뚜루 〈나 혼자 산다〉· 27:19 · 조회 1,181,657 · 2026.11.30 업로드(MBC 261127) · 쇼츠 0:25",
+      "date": "2026.11.30",
+      "views": "118만 회",
+      "len": "27:19",
+      "ch": "엠뚜루마뚜루",
+      "sources": [
+        {
+          "role": "원본",
+          "label": "엠뚜루마뚜루 〈나 혼자 산다〉 · 27:19 · 조회 1,181,657",
+          "url": "https://www.youtube.com/watch?v=h-YOS1DNRew"
+        }
+      ],
+      "introSource": {
+        "label": "던 따라 멍때리는 햇님이 · 633만 · 4개월 전 · 0~2초 멍한 표정(인트로만)",
+        "url": "https://www.youtube.com/shorts/x34ccwRCg8w"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "던",
+          "title": "던 따라 멍때리는 햇님이",
+          "views": "633만",
+          "dur": "4개월 전",
+          "url": "https://www.youtube.com/shorts/x34ccwRCg8w"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "던·김신영",
+          "title": "세상 스윗한 감 서리",
+          "views": "181만",
+          "dur": "",
+          "url": "https://www.youtube.com/shorts/sjo03BEyIOk"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "던",
+          "title": "던이 김신영에게 요청한 음식",
+          "views": "151만",
+          "dur": "1개월 전",
+          "url": "https://www.youtube.com/shorts/nODVlZfjz18"
+        }
+      ]
+    },
     {
       id: "tv6",
       tab: "pingtv",
@@ -1202,7 +2050,6 @@
       tab: "pingtv",
       no: "신규 ② · 본편",
       kind: "tv",
-      badge: "토 오전 1순위",
       emotion: "웃음 😆",
       title: "경수 폰에 광수 신발만 3장 ㅋㅋ",
       mainTitle: {
@@ -1973,1073 +2820,794 @@
     },
     /* ================= 핑킥 ================= */
     {
-      id: "kk1",
-      tab: "pingkick",
-      no: "신규 ①",
-      kind: "kick",
-      emotion: "통쾌함 😤",
-      title: "크록스 하나 때문에 수갑 찬 엄마",
-      mainTitle: {
-        l1: "크록스 하나 때문에",
-        l2: "경찰까지 부른 엄마"
+      "id": "kk17",
+      "tab": "pingkick",
+      "no": "신규 ①",
+      "kind": "kick",
+      "fmt": "rank3",
+      "emotion": "웃음 😆",
+      "title": "말 안 통해도 터지는 해외 몸개그 TOP 3",
+      "mainTitle": {
+        "l1": "말 안 통해도",
+        "l2": "빵 터지는 3편"
       },
-      line: "크록스 하나 계산 안 하고 나가다 수갑 찼어요",
-      summary: "아기 크록스를 계산하지 않고 나가려는 엄마를 직원이 세웠고, 경찰까지 왔어요. 엄마가 \"크록스로 날 구금은 못 해요\"라며 버티다가 결국 유모차를 밀며 수갑을 찼어요.",
-      trims: [
+      "line": "자전거가 혼자 가고, 폼 잡다가 넘어지고, 사진 포즈가 이상해짐",
+      "summary": "다니엘 라벨은 말 한마디 없이 몸으로만 웃기는 크리에이터예요. 1위는 자전거를 타려는 순간 자전거가 혼자 앞으로 가버리고 남자는 빈 길에 남는 클립, 2위는 집 안에서 쿠션을 밟고 소파를 넘는 '생활 동작'을 알려주는 클립, 3위는 숲에서 사진 촬영 중인데 포즈가 점점 이상해지는 클립이에요.",
+      "cuts": [
+        "3위 → 2위 → 1위 순서로 붙이기",
+        "3위·2위는 앞 1초만 덜어내면 바로 동작이 나옴",
+        "1위는 자전거가 앞으로 빠지는 마지막 2초를 맨 앞 인트로로 한 번 더",
+        "1위 뒤 빈 길이 몇 초 남는데 그 여백이 웃음 포인트 — 지우지 않기"
+      ],
+      "titles": [
+        "자전거가 도망감",
+        "몸이 먼저 나감"
+      ],
+      "subs": [
+        "3위 숲에서 사진 찍어요",
+        "포즈가 점점 이상해요",
+        "2위 집에서 이렇게 넘어요",
+        "1위 자전거가 혼자 가요",
+        "남자는 그냥 서 있어요"
+      ],
+      "hash": "#해외밈 #몸개그 #DanielLaBelle #다니엘라벨 #랭킹 #TOP3 #웃긴영상 #쇼츠 #핑킥",
+      "warn": "다니엘 영상은 화면에 영어 자막이 이미 박혀 있어요. 원본 자막은 자르지 말고 위쪽 여백에만 한글 자막. 1위는 자전거가 빠진 뒤 빈 길이 웃음 포인트라 지우지 마세요.",
+      "srcNote": "Daniel LaBelle 원본 3개(3위·2위·1위) · 최신 2026-10-16~11-16 · 1위 조회 1,197.3만",
+      "date": "2026.11.16",
+      "views": "원본 1위 1,197만",
+      "len": "—",
+      "ch": "Daniel LaBelle",
+      "sources": [
         {
-          at: "00:52~01:05",
-          what: "계산 안 한 크록스 들고 나감",
-          hot: false
+          "role": "3위",
+          "label": "Daniel LaBelle · 조회 108.7만 · 2026-11-06 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/08e6dSlpuds"
         },
         {
-          at: "01:05~01:18",
-          what: "\"크록스로 날 구금은 못 해요\"",
-          hot: false
+          "role": "2위",
+          "label": "Daniel LaBelle · 조회 117.5만 · 2026-11-16 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/QGOjy_QgZB8"
         },
         {
-          at: "01:18~01:35",
-          what: "\"내 권리는 알아요\"",
-          hot: false
-        },
-        {
-          at: "01:35~01:40",
-          what: "수갑 채우고 유모차 미는 장면 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "01:35~01:58",
-          what: "결국 수갑 → 건물 밖으로",
-          hot: false
+          "role": "1위",
+          "label": "Daniel LaBelle · 조회 1,197.3만 · 2026-10-16 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/F1TTYah2J3w"
         }
       ],
-      titles: ["크록스 하나 때문에 수갑 찬 엄마", "계산 안 한 크록스로 경찰 부른 결과"],
-      subs: ["아기 크록스 하나를 계산 안 했어요", "크록스로 날 구금은 못 해요", "내 권리는 알아요", "결국 수갑을 찼어요"],
-      hash: "#해외밈 #보디캠 #미국경찰 #노르드스트롬 #크록스 #미국사건 #웃긴영상 #쇼츠 #핑킥",
-      warn: "실명·얼굴 가리기",
-      srcNote: "Bodycam Analyzed · 24:07 · 조회 103만 · 쇼츠 0:40",
-      date: "2026.12.02",
-      views: "103만 회",
-      len: "24:07",
-      shortLen: "0:40",
-      ch: "Bodycam Analyzed",
-      refs: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Daniel LaBelle · 92.0만 · 2026-10-31",
+        "url": "https://www.youtube.com/shorts/Bvs-i3PRDMQ"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (랭킹형이 터진 증거)",
+      "refs": [
         {
-          kind: "같은 포맷(보디캠 60초)",
-          ch: "Body Cam Activity",
-          views: "1,106만",
-          dur: "59초",
-          title: "Entitled daughter gets hit with reality 😳 #bodycam #police #shorts",
-          url: "https://www.youtube.com/shorts/ve1Qhy5mCmg"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭커",
+          "title": "역대급 자연스러운 실패",
+          "views": "13.4만",
+          "dur": "2026-11-27",
+          "url": "https://www.youtube.com/shorts/ie1nkb4-pu0"
         },
         {
-          kind: "같은 포맷(보디캠 60초)",
-          ch: "Code 3 Camera",
-          views: "54.2만",
-          dur: "47초",
-          title: "\"just A Smoke Break\" Turns Into a Felony Arrest #bodycam #cops #shorts",
-          url: "https://www.youtube.com/shorts/PdaSviZnMVE"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭커",
+          "title": "역대급 짜릿한 버저비터",
+          "views": "76.0만",
+          "dur": "2026-11-26",
+          "url": "https://www.youtube.com/shorts/G2YEWSwFvnI"
         },
         {
-          kind: "크록스 사건·다른 클립",
-          ch: "Hood Incidents",
-          views: "2.6만",
-          dur: "12초",
-          title: "He Swore It WASN'T Him… Then The Cop Said 'THAT'S YOUR CROCS'😭",
-          url: "https://www.youtube.com/shorts/hbh5TW9iFVw"
-        }
-      ],
-      sources: [
-        {
-          label: "원본 (Bodycam Analyzed · 24:07)",
-          url: "https://www.youtube.com/watch?v=uQc-Z8RgFrk",
-          start: 95,
-          vid: "uQc-Z8RgFrk"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭킹",
+          "title": "역대급 반전있는 사람들 TOP4",
+          "views": "4.8만",
+          "dur": "2026-11-11",
+          "url": "https://www.youtube.com/shorts/3iU-9BA2ybk"
         }
       ]
     },
     {
-      id: "kk2",
-      tab: "pingkick",
-      no: "신규 ②",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "발밑이 유리인 협곡 미끄럼틀 POV",
-      mainTitle: {
-        l1: "발밑이 유리인",
-        l2: "협곡 미끄럼틀"
+      "id": "kk18",
+      "tab": "pingkick",
+      "no": "신규 ②",
+      "kind": "kick",
+      "fmt": "rank3",
+      "emotion": "웃음 😆",
+      "title": "외국 할머니한테 하면 안 되는 장난 TOP 3",
+      "mainTitle": {
+        "l1": "할머니 표정이",
+        "l2": "안 바뀜"
       },
-      line: "발밑이 전부 유리인 협곡 미끄럼틀 POV예요",
-      summary: "중국 장가계 협곡의 유리 미끄럼틀을 탄 POV 영상이에요. 발밑으로 협곡이 다 보이는데, 1분 넘게 앞사람 빨간 점퍼만 따라 내려가요.",
-      trims: [
+      "line": "유명 가수가 왔는데도 할머니는 안 웃어요",
+      "summary": "로스 스미스의 100세 할머니 시리즈예요. 1위는 세계적인 가수가 100세 할머니를 만나 인사하고 안아주는 장면, 2위는 세계적인 스케이트 선수가 할머니를 보드에 태워 잡아주는 장면, 3위는 크리스마스 선물 목록을 할머니가 읽어주는 장면이에요.",
+      "cuts": [
+        "3위는 앞 5초(선물 목록 읽기 시작)부터, 2위는 보드에 발 올리는 순간부터, 1위는 할머니 등장 컷부터",
+        "1위 할머니 표정 2초를 맨 앞 인트로로 깔면 초반 이탈이 줄어요",
+        "보너스 컷: 압정 박은 반바지 입고 \"이거 내가 발명했다\" 클립을 2번에 한 컷 끼우면 \"할머니 3연타\""
+      ],
+      "titles": [
+        "할머니가 더 셈",
+        "100살인데요"
+      ],
+      "subs": [
+        "3위 선물 목록 읽어줘요",
+        "2위 100살에 보드 타요",
+        "1위 유명 가수가 왔어요",
+        "할머니는 안 웃어요"
+      ],
+      "hash": "#해외밈 #할머니 #RossSmith #로스스미스 #랭킹 #TOP3 #웃긴영상 #쇼츠 #핑킥",
+      "warn": "연예인 실명을 제목·자막에 쓰지 마세요(초상권·저작권 리스크). \"유명 가수\", \"세계적인 스케이터\"로만. 3위는 영어 대사가 많아 한글 자막이 길어지니 위쪽 두 줄에서 끊으세요.",
+      "srcNote": "Ross Smith 원본 3개 + 보너스 컷 · 2026-11-09~11-29 · 1위 조회 1,089.7만 · 길이 22~33초",
+      "date": "2026.11.29",
+      "views": "원본 1위 1,089만",
+      "len": "22~33초",
+      "ch": "Ross Smith",
+      "sources": [
         {
-          at: "00:00~00:16",
-          what: "입구, \"앉으세요\" 안내",
-          hot: false
+          "role": "3위",
+          "label": "Ross Smith · 조회 16.9만 · 2026-11-29 · 33초 · 0:05부터",
+          "url": "https://www.youtube.com/shorts/n-ieGmUebu8"
         },
         {
-          at: "00:16~00:33",
-          what: "발밑이 유리, 아래 협곡",
-          hot: false
+          "role": "2위",
+          "label": "Ross Smith · 조회 84.0만 · 2026-11-09 · 22초 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/huELJuKnqmc"
         },
         {
-          at: "00:33~00:40",
-          what: "앞사람 빨간 점퍼 따라 출발 (첫 2초)",
-          hot: true
+          "role": "1위",
+          "label": "Ross Smith · 조회 1,089.7만 · 2026-11-12 · 28초 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/1JEej5eenA4"
         },
         {
-          at: "00:55~01:20",
-          what: "급커브, 손잡이 꽉 잡기",
-          hot: false
-        },
-        {
-          at: "01:20~01:33",
-          what: "끝에서 일어나 웃음",
-          hot: false
+          "role": "보너스",
+          "label": "같은 할머니 · 압정 박은 반바지 \"이거 내가 발명했다\" · 1,996.3만 · 2026-11-06 · 22초 (재생 화면 확인)",
+          "url": "https://www.youtube.com/shorts/Snp5c6IwvAk"
         }
       ],
-      titles: ["발밑이 유리인 협곡 미끄럼틀 POV", "1분 내내 앞사람 등짝만 보임 ㅋㅋ"],
-      subs: ["발밑이 전부 유리예요", "아래가 협곡이에요", "앞사람 따라 1분째"],
-      hash: "#해외밈 #장가계 #중국여행 #미끄럼틀 #POV #웃긴영상 #쇼츠 #핑킥",
-      srcNote: "ViralHog · 1:33 · 조회 38만 · 쇼츠 0:45",
-      date: "2026.12.01",
-      views: "38만 회 (12/05 실측)",
-      len: "1:33",
-      shortLen: "0:45",
-      ch: "ViralHog",
-      refs: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Ross Smith · 214.0만 · 2026-10-07 · 17초",
+        "url": "https://www.youtube.com/shorts/I-v7l6QuZQw"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 소재·같은 포맷)",
+      "refs": [
         {
-          kind: "같은 장소(장가계 유리다리)",
-          ch: "Zhangjiajie Bungee Jumping",
-          views: "303.7만",
-          dur: "1분42초",
-          title: "Don't cry, sister, come on! #Bungee jumping on the glass bridge at Zhangjiajie",
-          url: "https://www.youtube.com/shorts/swWXlfleepE"
+          "kind": "한국어 레퍼런스",
+          "ch": "쇼잉",
+          "title": "손자 놀릴 날만 기다린 것 같은 할머니의 장난",
+          "views": "135.0만",
+          "dur": "2026-12-02 · 24초",
+          "url": "https://www.youtube.com/shorts/1-AQsQvi278"
         },
         {
-          kind: "같은 소재(같은 미끄럼틀)",
-          ch: "Sotiris Kaloterakis",
-          views: "4.6만",
-          dur: "17초",
-          title: "Sliding Down a Mountain in Zhangjiajie, China! 🇨🇳 | Insta360 X5",
-          url: "https://www.youtube.com/shorts/-k9F23cISgY"
+          "kind": "한국어 레퍼런스",
+          "ch": "상구월드",
+          "title": "할머니한테 절대 하면 안 되는 장난",
+          "views": "117.8만",
+          "dur": "2026-12-04 · 26초",
+          "url": "https://www.youtube.com/shorts/xmvROkg0yBk"
         },
         {
-          kind: "같은 소재(같은 미끄럼틀)",
-          ch: "Wilko Wanders",
-          views: "1.1만",
-          dur: "59초",
-          title: "Adult Slide at Zhangjiajie Grand Canyon. Would you ride this or take the lift down?",
-          url: "https://www.youtube.com/shorts/hFKfSNxz4Og"
-        }
-      ],
-      sources: [
-        {
-          label: "원본 (ViralHog · 1:33 · 38.3만)",
-          url: "https://www.youtube.com/shorts/hinU6OUITXM",
-          start: 33,
-          vid: "hinU6OUITXM"
+          "kind": "한국어 레퍼런스",
+          "ch": "갑질킬러",
+          "title": "할머니 어깨 잡은 손녀, 뭘 하려나 했는데..",
+          "views": "68.9만",
+          "dur": "2026-12-01 · 18초",
+          "url": "https://www.youtube.com/shorts/MtkNlNeFDQM"
         }
       ]
     },
     {
-      id: "kk3",
-      tab: "pingkick",
-      no: "신규 ③",
-      kind: "kick",
-      emotion: "웃음 😆",
-      title: "썰매 타고 내려갔는데 사슴이 길에 ㅋㅋ",
-      mainTitle: {
-        l1: "썰매 타고 내려갔더니",
-        l2: "사슴이 길을 막음"
+      "id": "kk19",
+      "tab": "pingkick",
+      "no": "신규 ③",
+      "kind": "kick",
+      "fmt": "rank3",
+      "emotion": "놀라움 😮",
+      "title": "가짜 케이크 감별 TOP 3",
+      "mainTitle": {
+        "l1": "이거 케이크",
+        "l2": "맞아?"
       },
-      line: "썰매 타고 내려갔는데 사슴이 길을 막고 있었어요",
-      summary: "눈밭에서 썰매를 타고 신나게 내려갔는데 사슴이 길 한복판에 서 있었어요. 썰매가 멈칫하고, 사슴은 오히려 당황한 얼굴이었어요.",
-      trims: [
+      "line": "전자레인지 안에 작은 남자, 카페 첫 방문, 그리고 잘리는 물건",
+      "summary": "잭 킹의 \"이게 진짜인지 케이크인지\" 시리즈예요. 3위는 전자레인지 문을 열면 컵라면과 그 옆에 서 있는 아주 작은 남자가 있고, 2위는 고급 카페에 처음 간 남자가 남다른 자세로 서 있고, 1위는 두 사람이 물건을 두고 \"이 중에 뭐가 진짜냐\"고 맞히는데 마지막에 하나가 잘려서 케이크인 게 드러나는 장면이에요.",
+      "cuts": [
+        "1위는 물건이 잘리기 1초 전부터 시작해야 반전이 살아요",
+        "2위는 문 열고 들어오는 첫 컷부터, 3위는 문이 열리는 마지막 5초만 써도 됨",
+        "인트로는 1위의 \"잘리는 1초\"를 맨 앞에"
+      ],
+      "titles": [
+        "케이크인 줄 알았음",
+        "손대기 전에 봐"
+      ],
+      "subs": [
+        "3위 전자레인지 열어봐요",
+        "2위 카페 첫 방문인데",
+        "1위 이거 진짜예요",
+        "아니면 케이크예요"
+      ],
+      "hash": "#해외밈 #ZachKing #잭킹 #케이크 #마술 #랭킹 #TOP3 #놀라운영상 #쇼츠 #핑킥",
+      "warn": "잭 킹 영상은 대사가 없어서 자막을 설명으로 채우면 재미가 죽어요. 상황 한 줄씩만. 1위는 반전이 마지막 2초라 결론을 자막으로 먼저 말하지 마세요.",
+      "srcNote": "Zach King 원본 3개(3위·2위·1위) · 2026-11-11~11-18 · 1위 조회 2,837.9만",
+      "date": "2026.11.18",
+      "views": "원본 1위 2,837만",
+      "len": "—",
+      "ch": "Zach King",
+      "sources": [
         {
-          at: "00:00~00:04",
-          what: "눈밭 언덕에서 썰매 출발",
-          hot: false
+          "role": "3위",
+          "label": "Zach King · 조회 871.9만 · 2026-11-18 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/rwZvOMVEX2Q"
         },
         {
-          at: "00:04~00:08",
-          what: "속도 붙는 썰매, 앞에 형체",
-          hot: false
+          "role": "2위",
+          "label": "Zach King · 조회 1,611.4만 · 2026-11-15 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/lWPV36cIULw"
         },
         {
-          at: "00:08~00:10",
-          what: "사슴이 길 한복판 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "00:10~00:13",
-          what: "웃음 터지는 현장음",
-          hot: false
+          "role": "1위",
+          "label": "Zach King · 조회 2,837.9만 · 2026-11-11 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/LRT5ng-SW3g"
         }
       ],
-      titles: ["썰매 타고 내려갔는데 사슴이 길에 ㅋㅋ", "사슴 있는 데서 썰매 타면 안 되는 이유"],
-      subs: ["겨울이라 썰매 탔어요", "근데 앞에 뭐가 서 있어요", "여긴 사슴 길이었어요"],
-      hash: "#해외밈 #겨울 #눈 #사슴 #썰매 #웃긴영상 #실패영상 #쇼츠 #핑킥",
-      srcNote: "America's Funniest Home Videos · 0:13 · 조회 102만 · 쇼츠 0:11",
-      date: "2026.12.02",
-      views: "102만 회 (12/05 실측)",
-      len: "0:13",
-      shortLen: "0:11",
-      ch: "America's Funniest Home Videos",
-      refs: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Zach King · 1,137.4만 · 2026-12-01",
+        "url": "https://www.youtube.com/shorts/kc2J5-898aA"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (랭킹형)",
+      "refs": [
         {
-          kind: "같은 채널(AFV)",
-          ch: "AFV",
-          views: "90.2만",
-          dur: "22초",
-          title: "You'll never guess what flees the scene 😂",
-          url: "https://www.youtube.com/shorts/oqZN75ROhxU"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭커",
+          "title": "역대급 인터넷 밈 모먼트",
+          "views": "5.0만",
+          "dur": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/8B_Z-uSxhB4"
         },
         {
-          kind: "같은 포맷(사슴 실패)",
-          ch: "KLR Productions",
-          views: "270.1만",
-          dur: "8초",
-          title: "Deer vs. Trampoline",
-          url: "https://www.youtube.com/shorts/BKQwNd9rXio"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭커",
+          "title": "역대급 체조 위기모면",
+          "views": "45.2만",
+          "dur": "2026-11-23",
+          "url": "https://www.youtube.com/shorts/eSa7AgRWyo8"
         },
         {
-          kind: "같은 상황(트랙에 사슴)",
-          ch: "Real Life Caught",
-          views: "2.3만",
-          dur: "9초",
-          title: "Bobsled practice interrupted by a deer on the track",
-          url: "https://www.youtube.com/shorts/UyJqbwMKtYg"
-        }
-      ],
-      sources: [
-        {
-          label: "원본 (AFV · 0:13 · 102만)",
-          url: "https://www.youtube.com/shorts/ditLraYvlV4",
-          start: 8,
-          vid: "ditLraYvlV4"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭킹",
+          "title": "역대급 반전있는 사람들 TOP4",
+          "views": "4.8만",
+          "dur": "2026-11-11",
+          "url": "https://www.youtube.com/shorts/3iU-9BA2ybk"
         }
       ]
     },
     {
-      id: "kk4",
-      tab: "pingkick",
-      no: "신규 ④",
-      kind: "kick",
-      badge: "토 밤 1순위",
-      emotion: "웃음 😆",
-      title: "형 자는 사이 과자 훔쳐가는 손 ㅋㅋ",
-      mainTitle: {
-        l1: "형 자는 사이 과자",
-        l2: "훔쳐가는 손 ㅋㅋㅋ"
+      "id": "kk20",
+      "tab": "pingkick",
+      "no": "신규 ④",
+      "kind": "kick",
+      "fmt": "compare",
+      "emotion": "웃음 😆",
+      "title": "고양이 vs 강아지, 말썽 피우고 당당",
+      "mainTitle": {
+        "l1": "같은 상황인데",
+        "l2": "반응이 다름"
       },
-      line: "형 자는 사이 과자를 집어가는데 손이 너무 빨라요",
-      summary: "형이 소파에서 자는 사이 동생이 과자를 하나 집어가는데, 손이 너무 빨라서 봉지가 순식간에 사라져요. 그 순간에 형이 눈을 떠요.",
-      trims: [
+      "line": "산타를 뜯어놓고 둘 다 누워서 쳐다봄 — 안 미안해함",
+      "summary": "\"말썽 피우고도 당당한 반응\"을 강아지·고양이로 나란히 붙이는 비교형이에요. 강아지는 산타 인형을 온몸으로 뜯어놓고 두 마리가 나란히 누워서 쳐다보고, 고양이는 소파 안에서 새끼 고양이들이 얼굴만 쏙 내밀고 있어요. 마지막에 \"둘 다 안 미안해함\" 한 줄로 닫아요.",
+      "cuts": [
+        "강아지 파트: 어질러진 바닥 + 누워서 쳐다보는 3초",
+        "고양이 파트: 소파에서 얼굴 내미는 2초",
+        "사이에 0.3초 검정 화면 + \"냥\" / \"멍\" 자막으로 구분"
+      ],
+      "titles": [
+        "고양이는 안 함",
+        "강아지만 당함"
+      ],
+      "subs": [
+        "강아지가 산타를 뜯었어요",
+        "둘 다 누워서 쳐다봐요",
+        "고양이는 소파에 숨어요",
+        "둘 다 안 미안해함"
+      ],
+      "hash": "#해외밈 #고양이 #강아지 #반려동물 #크리스마스 #비교 #동물영상 #쇼츠 #핑킥",
+      "warn": "원본 조회수가 17.5만·10.7만으로 낮아요(포맷 검증용). 대신 한국어 레퍼런스가 100만 단위라 포맷은 이미 검증됨. 두 클립 비율이 다르면 9:16으로 억지로 늘리지 말고 위아래 여백에 제목을 올리세요.",
+      "srcNote": "The Pet Collective 원본 2개 · 2026-12-03 / 12-05 · 조회 17.5만 / 10.7만 · 크리스마스 시즌 소재",
+      "date": "2026.12.05",
+      "views": "원본 17.5만 / 10.7만",
+      "len": "—",
+      "ch": "The Pet Collective",
+      "sources": [
         {
-          at: "00:00~00:03",
-          what: "소파에서 자는 형",
-          hot: false
+          "role": "강아지",
+          "label": "The Pet Collective · 조회 17.5만 · 좋아요 2.8천 · 2026-12-03",
+          "url": "https://www.youtube.com/shorts/oHBBS-fciJ8"
         },
         {
-          at: "00:03~00:06",
-          what: "손이 과자 봉지로",
-          hot: false
-        },
-        {
-          at: "00:06~00:08",
-          what: "봉지가 번쩍 사라짐 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "00:08~00:10",
-          what: "형이 눈 뜸",
-          hot: false
+          "role": "고양이",
+          "label": "The Pet Collective · 조회 10.7만 · 2026-12-05",
+          "url": "https://www.youtube.com/shorts/-1cYznSLFVc"
         }
       ],
-      titles: ["형 자는 사이 과자 훔쳐가는 손 ㅋㅋ", "10초에 568만 뷰 터진 이유"],
-      subs: ["형이 자고 있어요", "과자 하나만", "번개처럼 사라졌어요", "형이 눈을 떴어요"],
-      hash: "#해외밈 #미국 #GJShortz #웃긴영상 #과자 #장난 #쇼츠 #핑킥",
-      warn: "원본 영어 자막 위치 피해서 위쪽에만",
-      srcNote: "GJShortz · 0:10 · 조회 568만 · 쇼츠 0:10",
-      date: "2026.12.03",
-      views: "568만 회 (12/05 실측)",
-      len: "0:10",
-      shortLen: "0:10",
-      ch: "GJShortz",
-      refs: [
+      "introSource": {
+        "label": "같은 채널 다른 영상 · The Pet Collective · 8.3만 · 2026-12-04",
+        "url": "https://www.youtube.com/shorts/Gi2MegNyMn8"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
         {
-          kind: "같은 채널·같은 포맷",
-          ch: "GJShortz",
-          views: "1,856만",
-          dur: "22초",
-          title: "this class took the challenge way too far 🤣💚 #usa",
-          url: "https://www.youtube.com/shorts/Lf_TkWiKV80"
+          "kind": "한국어 레퍼런스",
+          "ch": "애니멀숏츠",
+          "title": "댕댕이 주인이 홈캠을 보고 배신감을 느낀 이유",
+          "views": "114.6만",
+          "dur": "2026-10-07",
+          "url": "https://www.youtube.com/shorts/JmCha3fgEO4"
         },
         {
-          kind: "같은 채널·같은 포맷",
-          ch: "GJShortz",
-          views: "38.4만",
-          dur: "21초",
-          title: "this girl is already living in the future 😄🩷 #usa",
-          url: "https://www.youtube.com/shorts/LzDLbQ0SXEM"
+          "kind": "한국어 레퍼런스",
+          "ch": "요즘밈",
+          "title": "의외로 헷갈린다는 '강아지 바디랭귀지'",
+          "views": "18.1만",
+          "dur": "2026-12-01",
+          "url": "https://www.youtube.com/shorts/ny2eWXhJHZQ"
         },
         {
-          kind: "같은 채널·같은 포맷",
-          ch: "GJShortz",
-          views: "28.7만",
-          dur: "20초",
-          title: "this mom knew who to call 😂💚 #usa",
-          url: "https://www.youtube.com/shorts/8uS4owfTN90"
-        }
-      ],
-      sources: [
-        {
-          label: "원본 (GJShortz · 0:10 · 568만)",
-          url: "https://www.youtube.com/shorts/jAds-vp_U5c",
-          start: 6,
-          vid: "jAds-vp_U5c"
+          "kind": "한국어 레퍼런스",
+          "ch": "애니멀숏츠",
+          "title": "태어나서 길냥이를 처음 만난 집냥이의 반응",
+          "views": "10.5만",
+          "dur": "2026-11-08",
+          "url": "https://www.youtube.com/shorts/_oAP51p_XqY"
         }
       ]
     },
     {
-      id: "kk5",
-      tab: "pingkick",
-      no: "신규 ⑤",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "제일 미친 물건 대회에 근조화환 ㅋㅋ",
-      mainTitle: {
-        l1: "교실에 근조화환",
-        l2: "들고 온 학생 ㅋㅋ"
+      "id": "kk21",
+      "tab": "pingkick",
+      "no": "신규 ⑤",
+      "kind": "kick",
+      "fmt": "compare",
+      "emotion": "웃음 😆",
+      "title": "코스튬별 사탕 받는 법",
+      "mainTitle": {
+        "l1": "옷만 바꿨는데",
+        "l2": "결과가 다름"
       },
-      line: "교실 대회에 근조화환을 들고 왔어요",
-      summary: "수업에서 \"제일 미친 물건 가져오기\" 대회를 열었는데 한 학생이 근조화환을 들고 왔어요. 그다음은 랍스터, 마지막은 자전거까지 나왔어요.",
-      trims: [
+      "line": "같은 길, 같은 사람인데 옷만 바꿔 입으면 걸음·표정·캔디가 다 달라짐",
+      "summary": "다니엘 라벨이 같은 길에서 코스튬만 바꿔 입고 캔디를 받는 장면을 이어 붙인 비교형이에요. 의상마다 걷는 속도·자세·표정이 달라져서 같은 상황인데 결과가 달라져요. \"너는 어느 코스튬?\"으로 댓글을 유도하기도 좋아요.",
+      "cuts": [
+        "코스튬 3벌만 골라 2초씩, 총 8~10초",
+        "각 코스튬 전환에 0.2초 흰 화면 + 의상 이름 자막",
+        "맨 앞에 제일 웃긴 의상 1초를 인트로로"
+      ],
+      "titles": [
+        "옷이 다임",
+        "이건 반칙임"
+      ],
+      "subs": [
+        "같은 길인데 옷이 달라요",
+        "이 옷은 걸음이 달라요",
+        "이 옷은 표정이 달라요",
+        "받는 캔디도 달라요"
+      ],
+      "hash": "#해외밈 #DanielLaBelle #다니엘라벨 #코스튬 #할로윈 #비교 #웃긴영상 #쇼츠 #핑킥",
+      "warn": "할로윈 시즌이 지나 \"지금 유행\" 느낌은 약해요. 대신 코스튬 자체가 웃겨서 계절 없이 먹히는 타입. 아이들이 나오면 설명란에 \"출처 Youtube @DanielLaBelle\" 표기를 꼭 넣으세요.",
+      "srcNote": "Daniel LaBelle · 조회 92.0만 · 2026-10-31 · 0:00부터 · 인트로 별도 컷 있음",
+      "date": "2026-10-31",
+      "views": "92.0만 회",
+      "len": "—",
+      "ch": "Daniel LaBelle",
+      "sources": [
         {
-          at: "00:01~00:11",
-          what: "교실, \"미친 물건 가져오기\" 대회",
-          hot: false
-        },
-        {
-          at: "00:11~00:21",
-          what: "근조화환 등장",
-          hot: false
-        },
-        {
-          at: "00:21~00:28",
-          what: "랍스터 등장",
-          hot: false
-        },
-        {
-          at: "00:28~00:32",
-          what: "자전거 끌고 교실로 (첫 2초)",
-          hot: true
+          "role": "원본",
+          "label": "Daniel LaBelle · 조회 92.0만 · 2026-10-31 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/Bvs-i3PRDMQ"
         }
       ],
-      titles: ["제일 미친 물건 대회에 근조화환 ㅋㅋ", "근조화환에 랍스터에 자전거까지"],
-      subs: ["미친 물건 가져오기 대회", "첫 번째는 근조화환", "두 번째는 랍스터", "마지막은 자전거"],
-      hash: "#해외밈 #미국 #GJShortz #수업 #교실 #웃긴영상 #근조화환 #쇼츠 #핑킥",
-      srcNote: "GJShortz · 0:34 · 조회 250만 · 쇼츠 0:34",
-      date: "2026.12.02",
-      views: "250만 회 (12/05 실측)",
-      len: "0:34",
-      shortLen: "0:34",
-      ch: "GJShortz",
-      refs: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Daniel LaBelle · 50.8만 · 2026-11-13",
+        "url": "https://www.youtube.com/shorts/lBOz0xbdayA"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (코스튬·분장 비교가 터진 증거)",
+      "refs": [
         {
-          kind: "같은 채널·같은 시리즈",
-          ch: "GJShortz",
-          views: "800.5만",
-          dur: "21초",
-          title: "this class had the most random competition 😭💚 #usa",
-          url: "https://www.youtube.com/shorts/UxWakqOh6Zs"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭킹",
+          "title": "역대급 고퀄리티 코스프레 장인 TOP4",
+          "views": "84.1만",
+          "dur": "2026-10-30",
+          "url": "https://www.youtube.com/shorts/bVbcpU_XJoE"
         },
         {
-          kind: "같은 채널·같은 시리즈",
-          ch: "GJShortz",
-          views: "178.9만",
-          dur: "20초",
-          title: "this class brought the weirdest things to school 🤣🩷 #usa",
-          url: "https://www.youtube.com/shorts/fCiHHbU8R_k"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭킹",
+          "title": "역대급 고퀄리티 코스프레 장인 TOP5",
+          "views": "32.5만",
+          "dur": "2026-11-05",
+          "url": "https://www.youtube.com/shorts/BTdeRjwmmxA"
         },
         {
-          kind: "같은 채널·같은 시리즈",
-          ch: "GJShortz",
-          views: "1,856만",
-          dur: "22초",
-          title: "this class took the challenge way too far 🤣💚 #usa",
-          url: "https://www.youtube.com/shorts/Lf_TkWiKV80"
-        }
-      ],
-      sources: [
-        {
-          label: "원본 (GJShortz · 0:34 · 250만)",
-          url: "https://www.youtube.com/shorts/oDmufC6Rlv0",
-          start: 0,
-          vid: "oDmufC6Rlv0"
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭킹",
+          "title": "역대급 코스어들 모먼트 TOP4",
+          "views": "6.5만",
+          "dur": "2026-11-27",
+          "url": "https://www.youtube.com/shorts/h5z8Qi646Sc"
         }
       ]
     },
     {
-      id: "kk6",
-      tab: "pingkick",
-      no: "신규 ⑥",
-      kind: "kick",
-      emotion: "통쾌함 😤",
-      title: "부품 훔친 커플이 다음 날 경찰 눈앞에",
-      mainTitle: {
-        l1: "부품 훔친 커플",
-        l2: "경찰 앞에 딱 나타남"
+      "id": "kk22",
+      "tab": "pingkick",
+      "no": "신규 ⑥",
+      "kind": "kick",
+      "fmt": "comment",
+      "emotion": "어이없음 😑",
+      "title": "너라면 어떡함?",
+      "mainTitle": {
+        "l1": "이 상황이면",
+        "l2": "어떡하실?"
       },
-      line: "부품 훔친 커플 차가 다음 날 경찰 앞에 들어왔어요",
-      summary: "한밤중에 트럭 부품을 뜯어간 커플의 차가, 다음 날 경찰이 서류를 쓰고 있던 가스스테이션에 그대로 들어왔어요. 쫓기다가 정면충돌하고 둘 다 잡혔어요.",
-      trims: [
+      "line": "카비 라메가 아무 말 없이 카메라만 쳐다봄 — 댓글로 답 유도",
+      "summary": "카비 라메가 야외에서 어떤 상황을 보고 아무 말 없이 카메라만 쳐다보는 클립이에요. 영상 아래에 베스트 댓글 1개를 캡처해 붙이고, 마지막에 \"너라면 어떡함?\" 한 줄로 끝냅니다. 댓글로 답을 유도하는 구조라 체류시간이 늘어요.",
+      "cuts": [
+        "클립 전체를 살리고 마지막 2초 무표정을 맨 앞 인트로로 한 번 더",
+        "베스트 댓글 1개는 영상 바로 아래(9:16 기준 위에서 55~65% 지점)",
+        "맨 아래 20~25%는 비워 두기(유튜브 UI가 가림)"
+      ],
+      "titles": [
+        "너라면 어떡함",
+        "이게 맞아?"
+      ],
+      "subs": [
+        "앞에서 이러고 있어요",
+        "카비는 아무 말 안 해요",
+        "표정만 보고 판단해요",
+        "댓글로 알려주세요"
+      ],
+      "hash": "#해외밈 #KhabyLame #카비라메 #댓글 #참여형 #어이없는상황 #쇼츠 #핑킥",
+      "warn": "댓글 캡처는 영어 원문 + 아래 한글 번역 한 줄이 반응이 좋아요. 욕설·비하 댓글은 캡처 금지(수익화 심사에서 걸립니다).",
+      "srcNote": "Khaby. Lame · 조회 3,582.5만 · 2026-12-01 · 0:00부터",
+      "date": "2026-12-01",
+      "views": "3,582만 회",
+      "len": "—",
+      "ch": "Khaby. Lame",
+      "sources": [
         {
-          at: "00:26~00:30",
-          what: "전날 밤 트럭 부품 뜯어감",
-          hot: false
-        },
-        {
-          at: "01:26~01:34",
-          what: "서류 쓰던 경찰이 그 차 발견 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "05:50~06:00",
-          what: "추격전",
-          hot: false
-        },
-        {
-          at: "10:15~10:30",
-          what: "정면충돌 현장",
-          hot: false
-        },
-        {
-          at: "13:10~13:20",
-          what: "둘 다 잡혀감",
-          hot: false
+          "role": "원본",
+          "label": "Khaby. Lame · 조회 3,582.5만 · 2026-12-01 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/YQAweIj8lWs"
         }
       ],
-      titles: ["부품 훔친 커플이 다음 날 경찰 눈앞에", "서류 쓰던 경찰 앞에 범인 차가 ㅋㅋ"],
-      subs: ["밤에 트럭 부품을 뜯어갔어요", "다음 날 같은 가스스테이션", "서류 쓰던 경찰이 그 차를 발견", "결국 정면충돌", "둘 다 체포됐어요"],
-      hash: "#해외밈 #보디캠 #미국경찰 #MidwestSafety #미국사건 #트럭부품 #절도 #쇼츠 #핑킥",
-      warn: "피의자 실명·머그샷 가리기",
-      srcNote: "Midwest Safety · 14:43 · 쇼츠 0:46",
-      date: "2026.12.01",
-      views: "201만 회",
-      len: "14:43",
-      shortLen: "0:46",
-      ch: "Midwest Safety",
-      refs: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Khaby. Lame · 336.4만 · 2026-10-16",
+        "url": "https://www.youtube.com/shorts/NDlpxldgeUE"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (댓글 붙이는 형식이 터진 증거)",
+      "refs": [
         {
-          kind: "같은 사건 재업로드",
-          ch: "IBRA Y LOMA",
-          views: "3.2천",
-          dur: "1분32초",
-          title: "They Stole Car Parts, Then Drove Right Into the Police!",
-          url: "https://www.youtube.com/shorts/0lYov4xRO98"
+          "kind": "한국어 레퍼런스",
+          "ch": "밈아카이브",
+          "title": "개웃긴 해외밈 Xavier 레전드 댓글 모음 224탄",
+          "views": "132.6만",
+          "dur": "2026-11-03 · 46초",
+          "url": "https://www.youtube.com/shorts/B02q_nrVx64"
         },
         {
-          kind: "같은 포맷(보디캠)",
-          ch: "The Civil Rights Lawyer",
-          views: "207.8만",
-          dur: "2분59초",
-          title: "Paranoid Cop Mistakes Gas Pump For a Pistol #shorts",
-          url: "https://www.youtube.com/shorts/TlrjQAZrHFs"
+          "kind": "한국어 레퍼런스",
+          "ch": "밈아카이브",
+          "title": "개웃긴 해외밈 Xavier 팩폭 댓글 모음 255탄",
+          "views": "22.1만",
+          "dur": "2026-12-04 · 35초",
+          "url": "https://www.youtube.com/shorts/Q31FqbT_8_k"
         },
         {
-          kind: "같은 포맷(체포 직전)",
-          ch: "tarps",
-          views: "176.4만",
-          dur: "58초",
-          title: "Dad Realises its over When Cops Search Next to His Child #shorts",
-          url: "https://www.youtube.com/shorts/ImVFxY4siZw"
-        }
-      ],
-      sources: [
-        {
-          label: "원본 (Midwest Safety · 14:43)",
-          url: "https://www.youtube.com/watch?v=GM0AQtkk5xc",
-          start: 618,
-          vid: "GM0AQtkk5xc"
+          "kind": "한국어 레퍼런스",
+          "ch": "밈아카이브",
+          "title": "개웃긴 해외밈 Xavier 레전드 댓글 모음 256탄",
+          "views": "9.7만",
+          "dur": "2026-12-05 · 34초",
+          "url": "https://www.youtube.com/shorts/PyHmDdltBj8"
         }
       ]
     },
     {
-      id: "kk7",
-      tab: "pingkick",
-      no: "신규 ⑦",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "사구 구경하고 오는 길이 수영 ㅋㅋ",
-      mainTitle: {
-        l1: "돌아가는 길은 수영",
-        l2: "사구 앞에 강"
+      "id": "kk23",
+      "tab": "pingkick",
+      "no": "신규 ⑦",
+      "kind": "kick",
+      "fmt": "comment",
+      "emotion": "놀라움 😮",
+      "title": "몇 초에 눈치챘어?",
+      "mainTitle": {
+        "l1": "몇 초 만에",
+        "l2": "눈치챘어"
       },
-      line: "사구 보러 갔다가 돌아오는 길이 강 수영이었어요",
-      summary: "사구를 보러 간 두 사람이 돌아오는 길에 강을 헤엄쳐 건너야 했어요. 노란 옷 남자가 보드를 들고 강 한가운데를 헤엄쳐 돌아가는 장면이에요.",
-      trims: [
+      "line": "크리스마스 장식이 바뀌는 걸 놓치기 쉬운 구간 — 두 번 보게 됨",
+      "summary": "잭 킹의 크리스마스 장식 영상이에요. 장식이 바뀌는 걸 놓치기 쉬운 구간이 있어서 \"몇 초에 눈치챘어?\"로 끝내면 같은 영상을 두 번 보게 됩니다.",
+      "cuts": [
+        "영상 전체를 그대로",
+        "3초·7초 지점에 같은 대사를 한 번씩 넣어 \"여기 봐\" 신호",
+        "마지막 2초에 질문 자막만 크게"
+      ],
+      "titles": [
+        "몇 초에 알았어",
+        "두 번 봐야 함"
+      ],
+      "subs": [
+        "크리스마스 장식을 해요",
+        "여기 잘 보세요",
+        "어디로 갔는지 찾아봐요",
+        "몇 초에 알았어요?"
+      ],
+      "hash": "#해외밈 #ZachKing #잭킹 #크리스마스 #댓글 #참여형 #두번보기 #쇼츠 #핑킥",
+      "warn": "질문을 맨 앞에 띄우면 이탈해요. 마지막에만 물어보세요.",
+      "srcNote": "Zach King · 조회 362.3만 · 2026-12-04 · 0:00부터",
+      "date": "2026-12-04",
+      "views": "362만 회",
+      "len": "—",
+      "ch": "Zach King",
+      "sources": [
         {
-          at: "00:00~00:03",
-          what: "강가에 선 두 사람",
-          hot: false
-        },
-        {
-          at: "00:03~00:06",
-          what: "보드 들고 강가에",
-          hot: false
-        },
-        {
-          at: "00:06~00:09",
-          what: "강 폭이 한눈에 보임",
-          hot: false
-        },
-        {
-          at: "00:09~00:12",
-          what: "화면 자막 \"The swim back\"",
-          hot: false
-        },
-        {
-          at: "00:10~00:17",
-          what: "노란 옷 남자 헤엄쳐서 돌아감 (첫 2초)",
-          hot: true
+          "role": "원본",
+          "label": "Zach King · 조회 362.3만 · 2026-12-04 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/0qGlZiJfNd8"
         }
       ],
-      titles: ["사구 구경하고 오는 길이 수영 ㅋㅋ", "돌아오려면 강을 헤엄쳐야 하는 사구"],
-      subs: ["사구 바로 앞이 강이에요", "보드 들고 강가에 섰어요", "강 폭이 이만큼", "돌아가는 길은 수영"],
-      hash: "#해외밈 #DailyDoseOfInternet #사구 #강 #수영 #놀라운영상 #쇼츠 #핑킥",
-      srcNote: "Daily Dose Of Internet · 0:17 · 조회 198만 · 쇼츠 0:17",
-      date: "2026.09.13",
-      views: "198만 회",
-      len: "0:17",
-      shortLen: "0:17",
-      ch: "Daily Dose Of Internet",
-      sources: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Zach King · 3,450.1만 · 2026-10-31",
+        "url": "https://www.youtube.com/shorts/UW2tv5OOpgI"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (댓글 유도형)",
+      "refs": [
         {
-          label: "원본 (Daily Dose Of Internet · 0:17 · 조회 1,983,110 · 좋아요 6.2만)",
-          url: "https://www.youtube.com/shorts/75lYJ4GO7M0",
-          start: 10,
-          vid: "75lYJ4GO7M0"
+          "kind": "한국어 레퍼런스",
+          "ch": "밈아카이브",
+          "title": "개웃긴 해외밈 Xavier 팩폭 댓글 모음 255탄",
+          "views": "22.1만",
+          "dur": "2026-12-04 · 35초",
+          "url": "https://www.youtube.com/shorts/Q31FqbT_8_k"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "밈아카이브",
+          "title": "개웃긴 해외밈 Xavier 레전드 댓글 모음 254탄",
+          "views": "7.4만",
+          "dur": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/CtKE05qAPHg"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "밈아카이브",
+          "title": "개웃긴 해외밈 Xavier 팩폭 댓글 모음 253탄",
+          "views": "12.4만",
+          "dur": "2026-12-02",
+          "url": "https://www.youtube.com/shorts/74a_u7ylnMw"
         }
       ]
     },
     {
-      id: "kk8",
-      tab: "pingkick",
-      no: "신규 ⑧",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "아이스크림 케이크 처음 먹어본 영국 남친",
-      mainTitle: {
-        l1: "아이스크림 케이크를",
-        l2: "모르는 영국 남친"
+      "id": "kk24",
+      "tab": "pingkick",
+      "no": "신규 ⑧",
+      "kind": "kick",
+      "fmt": "single",
+      "emotion": "웃음 😆",
+      "title": "회사에서 게임 몰래 하는 법",
+      "mainTitle": {
+        "l1": "회사에 이걸",
+        "l2": "들고 왔다"
       },
-      line: "아이스크림 케이크 처음 먹어본다니까 아빠가 굳었어요",
-      summary: "영국인 남자친구가 \"아이스크림 케이크를 처음 먹어본다\"고 하자, 옆에 있던 여자친구 아빠가 포크를 든 채로 굳었어요.",
-      trims: [
+      "line": "상자 뒤로 화면이 보이는데 옆 사람이 지나가도 아무 일 없는 얼굴",
+      "summary": "잭 킹이 사무실·창고에서 게임을 몰래 하려는 장면이에요. 책상 위 서류와 상자 뒤로 화면이 가려지고, 옆 사람이 지나가도 아무 일 없는 얼굴로 버팁니다.",
+      "cuts": [
+        "첫 2초는 상자 뒤 화면만 보이는 컷",
+        "그다음 옆 사람 지나가는 컷 → 마지막 3초",
+        "앞 설명 컷은 버리고 8~12초로"
+      ],
+      "titles": [
+        "회사에서 이걸",
+        "사장님한테 걸림"
+      ],
+      "subs": [
+        "회사에서 몰래 해요",
+        "상자 뒤로 화면이 보여요",
+        "옆에 사람이 지나가요",
+        "아무 일 없는 얼굴"
+      ],
+      "hash": "#해외밈 #ZachKing #잭킹 #회사 #몰래하기 #웃긴영상 #반전 #쇼츠 #핑킥",
+      "warn": "실제 게임 이름을 제목에 쓰지 마세요(저작권·오해 소지). \"게임\"으로만. 원본에 게임 UI가 크게 나오면 그 부분만 살짝 가려도 됩니다.",
+      "srcNote": "Zach King · 조회 395.8만 · 2026-11-21 · 0:00부터",
+      "date": "2026-11-21",
+      "views": "395만 회",
+      "len": "—",
+      "ch": "Zach King",
+      "sources": [
         {
-          at: "00:00~00:03",
-          what: "케이크 자르는 손",
-          hot: false
-        },
-        {
-          at: "00:03~00:05",
-          what: "영국인 남자친구",
-          hot: false
-        },
-        {
-          at: "00:05~00:06",
-          what: "아이스크림 케이크를 모름",
-          hot: false
-        },
-        {
-          at: "00:06~00:12",
-          what: "아빠가 포크 든 채 굳음 (첫 2초)",
-          hot: true
+          "role": "원본",
+          "label": "Zach King · 조회 395.8만 · 2026-11-21 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/3zynADUgN9A"
         }
       ],
-      titles: ["아이스크림 케이크 처음 먹어본 영국 남친", "\"그걸 한 번도 안 먹어봤다고?\" 굳은 아빠"],
-      subs: ["케이크를 자르고 있어요", "영국인 남자친구예요", "아이스크림 케이크를 한 번도 못 먹어봤대요", "아빠 얼굴이 굳었어요"],
-      hash: "#해외밈 #DailyDoseOfInternet #아이스크림케이크 #영국남친 #놀라운영상 #쇼츠 #핑킥",
-      warn: "브랜드 이름은 자막에 넣지 말기",
-      srcNote: "Daily Dose Of Internet · 0:14 · 조회 164만 · 쇼츠 0:14",
-      date: "2026.09.11",
-      views: "164만 회",
-      len: "0:14",
-      shortLen: "0:14",
-      ch: "Daily Dose Of Internet",
-      sources: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Zach King · 2,225.1만 · 2026-11-07",
+        "url": "https://www.youtube.com/shorts/5O94p_GxLOc"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
         {
-          label: "원본 (Daily Dose Of Internet · 0:14 · 조회 1,642,006 · 좋아요 4.9만)",
-          url: "https://www.youtube.com/shorts/aF-7WQREcWI",
-          start: 6,
-          vid: "aF-7WQREcWI"
+          "kind": "한국어 레퍼런스",
+          "ch": "요즘밈",
+          "title": "보는 사람도 '100%' 속는다는 GTA 6 도로",
+          "views": "18.1만",
+          "dur": "2026-11-25",
+          "url": "https://www.youtube.com/shorts/17b5GLDAx8Q"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "쇼잉",
+          "title": "택배기사를 행복하게 만들어준 예의바른 남매",
+          "views": "28.7만",
+          "dur": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/M6ViVTe-3pg"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "숏랭커",
+          "title": "역대급 인터넷 밈 모먼트",
+          "views": "5.0만",
+          "dur": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/8B_Z-uSxhB4"
         }
       ]
     },
     {
-      id: "kk9",
-      tab: "pingkick",
-      no: "신규 ⑨",
-      kind: "kick",
-      emotion: "웃음 😆",
-      title: "아들이 질문 하나 던졌는데 아빠가 회피",
-      mainTitle: {
-        l1: "\"좋은 질문이네\"만",
-        l2: "반복하는 아빠 ㅋㅋ"
+      "id": "kk25",
+      "tab": "pingkick",
+      "no": "신규 ⑨",
+      "kind": "kick",
+      "fmt": "single",
+      "emotion": "놀라움 😮",
+      "title": "사자가 뒤에서 뛰어옴",
+      "mainTitle": {
+        "l1": "사자가 뒤에서",
+        "l2": "뛰어옴"
       },
-      line: "아들 질문에 아빠가 \"좋은 질문이네\"만 반복했어요",
-      summary: "뒷자리 아들이 운전하는 아빠에게 계속 질문을 던지는데, 아빠는 \"좋은 질문이네\"만 반복해요. 아들은 계속 캐물어요.",
-      trims: [
+      "line": "뒤에서 사자 인형 탈이 따라붙고, 마지막엔 기린까지",
+      "summary": "다니엘 라벨이 길을 뛰는데 뒤에서 사자 인형 탈을 쓴 사람이 따라붙고, 그 뒤엔 기린 탈까지 등장해요. 화면에 \"Lion vs. Giraffe\" 글자가 박혀 있는 클립입니다.",
+      "cuts": [
+        "첫 2초: 뒤에서 사자가 뛰어오는 컷(결론 숨김)",
+        "중간: 도망치는 발과 숨소리",
+        "마지막: 기린 등장 1초"
+      ],
+      "titles": [
+        "사자가 뛰어옴",
+        "동물원 탈출"
+      ],
+      "subs": [
+        "길에서 뛰고 있어요",
+        "뒤에서 사자가 와요",
+        "돌아보지도 못해요",
+        "기린까지 나왔어요"
+      ],
+      "hash": "#해외밈 #DanielLaBelle #다니엘라벨 #사자 #기린 #인형탈 #놀라운영상 #쇼츠 #핑킥",
+      "warn": "\"동물원 탈출\"은 실제 사건으로 오해될 수 있어요. 자막에 \"인형 탈\"을 한 번 넣어 주세요. 짧은 클립이라 배속은 1.0으로.",
+      "srcNote": "Daniel LaBelle · 조회 50.8만 · 2026-11-13 · 0:00부터",
+      "date": "2026-11-13",
+      "views": "50.8만 회",
+      "len": "—",
+      "ch": "Daniel LaBelle",
+      "sources": [
         {
-          at: "00:00~00:03",
-          what: "카시트에 앉은 아이 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "00:03~00:06",
-          what: "\"아빠 만약에 말이야\"",
-          hot: false
-        },
-        {
-          at: "00:06~00:09",
-          what: "운전 중인 아빠 잠깐 멈춤",
-          hot: false
-        },
-        {
-          at: "00:09~00:12",
-          what: "아빠 \"좋은 질문이네\"",
-          hot: false
-        },
-        {
-          at: "00:12~00:17",
-          what: "아들은 캐묻고 아빠는 되묻기만",
-          hot: false
+          "role": "원본",
+          "label": "Daniel LaBelle · 조회 50.8만 · 2026-11-13 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/lBOz0xbdayA"
         }
       ],
-      titles: ["아들이 질문 하나 던졌는데 아빠가 회피", "\"좋은 질문이네\"만 반복한 아빠 ㅋㅋ"],
-      subs: ["아빠 만약에 말이야", "좋은 질문이네", "아들은 계속 캐물었어요"],
-      hash: "#해외밈 #DailyDoseOfInternet #아빠 #육아 #웃긴영상 #쇼츠 #핑킥",
-      warn: "아이가 한 질문 문장은 인용하지 말기",
-      srcNote: "Daily Dose Of Internet · 0:17 · 조회 150만 · 쇼츠 0:17",
-      date: "2026.09.16",
-      views: "150만 회",
-      len: "0:17",
-      shortLen: "0:17",
-      ch: "Daily Dose Of Internet",
-      sources: [
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Daniel LaBelle · 1,197.3만 · 2026-10-16",
+        "url": "https://www.youtube.com/shorts/F1TTYah2J3w"
+      },
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
         {
-          label: "원본 (Daily Dose Of Internet · 0:17 · 조회 1,496,943 · 좋아요 4.2만)",
-          url: "https://www.youtube.com/shorts/Lcf1MBqCftA",
-          start: 0,
-          vid: "Lcf1MBqCftA"
+          "kind": "한국어 레퍼런스",
+          "ch": "쇼잉",
+          "title": "부탁 들어줄 맛 나는 순수한 동생의 반응",
+          "views": "371.0만",
+          "dur": "2026-12-02",
+          "url": "https://www.youtube.com/shorts/qTvWyo27xvY"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "쇼잉",
+          "title": "일어나자마자 쌍둥이 이모를 본 남매의 반응",
+          "views": "64.9만",
+          "dur": "2026-12-04",
+          "url": "https://www.youtube.com/shorts/p1LTkVagjpk"
+        },
+        {
+          "kind": "한국어 레퍼런스",
+          "ch": "갑질킬러",
+          "title": "한 발로 뛰는 장모님 본 사위의 최후",
+          "views": "14.6만",
+          "dur": "2026-12-05",
+          "url": "https://www.youtube.com/shorts/1lhkLOH0S_I"
         }
       ]
     },
     {
-      id: "kk10",
-      tab: "pingkick",
-      no: "신규 ⑩",
-      kind: "kick",
-      emotion: "웃음 😆",
-      title: "깜짝 파티 보고 그대로 유턴 ㅋㅋ",
-      mainTitle: {
-        l1: "깜짝 파티 보고",
-        l2: "그대로 유턴 ㅋㅋ"
+      "id": "kk26",
+      "tab": "pingkick",
+      "no": "신규 ⑩",
+      "kind": "kick",
+      "fmt": "single",
+      "emotion": "어이없음 😑",
+      "title": "공은 나갔는데 사람은 그대로",
+      "mainTitle": {
+        "l1": "공은 나갔는데",
+        "l2": "사람은 그대로"
       },
-      line: "깜짝 파티를 보자마자 주인공이 돌아 나갔어요",
-      summary: "다들 숨어서 깜짝 파티를 준비했는데, 주인공이 문을 열고 파티를 보자마자 그대로 돌아 나갔어요. 색종이만 날리고 방은 텅 비었어요.",
-      trims: [
+      "line": "공이 밖으로 나갔는데 아무도 안 움직임 — 카비는 표정 하나 안 바꿈",
+      "summary": "카비 라메가 운동장에서 공을 차는데 공이 밖으로 나가고, 사람들은 아무 일 없다는 듯 서 있어요. 카비는 표정 하나 안 바꾸고 카메라를 봅니다. \"저 공 어디 갔냐\"는 댓글이 달리는 구조예요.",
+      "cuts": [
+        "0:00~0:03 공 차는 동작",
+        "0:03~0:06 공이 사라진 자리와 사람들",
+        "0:06~끝 카비 무표정 — 마지막 1초를 인트로로 앞에"
+      ],
+      "titles": [
+        "공 어디 갔어",
+        "이게 맞아?"
+      ],
+      "subs": [
+        "공을 찼어요",
+        "공이 안 보여요",
+        "사람들은 서 있어요",
+        "카비는 웃지 않아요"
+      ],
+      "hash": "#해외밈 #KhabyLame #카비라메 #어이없는상황 #축구 #웃긴영상 #반전 #쇼츠 #핑킥",
+      "warn": "대사가 없어서 자막이 설명이 되면 재미없어요. 짧은 감탄 한 줄만. 3초 안에 반전이 와서 앞부분을 자르면 안 됩니다.",
+      "srcNote": "Khaby. Lame · 조회 1,283.7만 · 2026-10-08 · 0:00부터",
+      "date": "2026-10-08",
+      "views": "1,283만 회",
+      "len": "—",
+      "ch": "Khaby. Lame",
+      "sources": [
         {
-          at: "00:00~00:03",
-          what: "문 앞에 숨어 있는 사람들",
-          hot: false
-        },
-        {
-          at: "00:03~00:06",
-          what: "색종이 준비된 거실",
-          hot: false
-        },
-        {
-          at: "00:06~00:08",
-          what: "문 열림",
-          hot: false
-        },
-        {
-          at: "00:08~00:10",
-          what: "들어오자마자 유턴 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "00:10~00:14",
-          what: "색종이만 날리고 텅 빈 방",
-          hot: false
+          "role": "원본",
+          "label": "Khaby. Lame · 조회 1,283.7만 · 2026-10-08 · 0:00부터",
+          "url": "https://www.youtube.com/shorts/ouQcbaYAocA"
         }
       ],
-      titles: ["깜짝 파티 보고 그대로 유턴 ㅋㅋ", "\"서프라이즈!\" 외웠는데 주인공이 나감"],
-      subs: ["다들 숨어서 기다렸어요", "문이 열렸어요", "들어오자마자 유턴", "색종이만 날렸어요"],
-      hash: "#해외밈 #DailyDoseOfInternet #깜짝파티 #생일 #웃긴영상 #쇼츠 #핑킥",
-      srcNote: "Daily Dose Of Internet · 0:14 · 조회 132만 · 쇼츠 0:14",
-      date: "2026.10.12",
-      views: "132만 회",
-      len: "0:14",
-      shortLen: "0:14",
-      ch: "Daily Dose Of Internet",
-      sources: [
-        {
-          label: "원본 (Daily Dose Of Internet · 0:14 · 조회 1,316,104 · 좋아요 2.7만)",
-          url: "https://www.youtube.com/shorts/mluv3TrWe8U",
-          start: 8,
-          vid: "mluv3TrWe8U"
-        }
-      ]
-    },
-    {
-      id: "kk11",
-      tab: "pingkick",
-      no: "신규 ⑪",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "손 흔들어도 안 떨어지는 연필 ㄷㄷ",
-      mainTitle: {
-        l1: "손 흔들어도",
-        l2: "안 떨어지는 연필"
+      "introSource": {
+        "label": "같은 인물 다른 영상 · Khaby. Lame · 67.8만 · 2026-11-17",
+        "url": "https://www.youtube.com/shorts/EdYITBycizU"
       },
-      line: "손등 위 연필이 손을 흔들어도 안 떨어져요",
-      summary: "손등 위에 연필을 세워 두고 손을 흔들어도 연필이 붙어서 같이 움직여요. 어떻게 되는 건지는 영상에 설명이 없어요.",
-      trims: [
+      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
+      "refs": [
         {
-          at: "00:00~00:03",
-          what: "남자 얼굴 \"I need to know\"",
-          hot: false
+          "kind": "한국어 레퍼런스",
+          "ch": "후이즈댓?",
+          "title": "샤워하는 남편 보다가 아내가 충격받은 이유",
+          "views": "98.4만",
+          "dur": "2026-12-04 · 23초",
+          "url": "https://www.youtube.com/shorts/vIPrUCzGyDk"
         },
         {
-          at: "00:03~00:05",
-          what: "손을 흔들어도 안 떨어짐",
-          hot: false
+          "kind": "한국어 레퍼런스",
+          "ch": "갑질킬러",
+          "title": "바나나 뺏긴 딸의 뒤끝",
+          "views": "64.3만",
+          "dur": "2026-12-04",
+          "url": "https://www.youtube.com/shorts/C1fVCB6UsII"
         },
         {
-          at: "00:05~00:09",
-          what: "막대가 붙어 같이 움직임 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "00:07~00:09",
-          what: "한 번 더 보여줘요",
-          hot: false
-        }
-      ],
-      titles: ["손 흔들어도 안 떨어지는 연필 ㄷㄷ", "연필 하나로 이게 된다고?"],
-      subs: ["손등 위에 연필을 세웠어요", "손을 흔들어도 안 떨어져요"],
-      hash: "#해외밈 #DailyDoseOfInternet #묘기 #연필 #놀라운영상 #쇼츠 #핑킥",
-      warn: "원리를 단정하는 자막은 넣지 말기",
-      srcNote: "Daily Dose Of Internet · 0:09 · 조회 114만 · 쇼츠 0:09",
-      date: "2026.09.30",
-      views: "114만 회",
-      len: "0:09",
-      shortLen: "0:09",
-      ch: "Daily Dose Of Internet",
-      sources: [
-        {
-          label: "원본 (Daily Dose Of Internet · 0:09 · 조회 1,138,446 · 좋아요 3.3만)",
-          url: "https://www.youtube.com/shorts/m9UTmZvAk_4",
-          start: 5,
-          vid: "m9UTmZvAk_4"
-        }
-      ]
-    },
-    {
-      id: "kk12",
-      tab: "pingkick",
-      no: "신규 ⑫",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "\"배지 있다\"던 아빠 결국 수갑 참",
-      mainTitle: {
-        l1: "\"배지 있다\"던 아빠",
-        l2: "결국 수갑 참"
-      },
-      line: "주차 자리 하나 때문에 딸 앞에서 수갑 찼어요",
-      summary: "딸 학교 주차 자리 하나 때문에 경찰과 다투다가 아빠가 결국 수갑을 찼어요. \"주차 하나로 감옥에 보내겠냐\"고 버티다가, 마지막엔 딸을 할머니 집에 데려다 달라고 부탁했어요.",
-      trims: [
-        {
-          at: "02:16~02:30",
-          what: "며칠 전 주차장 사건",
-          hot: false
-        },
-        {
-          at: "05:02~05:15",
-          what: "딸 학교 자리에 세워둠",
-          hot: false
-        },
-        {
-          at: "07:17~07:30",
-          what: "수갑 채우며 딸 부탁 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "11:18~11:30",
-          what: "심문",
-          hot: false
-        },
-        {
-          at: "14:44~15:00",
-          what: "결과",
-          hot: false
-        }
-      ],
-      titles: ["\"배지 있다\"던 아빠 결국 수갑 참", "딸 학교 주차 자리 하나 때문에"],
-      subs: ["며칠 전 주차 자리 하나 때문에", "딸 학교 자리에 세웠어요", "주차 하나로 감옥에 보내겠냐", "결국 수갑을 찼어요"],
-      hash: "#해외밈 #보디캠 #미국경찰 #CodeBlueCam #미국사건 #주차 #쇼츠 #핑킥",
-      warn: "딸 얼굴은 가리고 실명 대신 \"아빠\"로",
-      srcNote: "Code Blue Cam · 16:36 · 조회 229만 · 쇼츠 0:40",
-      date: "2026.11.14",
-      views: "229만 회",
-      len: "16:36",
-      shortLen: "0:40",
-      ch: "Code Blue Cam",
-      sources: [
-        {
-          label: "원본 (Code Blue Cam · 16:36 · 조회 2,291,778)",
-          url: "https://www.youtube.com/watch?v=HQfYEZjIPu8",
-          start: 0,
-          vid: "HQfYEZjIPu8"
-        }
-      ]
-    },
-    {
-      id: "kk13",
-      tab: "pingkick",
-      no: "신규 ⑬",
-      kind: "kick",
-      emotion: "통쾌함 😤",
-      title: "도망친 19살이 11일 뒤 또 마주침",
-      mainTitle: {
-        l1: "바에서 도망친 19살",
-        l2: "11일 뒤 또 마주침"
-      },
-      line: "바에서 도망친 19살이 11일 뒤 또 마주쳤어요",
-      summary: "바에서 당구 큐로 사람을 때리고 도망친 19살이, 11일 뒤 경찰이 다른 사건으로 출동한 집 앞에서 또 마주쳤어요. 잡히고 나서도 \"나 안 잡혔어\"를 반복했어요.",
-      trims: [
-        {
-          at: "00:15~00:20",
-          what: "\"나 안 잡혔어\"",
-          hot: false
-        },
-        {
-          at: "00:33~00:45",
-          what: "바에서 싸움 시작",
-          hot: false
-        },
-        {
-          at: "01:17~01:30",
-          what: "당구 큐로 사람을 때림",
-          hot: false
-        },
-        {
-          at: "12:41~13:14",
-          what: "11일 뒤 집 앞에서 발견 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "13:41~14:00",
-          what: "이름 대자마자 도주",
-          hot: false
-        },
-        {
-          at: "14:10~14:20",
-          what: "수갑 채워짐",
-          hot: false
-        }
-      ],
-      titles: ["도망친 19살이 11일 뒤 또 마주침", "\"나 안 잡혔어\" 외치던 19살의 결말"],
-      subs: ["새벽 1시 42분, 바에서 싸움이 났어요", "당구 큐로 사람을 때렸어요", "11일 뒤", "나 안 잡혔어"],
-      hash: "#해외밈 #보디캠 #미국경찰 #CodeBlueCam #미국사건 #도주 #쇼츠 #핑킥",
-      warn: "실명·얼굴 가리고 \"19살\"로만",
-      srcNote: "Code Blue Cam · 17:37 · 조회 254만 · 쇼츠 0:40",
-      date: "2026.10.26",
-      views: "254만 회",
-      len: "17:37",
-      shortLen: "0:40",
-      ch: "Code Blue Cam",
-      sources: [
-        {
-          label: "원본 (Code Blue Cam · 17:37 · 조회 2,543,363 · 좋아요 23,525)",
-          url: "https://www.youtube.com/watch?v=mom8RZ09vbY",
-          start: 0,
-          vid: "mom8RZ09vbY"
-        }
-      ]
-    },
-    {
-      id: "kk14",
-      tab: "pingkick",
-      no: "신규 ⑭",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "해고된 직원이 회사 로더 몰고 도주",
-      mainTitle: {
-        l1: "해고 통보받고",
-        l2: "로더 몰고 나감"
-      },
-      line: "해고된 직원이 회사 로더를 몰고 도로로 나갔어요",
-      summary: "해고된 직원이 회사 로더를 몰고 도로로 나갔어요. 경찰차가 줄줄이 따라붙는 가운데 다른 로더까지 등장해서, 결국 로더끼리 주택가 도로에서 마주 섰어요.",
-      trims: [
-        {
-          at: "00:00~00:10",
-          what: "거대한 바퀴, 운전석 문 열림",
-          hot: false
-        },
-        {
-          at: "02:01~02:15",
-          what: "몰던 사람은 해고된 직원",
-          hot: false
-        },
-        {
-          at: "09:21~09:35",
-          what: "순찰차 줄줄이 따라붙음",
-          hot: false
-        },
-        {
-          at: "12:14~12:30",
-          what: "강제 제압",
-          hot: false
-        },
-        {
-          at: "14:40~15:10",
-          what: "로더 두 대가 도로에서 대치 (첫 2초)",
-          hot: true
-        },
-        {
-          at: "18:44~19:00",
-          what: "화면 자막 \"해고된 직원\" · 회사 부지",
-          hot: false
-        }
-      ],
-      titles: ["해고된 직원이 회사 로더 몰고 도주", "70만 달러 로더 두 대가 도로에서"],
-      subs: ["해고된 직원이 로더를 몰았어요", "70만 달러짜리 장비예요", "경찰차가 줄줄이 따라붙었어요", "로더끼리 마주 섰어요"],
-      hash: "#해외밈 #보디캠 #미국경찰 #MidwestSafety #미국사건 #로더 #추격전 #쇼츠 #핑킥",
-      warn: "피의자 얼굴 가리기",
-      srcNote: "Midwest Safety · 20:11 · 조회 781만 · 쇼츠 0:45",
-      date: "2026.11.28",
-      views: "781만 회",
-      len: "20:11",
-      shortLen: "0:45",
-      ch: "Midwest Safety",
-      sources: [
-        {
-          label: "원본 (Midwest Safety · 20:11 · 조회 7,812,142)",
-          url: "https://www.youtube.com/watch?v=8dSqTtqi3TE",
-          start: 0,
-          vid: "8dSqTtqi3TE"
-        }
-      ]
-    },
-    {
-      id: "kk15",
-      tab: "pingkick",
-      no: "신규 ⑮",
-      kind: "kick",
-      emotion: "놀라움 😮",
-      title: "훔친 스쿨버스 29분 추격전 ㄷㄷ",
-      mainTitle: {
-        l1: "훔친 스쿨버스",
-        l2: "29분 추격전"
-      },
-      line: "아이들 태우는 스쿨버스가 훔쳐져 29분 추격전이었어요",
-      summary: "아이들을 태우는 노란 스쿨버스가 훔쳐져서 시골길에서 29분 동안 추격전이 벌어졌어요. 마지막엔 흙먼지가 하얗게 올라와서 버스가 안 보여요.",
-      trims: [
-        {
-          at: "00:00~00:05",
-          what: "순찰차 대시보드, 사이렌 스위치",
-          hot: false
-        },
-        {
-          at: "03:00~03:20",
-          what: "앞에 노란 스쿨버스, 뒤로 경찰차",
-          hot: false
-        },
-        {
-          at: "03:00~24:10",
-          what: "시골길 추격 계속 (원본에서 아무 구간)",
-          hot: false
-        },
-        {
-          at: "24:10~24:20",
-          what: "흙먼지가 하얗게 올라옴 (첫 2초)",
-          hot: true
-        }
-      ],
-      titles: ["훔친 스쿨버스 29분 추격전 ㄷㄷ", "아이들 태우는 버스가 훔쳐졌다"],
-      subs: ["사이렌을 켰어요", "앞에 노란 스쿨버스가 있어요", "시골길 추격", "29분 뒤 흙먼지"],
-      hash: "#해외밈 #MidwestSafety #미국경찰 #스쿨버스 #추격전 #실화 #쇼츠 #핑킥",
-      warn: "결말(검거) 장면은 쓰지 않기",
-      srcNote: "Midwest Safety · 29:35 · 조회 1,072만 · 쇼츠 0:40",
-      date: "2026.11.22",
-      views: "1,072만 회",
-      len: "29:35",
-      shortLen: "0:40",
-      ch: "Midwest Safety",
-      sources: [
-        {
-          label: "원본 (Midwest Safety · 29:35 · 조회 10,721,769)",
-          url: "https://www.youtube.com/watch?v=ME7Nvsh-Nos",
-          start: 0,
-          vid: "ME7Nvsh-Nos"
-        }
-      ]
-    },
-    {
-      id: "kk16",
-      tab: "pingkick",
-      no: "신규 ⑯",
-      kind: "kick",
-      emotion: "웃음 😆",
-      title: "탁구 라켓으로 TV 박살 낸 언니 ㅋㅋ",
-      mainTitle: {
-        l1: "탁구 라켓으로",
-        l2: "TV 박살 ㅋㅋ"
-      },
-      line: "라켓으로 TV를 내려쳤는데 그다음이 더해요",
-      summary: "언니가 탁구 라켓을 휘둘러 TV를 내려쳐서 화면이 깨졌어요. 그런데 그다음 빨간 옷 몬스터가 나오고, 다른 사람이 TV를 살펴보면서 반전이 한 번 더 있어요.",
-      trims: [
-        {
-          at: "00:00~00:03",
-          what: "라켓 든 손",
-          hot: false
-        },
-        {
-          at: "00:03~00:06",
-          what: "TV를 내려치는 순간",
-          hot: false
-        },
-        {
-          at: "00:06~00:08",
-          what: "TV 깨짐 \"BROKE THE TV\" (첫 2초)",
-          hot: true
-        },
-        {
-          at: "00:08~00:15",
-          what: "빨간 옷 몬스터 → 다른 사람이 TV 살펴봄",
-          hot: false
-        }
-      ],
-      titles: ["탁구 라켓으로 TV 박살 낸 언니 ㅋㅋ", "TV 깨고 그다음이 더함"],
-      subs: ["라켓을 들었어요", "TV를 내려쳤어요", "BROKE THE TV", "그다음이 더해요"],
-      hash: "#해외밈 #GJShortz #반전 #몬스터 #웃긴영상 #쇼츠 #핑킥",
-      warn: "원본 영어 자막 피해서 위쪽에만",
-      srcNote: "GJShortz · 0:22 · 조회 188만 · 쇼츠 0:22",
-      date: "2026.12.04",
-      views: "188만 회",
-      len: "0:22",
-      shortLen: "0:22",
-      ch: "GJShortz",
-      sources: [
-        {
-          label: "원본 (GJShortz · 0:22 · 조회 1,870,323 · 좋아요 12,363)",
-          url: "https://www.youtube.com/shorts/7cLXWJcAka0",
-          start: 6,
-          vid: "7cLXWJcAka0"
+          "kind": "한국어 레퍼런스",
+          "ch": "갑질킬러",
+          "title": "고양이 그려 준다던 아빠, 거울 본 딸 반응",
+          "views": "66.2만",
+          "dur": "2026-11-29",
+          "url": "https://www.youtube.com/shorts/7mXZFQTrrI0"
         }
       ]
     },
@@ -3276,6 +3844,16 @@
     if (btn) { copy(btn.getAttribute('data-copy')); }
   });
 
+  /* ---------------- 포맷 배지 헬퍼 (2026.12.06) ---------------- */
+  function fmtLabel(f) {
+    return ({ rank3: '🏆 TOP3 랭킹', compare: '⚖️ 비교형', comment: '💬 댓글유도', single: '⚡ 단일반전' })[f] || '';
+  }
+  function srcSeek(s) {
+    if (!s) return '';
+    if (typeof s.start === 'number' && s.start > 0 && s.vid) return `https://www.youtube.com/watch?v=${s.vid}&t=${s.start}s`;
+    return '';
+  }
+
   /* ---------------- 목록 ---------------- */
   let activeTab = 'pingtv';
 
@@ -3329,6 +3907,7 @@
     $('#detailView').style.display = 'none';
 
     renderGuide(activeTab);
+    $('#listTitle').textContent = TABS[activeTab].name;
 
     const list = ITEMS.filter(i => i.tab === activeTab)
       .sort((a, b) => (b.badge ? 1 : 0) - (a.badge ? 1 : 0));
@@ -3340,6 +3919,7 @@
         <div class="item-top">
           <span class="chip ${i.kind}">${TABS[i.tab].icon} ${i.tab === 'pingtv' ? '핑티비' : i.tab === 'pingkick' ? '핑킥' : '대기'}</span>
           <span class="item-no">${esc(i.no)}</span>
+          ${i.fmt ? `<span class="fmt-chip ${i.fmt}">${fmtLabel(i.fmt)}</span>` : ''}
           ${i.badge ? `<span class="chip hot">🔥 ${esc(i.badge)}</span>` : ''}
           ${i.emotion ? `<span class="emo-chip">${esc(i.emotion)}</span>` : ''}
           <span class="done-flag">✅ 완료</span>
@@ -3382,9 +3962,15 @@
   }
 
   function dvBody(item, main) {
-    const hot = item.trims.find(t => t.hot) || item.trims[0];
-    const jump = `https://www.youtube.com/watch?v=${main.vid}&t=${toSec(hot.at)}s`;
-    const trimsCopy = item.trims.map(t => `${t.at} · ${t.what}`).join('\n');
+    const trims = item.trims || [];
+    const cuts = item.cuts || [];
+    const hot = trims.find(t => t.hot) || trims[0];
+    const fallback = (main && main.url) || ((item.sources && item.sources[0]) ? item.sources[0].url : '#');
+    const jump = (hot && main && main.vid)
+      ? `https://www.youtube.com/watch?v=${main.vid}&t=${toSec(hot.at)}s`
+      : ((main && srcSeek(main)) || fallback);
+    const trimsCopy = trims.map(t => `${t.at} · ${t.what}`).join('\n');
+    const cutsCopy = cuts.join('\n');
     const packCopy = [
       `① ${item.titles[0]}`,
       `② ${item.titles[1]}`,
@@ -3397,10 +3983,33 @@
       item.hash
     ].join('\n');
 
+    const cutRows = trims.length
+      ? trims.map(t => `
+                <div class="trim-row${t.hot ? ' hot' : ''}">
+                  <span class="trim-at">${esc(t.at)}</span>
+                  <span class="trim-what">${esc(t.what)}</span>
+                  ${t.hot ? '<span class="trim-star">여기!</span>' : ''}
+                </div>`).join('')
+      : cuts.map((c, i) => `
+                <div class="cut-line"><i>${i + 1}</i><span>${esc(c)}</span></div>`).join('');
+
+    const srcRows = (item.sources || []).map(s => `
+              <div class="src-row">
+                <span class="src-role">${esc(s.role || '원본')}</span>
+                <span class="src-label">${esc(s.label)}</span>
+                <a class="link-btn" href="${esc(s.url)}" target="_blank" rel="noopener">열기 ↗</a>
+                ${srcSeek(s) ? `<a class="link-btn" href="${esc(srcSeek(s))}" target="_blank" rel="noopener">장면부터 ↗</a>` : ''}
+              </div>`).join('');
+
     $('#detailBody').innerHTML = `
       <div class="card">
         <div class="card-title">${esc(item.title)}</div>
         <div class="card-sub">${esc(item.srcNote)}</div>
+
+        ${item.fmt ? `<div style="margin-top:10px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span class="fmt-chip fmt-big ${item.fmt}">${fmtLabel(item.fmt)}</span>
+          <span class="fmt-note">원본 ${(item.sources || []).length}개${item.introSource ? ' + 인트로 컷' : ''}${(item.refs || []).length ? ' · 레퍼런스 ' + item.refs.length + '건' : ''}</span>
+        </div>` : ''}
 
         ${item.badge ? `<div style="margin-top:10px;"><span class="chip hot">🔥 ${esc(item.badge)}</span> <span style="font-size:12.5px; color:var(--muted); font-weight:700;">이 편부터 먼저 올리기</span></div>` : ''}
 
@@ -3416,16 +4025,9 @@
           </div>
 
           <div class="copy-box">
-            <div class="copy-label"><span>✂️ 어디 자를까? <span class="hint">원본 영상 타임</span></span>
-              <button class="copy-btn" data-copy="${esc(trimsCopy)}">구간 복사</button></div>
-            <div class="trim-list">
-              ${item.trims.map(t => `
-                <div class="trim-row${t.hot ? ' hot' : ''}">
-                  <span class="trim-at">${esc(t.at)}</span>
-                  <span class="trim-what">${esc(t.what)}</span>
-                  ${t.hot ? '<span class="trim-star">여기!</span>' : ''}
-                </div>`).join('')}
-            </div>
+            <div class="copy-label"><span>✂️ 어디 자를까? <span class="hint">${trims.length ? '원본 영상 타임' : '붙이는 순서'}</span></span>
+              <button class="copy-btn" data-copy="${esc(trims.length ? trimsCopy : cutsCopy)}">구간 복사</button></div>
+            ${trims.length ? `<div class="trim-list">${cutRows}</div>` : `<div class="cut-list">${cutRows}</div>`}
           </div>
 
           <div class="copy-box">
@@ -3454,30 +4056,36 @@
             <div class="easy">${esc(item.warn)}</div>
           </div>` : ''}
 
-          <div class="src-actions">
-            <a class="link-btn" href="${esc(main.url)}" target="_blank" rel="noopener">원본 영상 열기 ↗</a>
-            <a class="link-btn" href="${jump}" target="_blank" rel="noopener">제일 센 장면부터 보기 ↗</a>
-          </div>
+          ${(item.fmt || ((item.sources || []).length > 1)) ? `
+          <div class="copy-box">
+            <div class="copy-label"><span>${item.fmt ? '🎬 원본 컷' : '🧩 같이 쓰는 영상'} <span class="hint">${item.fmt === 'rank3' ? '3위 → 2위 → 1위 순서로 붙이기' : '눌러서 바로 열기'}</span></span></div>
+            <div class="src-simple">${srcRows}</div>
+          </div>` : ''}
 
-          ${item.sources.length > 1 ? `
-          <div class="copy-box" style="margin-top:12px;">
-            <div class="copy-label"><span>🧩 같이 쓰는 영상</span></div>
-            ${item.sources.slice(1).map(s => `
-              <div class="src-row">
-                <span>${esc(s.label)}</span>
-                <a class="link-btn" href="${esc(s.url)}" target="_blank" rel="noopener">열기 ↗</a>
-              </div>`).join('')}
+          ${item.introSource ? `
+          <div class="copy-box">
+            <div class="copy-label"><span>⚡ 인트로 전용 컷 <span class="hint">같은 인물 다른 영상</span></span></div>
+            <div class="src-row">
+              <span class="src-label">${esc(item.introSource.label)}</span>
+              <a class="link-btn" href="${esc(item.introSource.url)}" target="_blank" rel="noopener">열기 ↗</a>
+            </div>
+          </div>` : ''}
+
+          ${!item.fmt ? `
+          <div class="src-actions">
+            <a class="link-btn" href="${esc(fallback)}" target="_blank" rel="noopener">원본 영상 열기 ↗</a>
+            <a class="link-btn" href="${esc(jump)}" target="_blank" rel="noopener">제일 센 장면부터 보기 ↗</a>
           </div>` : ''}
 
           ${item.refs && item.refs.length ? `
           <div class="copy-box ref-box" style="margin-top:12px;">
-            <div class="copy-label"><span>🔗 비슷한 쇼츠 (제목 참고)</span><span class="hint">눌러서 바로 보기</span></div>
+            <div class="copy-label"><span>${esc(item.refTitle || '🔗 비슷한 쇼츠 (제목 참고)')}</span><span class="hint">눌러서 바로 보기</span></div>
             <div class="ref-list">
               ${item.refs.map(r => `
                 <a class="ref-row" href="${esc(r.url)}" target="_blank" rel="noopener">
                   <div class="ref-main">
                     <div class="ref-title">${esc(r.title)}</div>
-                    <div class="ref-meta">${esc(r.kind)} · ${esc(r.ch)} · 조회 ${esc(r.views)} · ${esc(r.dur)}</div>
+                    <div class="ref-meta">${esc(r.kind || '')}${r.ch ? ' · ' + esc(r.ch) : ''}${r.views ? ' · 조회 <b>' + esc(r.views) + '</b>' : ''}${r.dur ? ' · ' + esc(r.dur) : ''}</div>
                   </div>
                   <span class="ref-go">보기 ↗</span>
                 </a>`).join('')}

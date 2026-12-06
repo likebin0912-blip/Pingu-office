@@ -3167,6 +3167,19 @@
   const CHK_KEY = 'pingu-office-2026-x7k4';
   let CHECKS = {};        // id -> { checked, title, updatedAt }
   let CHK_LOADED = false;
+  const CHK_LS = 'pingu-office-checks-v1';
+
+  function chkSaveLocal() { try { localStorage.setItem(CHK_LS, JSON.stringify(CHECKS)); } catch (e) {} }
+  function chkReadLocal() { try { return JSON.parse(localStorage.getItem(CHK_LS) || '{}') || {}; } catch (e) { return {}; } }
+  function chkMerge(base, extra) {
+    const out = Object.assign({}, base);
+    Object.keys(extra || {}).forEach((id) => {
+      const a = out[id], b = extra[id];
+      if (!b) return;
+      if (!a || String(b.updatedAt || '') > String(a.updatedAt || '')) out[id] = b;
+    });
+    return out;
+  }
 
   const isDone = (id) => !!(CHECKS[id] && CHECKS[id].checked);
 
@@ -3197,27 +3210,37 @@
     });
     const pill = document.getElementById('donePill');
     if (pill) {
-      const doneCount = Object.keys(CHECKS).filter((k) => CHECKS[k] && CHECKS[k].checked).length;
-      pill.textContent = CHK_LOADED ? `${doneCount} / ${ITEMS.length + 1}` : '불러오는 중…';
+      const doneShorts = ITEMS.filter((i) => isDone(i.id)).length;
+      pill.textContent = (CHK_LOADED || Object.keys(CHECKS).length) ? `${doneShorts} / ${ITEMS.length}` : '불러오는 중…';
+    }
+    if (activeTab === 'pingtv' || activeTab === 'pingkick' || activeTab === 'waiting') {
+      const l = ITEMS.filter((i) => i.tab === activeTab);
+      const d = l.filter((i) => isDone(i.id)).length;
+      const c = document.getElementById('listCount');
+      if (c) c.textContent = `${l.length}편 · 완료 ${d}편 · 눌러서 열기`;
     }
   }
 
   async function loadChecks() {
+    const local = chkReadLocal();
     try {
       const r = await fetch(CHK_API + '/checks', { cache: 'no-store' });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const j = await r.json();
-      CHECKS = j.checks || {};
+      CHECKS = chkMerge(j.checks || {}, local);
       CHK_LOADED = true;
     } catch (e) {
+      CHECKS = local;
       CHK_LOADED = false;
     }
+    chkSaveLocal();
     applyChecks();
   }
 
   async function toggleCheck(id, title, checked) {
     const before = CHECKS[id] || {};
     CHECKS[id] = { checked, title: title || before.title || '', updatedAt: new Date().toISOString() };
+    chkSaveLocal();
     applyChecks();
     try {
       const r = await fetch(CHK_API + '/checks', {
@@ -3229,10 +3252,12 @@
       const j = await r.json();
       if (j && j.check) CHECKS[id] = { checked: j.check.checked, title: j.check.title, updatedAt: j.check.updatedAt };
       CHK_LOADED = true;
+      chkSaveLocal();
       applyChecks();
       showToast(checked ? '✅ 완료로 저장했어요' : '완료를 풀었어요');
     } catch (e) {
       CHECKS[id] = before;
+      chkSaveLocal();
       applyChecks();
       showToast('저장이 안 됐어요 — 잠시 뒤 다시 눌러 주세요');
     }

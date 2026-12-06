@@ -3494,6 +3494,9 @@
   const photoSrc = (id) => `assets/blog/minoramen/minoramen-${id}.jpg`;
   window.BLOG_COPY = BLOG.copy;
   let blogTitleIdx = 0;
+  /* 완료 체크 id — 새 초안으로 갈아끼울 때 이 두 줄만 바꾸면 됩니다 (2026-12-06) */
+  const BLOG_CHK_ID = 'blog:minoramen';
+  const BLOG_CHK_TITLE = '미노라멘 블로그 초안 발행';
 
   function blogPickTitle(i) {
     blogTitleIdx = i;
@@ -3548,7 +3551,7 @@
         <button class="btn-ghost" data-copykey="tags">#️⃣ 해시태그</button>
         <button class="btn-ghost" id="paraToggle">문단별 복사</button>
         <label class="done-chk">
-          <input type="checkbox" data-check="blog:minoramen" data-title="미노라멘 블로그 초안 발행" />
+          <input type="checkbox" data-check="${BLOG_CHK_ID}" data-title="${BLOG_CHK_TITLE}" />
           <span>이 글 발행했어요</span><span class="done-when" data-chk-when></span>
         </label>
       </div>

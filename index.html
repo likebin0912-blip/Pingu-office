@@ -239,6 +239,32 @@
     .fmt-chip.fmt-big { font-size: 13px; padding: 5px 13px; }
     .fmt-note { font-size: 12.5px; color: var(--muted); font-weight: 700; }
 
+    /* 난이도 배지 (2026.12.06) — 컨디션 보고 바로 고르기 */
+    .diff-chip {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .diff-chip.fire { background: #fff0e2; color: #b65100; border-color: #f7cfab; }
+    .diff-chip.easy { background: #e9f7ef; color: #177a4a; border-color: #b7e3c9; }
+    .diff-chip.fmt-big { font-size: 13px; padding: 5px 13px; }
+
+    /* 컷 전환·효과음 한 줄 */
+    .sfx-line {
+      margin-top: 9px;
+      background: #f7f4ff;
+      border: 1px solid #ddd3f6;
+      border-radius: 11px;
+      padding: 8px 12px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #4b3a86;
+    }
+    .sfx-line b { margin-right: 6px; color: #6a4bb7; }
+
     .cut-list { display: flex; flex-direction: column; gap: 7px; }
     .cut-line { display: flex; gap: 9px; font-size: 13.5px; line-height: 1.6; }
     .cut-line i {
@@ -631,6 +657,23 @@
       color: #c02a52;
     }
 
+    /* 채널 가이드 3줄 (2026.12.06) */
+    .guide3 { padding: 15px 18px; }
+    .guide3 .guide-head { align-items: center; }
+    .g3 { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+    .g3 li { display: flex; align-items: baseline; gap: 9px; flex-wrap: wrap; font-size: 13px; line-height: 1.5; }
+    .g3 b { flex: 0 0 auto; font-weight: 800; }
+    .g3 span { color: var(--muted); font-weight: 700; }
+    .g3 .fdl {
+      display: inline-block;
+      font-size: 12px; font-weight: 800;
+      padding: 3px 10px; border-radius: 999px;
+      border: 1.5px solid var(--pink-300);
+      color: var(--pink-500); background: #fff;
+      text-decoration: none; white-space: nowrap;
+    }
+    .g3 .fdl.alt { border-color: #a9c2ea; color: #2f5fb3; }
+
     /* 1순위 배지 · 감정 */
     .chip.hot { background: #ffe1ea; color: #c20f43; }
     .emo-chip {
@@ -966,7 +1009,7 @@
               <span class="tag">밤</span>
             </div>
             <div class="todo-item">
-              <div><strong>🔍 초 먼저 확인 (4편)</strong><br /><span style="font-size:12px; color:var(--muted);">핑티비 08·09·10, 04·05 구간 — 원본에서 대사로 위치 찾고 자막 확정</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:sun-check" data-title="초 확인 필요 4편 프레임 확인" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
+              <div><strong>🔍 초 확인 남은 1편</strong><br /><span style="font-size:12px; color:var(--muted);">핑티비 ⑤ 아일릿 청룡 무대만 남음 — 자막이 없어 후렴을 들으며 잡기 (04·08·09·10은 실측 완료)</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:sun-check" data-title="핑티비 05 청룡 후렴 초 확인" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">틈틈이</span>
             </div>
             <div class="todo-item">
@@ -984,6 +1027,7 @@
             <div style="font-size:12.5px; color:var(--muted); line-height:2; margin-top:6px;">
               ✔️ 새 소재 20편 발굴 (핑티비 10 · 핑킥 10) · 한국어 레퍼런스 60건 실측 — 12/06<br />
               ✔️ 비서실 반영: 핑킥 전면 교체(바디캠 제거) · 핑티비 최신 10편 최상단 · 포맷 배지·인트로 컷·랭킹 3링크 — 12/06<br />
+              ✔️ 쇼츠 20편 난이도 배지 · 길이·초 단위 실측(핑킥 9편 + 핑티비 4편) · 상단 가이드 3줄 — 12/06<br />
               ✔️ 동명동 미노라멘 블로그 초안 + 사진 16장 비서실 업로드 — 12/06<br />
               ✔️ 쇼츠 31편 제목·정리 쉽게 개편 (무슨 내용 / 어디 자를까 / 제목·자막 / 주의) — 12/05 저녁
               <br />✔️ 핑티비·핑킥 전체 전면 개편 (채널 시그니처 · 한 장면 · 감정 1개 · 10자 자막) — 12/05 새벽<br />
@@ -1069,6 +1113,8 @@
       "no": "신규 ①",
       "kind": "tv",
       "fmt": "rank3",
+      "diff": "🔥 랭킹 컷 (3개 + 인트로)",
+      "sfx": "3위→2위 넘길 때 '톡' · 1위 꼰대 대사 뒤 0.5초 멈췄다가 마무리",
       "emotion": "웃음 😆",
       "title": "지영쌤 취하면 이럼 (짠한형 EP.172)",
       "mainTitle": {
@@ -1154,6 +1200,8 @@
       "no": "신규 ②",
       "kind": "tv",
       "fmt": "rank3",
+      "diff": "🔥 랭킹 컷 (3개 + 인트로)",
+      "sfx": "3위→2위 넘길 때 '톡' · 노래 구간은 가사 자막 없이 소리만",
       "emotion": "웃음 😆",
       "title": "존박 입만 열면 웃김 (놀면 뭐하니 서울가요제)",
       "mainTitle": {
@@ -1236,6 +1284,8 @@
       "no": "신규 ③",
       "kind": "tv",
       "fmt": "rank3",
+      "diff": "🔥 랭킹 컷 (3개 + 인트로)",
+      "sfx": "순위 바뀔 때 '띠링' · 15:20 뒤 웃음소리는 줄이지 않기",
       "emotion": "웃픈 웃음 😆",
       "title": "밥 먹다가 우는 남자 (침착맨 미생물 밥)",
       "mainTitle": {
@@ -1247,7 +1297,7 @@
       "cuts": [
         "#3 2:08 — 미생물 그래프가 냥이 모양이라는 댓글 (화면 자막 그래프 구간)",
         "#2 4:59 — \"말투 왤케 미생물 같음\" (먹는 말투)",
-        "#1 15:25 — \"다른 미생물들은 신났어유~\" → 얼굴 감싸쥐는 장면 (초 확인 필요)",
+        "#1 15:20~15:27 — \"지금 미생물은 신났어요\" (자막 패널에서 실제 시작 초 확인)",
         "쇼츠 0:42"
       ],
       "titles": [
@@ -1266,7 +1316,7 @@
         "얼굴 감싸쥐고"
       ],
       "hash": "#침착맨 #미생물밥 #마녀스프 #먹방 #웃픈영상 #한국예능 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "건강·식단 조언으로 읽히지 않게 — 자기 몸·자기 밥 얘기로만. 15:25 눈물 장면은 프레임으로 한 번 확인하고, 앞뒤 5초는 자막 최소화(웃음소리 살리기).",
+      "warn": "건강·식단 조언으로 읽히지 않게 — 자기 몸·자기 밥 얘기로만. 15:20 대사 뒤 표정은 프레임으로 한 번 확인하고, 앞뒤 5초는 자막 최소화(웃음소리 살리기).",
       "srcNote": "침착맨 · 18:07 · 조회 1,115,873 · 쇼츠 0:42",
       "date": "2026.12.01",
       "views": "111만 회",
@@ -1319,6 +1369,8 @@
       "no": "신규 ④",
       "kind": "tv",
       "fmt": "compare",
+      "diff": "🔥 비교 컷 (위·아래 2개 + 인트로)",
+      "sfx": "위/아래 바뀔 때 '휙' · 가운데 경계에 흰 1px 선 · 아래 화면 자막은 위 여백에만",
       "emotion": "웃음 😆",
       "title": "미생물 밥 vs 시골 밥상 (상하 분할 비교)",
       "mainTitle": {
@@ -1329,7 +1381,7 @@
       "summary": "똑같이 \"직접 차린 밥\"인데 표정이 정반대인 두 장면을 위아래로 붙여요. 위는 미생물 밥 먹고 무너지는 침착맨, 아래는 마당에서 감 따고 옥상에서 꽃게찜을 차려 먹는 던·김대호의 시골 홈파티예요.",
       "cuts": [
         "위(침착맨) 4:59~5:12 — \"말투 미생물\" 구간 13초",
-        "아래(던·대호) 감 따기 → 상 차리기 13초 (정확한 초는 프레임으로 확인)",
+        "아래(던·대호) — 감 따기 4:12~4:44, 상 차리기 20:29~21:11에서 13초씩 (자막 패널 실측)",
         "편집: 위/아래 번갈아 3회 컷백 → 마지막에 두 표정 동시에 2초",
         "쇼츠 0:35"
       ],
@@ -1406,6 +1458,8 @@
       "no": "신규 ⑤",
       "kind": "tv",
       "fmt": "compare",
+      "diff": "🔥 비교 컷 (3개 + 인트로)",
+      "sfx": "화면 3개 바뀔 때 '컷' 소리 · 후렴 비트에 맞춰 컷 · 가사 자막 없이 동작만",
       "emotion": "신기함 😮",
       "title": "한국말 몰라도 따라함 (아일릿 3국 반응)",
       "mainTitle": {
@@ -1416,7 +1470,7 @@
       "summary": "아일릿의 같은 곡이 이번 주에도 음악방송 5관왕을 하면서, 한국 음방·일본 AKB48 콜라보·유럽 초등학교 교실에서 똑같이 따라 불리는 장면을 3단으로 붙여요. 유럽 교실 영상은 \"유럽 초딩 수백 명 홀린 한국 노래\" 쇼츠로 363만 뷰가 났어요.",
       "cuts": [
         "① 음악중심 무대 0:00~0:10 (후렴 직전까지, 3:16 클립 기준)",
-        "② 청룡영화상 축하공연 후렴 10초 (4:13 클립, 정확한 초 확인 필요)",
+        "② 청룡영화상 축하공연 4:12 — 무대라 자막이 없어 후렴은 들으며 잡기 (자동 자막 없음·미확인)",
         "③ AKB48 쇼츠 후렴 10초",
         "마지막 2초: 세 화면 동시 분할 · 쇼츠 0:35"
       ],
@@ -1435,10 +1489,10 @@
       ],
       "hash": "#아일릿 #ILLIT #음악중심 #청룡영화상 #AKB48 #케이팝 #릴레이댄스 #쇼츠 #핑티비",
       "warn": "음악·안무 저작권은 수익 제한 처리, 가사 자막 금지 — 동작·표정만. 팬덤이 민감하니 \"표절·논란\" 뉘앙스 금지(사실 근거 없음). 제목에 곡명은 넣지 않기.",
-      "srcNote": "MBCkpop 음악중심 261205 3:16 (조회 711,329) + KBS 청룡영화상 4:13 (조회 1,955,893) + AKB48 쇼츠 292만 · 쇼츠 0:35",
+      "srcNote": "MBCkpop 음악중심 261205 3:16 (조회 711,329) + KBS 청룡영화상 4:12 (조회 1,962,768) + AKB48 쇼츠 292만 · 쇼츠 0:35",
       "date": "2026.12.05",
       "views": "71.1만 / 196만",
-      "len": "3:16 / 4:13",
+      "len": "3:16 / 4:12",
       "ch": "MBCkpop / KBS Entertain",
       "sources": [
         {
@@ -1450,7 +1504,7 @@
         },
         {
           "role": "원본 B",
-          "label": "KBS Entertain 제47회 청룡영화상 축하공연 · 4:13 · 조회 1,955,893 · 10일 전",
+          "label": "KBS Entertain 제47회 청룡영화상 축하공연 · 4:12 · 조회 1,962,768 · 10일 전",
           "url": "https://www.youtube.com/watch?v=JHB-rgooTSo"
         },
         {
@@ -1497,6 +1551,8 @@
       "no": "신규 ⑥",
       "kind": "tv",
       "fmt": "comment",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "문제 화면 띄울 때 '띵' · 정답은 소리로도 안 내기",
       "emotion": "웃음 😆",
       "title": "정호철 엄마 이름은? (짠한형 댓글 퀴즈)",
       "mainTitle": {
@@ -1576,6 +1632,8 @@
       "no": "신규 ⑦",
       "kind": "tv",
       "fmt": "comment",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "발언 시작 전 0.5초 멈춤 · 원음 그대로, BGM은 깔지 않기",
       "emotion": "통쾌함 😎",
       "title": "유재석이 참다가 함 (깡촌캉스2 EP.3)",
       "mainTitle": {
@@ -1585,7 +1643,7 @@
       "line": "운동회 소음 민원에 유재석이 처음 꺼낸 소신발언",
       "summary": "보령 시골집 둘째 날, 중간에 운동회 소음 민원 이야기가 나오고 유재석이 \"안 하던 소신발언\"을 해요. 댓글 최상위에 \"유느 소신발언 처음 들어봄\"(1.2천), \"운동회 시끄럽다고 민원 넣었다는 말에 유느님의 개념있는 한마디\"(2.2천)가 붙었어요.",
       "cuts": [
-        "21:00 무렵 — 댓글이 타임스탬프로 찍은 지점 (운동회 민원 → 유재석 한마디)",
+        "21:00~21:19 — 어르신이 '운동회 뛰어놓고 민원 넣었다'는 얘기에 유재석 \"막 민원을 넣으시고… 나 진짜 정이 없어진 거 같아요. 우리나라에\" (자막 패널 실측)",
         "발언 원문·정확한 초는 원본에서 21:00 전후 40초를 프레임으로 확인 먼저",
         "쇼츠 0:35 = 발언 20초 + 질문 자막 10초 + 엔딩"
       ],
@@ -1594,11 +1652,10 @@
         "운동회 민원에 한마디"
       ],
       "subs": [
-        "운동회 시끄럽다고",
-        "민원이 온대",
-        "유재석 표정 굳음",
-        "한마디 함",
-        "(원문 그대로)",
+        "운동회 뛰어놓고",
+        "민원을 넣으시고",
+        "정이 없어진 거 같아요",
+        "우리나라에",
         "여러분 생각은?"
       ],
       "hash": "#깡촌캉스 #유재석 #이동욱 #이상이 #뜬뜬 #한국예능 #소신발언 #쇼츠 #핑티비",
@@ -1655,6 +1712,8 @@
       "no": "신규 ⑧",
       "kind": "tv",
       "fmt": "single",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "매미 소리 직전 0.3초 무음 · 소리만 키우고 BGM 넣지 않기",
       "emotion": "감탄+웃음 😮😆",
       "title": "매미 소리를 이렇게 냄 (라디오스타 최재림)",
       "mainTitle": {
@@ -1664,8 +1723,10 @@
       "line": "매미 소리를 뮤지컬식·트로트식으로 갈라 내는 동물 발성",
       "summary": "뮤지컬 배우 최재림이 라디오스타에서 매미 소리를 '뮤지컬식'과 '트로트식'으로 갈라 내요. 30분 클립 중 매미 발성 부분만 떼면 30초 쇼츠가 됩니다.",
       "cuts": [
-        "매미 발성 한 번(약 8초) + 두 번째 버전(약 8초) + 패널 리액션 4초",
-        "30:32 클립 안에서 \"매미\" 언급 지점 — 정확한 초는 원본에서 먼저 찾기",
+        "① 뮤지컬 매미 10:01 — '하이' 하고 올리는 매미 소리",
+        "② 노래로 매미 10:21~10:41 — '붉은색 푸른색' 노래에 매미 소리 얹기",
+        "③ 트로트 매미 11:26~11:36 — '트로트 처음 연습할 때' 뒤 [음악]",
+        "패널 리액션 10:50~11:07 (자막 패널 실측)",
         "쇼츠 0:30"
       ],
       "titles": [
@@ -1731,6 +1792,8 @@
       "no": "신규 ⑨",
       "kind": "tv",
       "fmt": "single",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "전화 거는 장면에 '뚜루루' · 대답 뒤 0.5초 멈췄다가 '계산이 안 됨' 자막",
       "emotion": "웃음 😆",
       "title": "10분 늦는다니까 (충청도식 계산법)",
       "mainTitle": {
@@ -1740,7 +1803,7 @@
       "line": "\"식당에 10분 늦는다\"고 했더니 돌아온 계산법",
       "summary": "\"식당에 10분 늦는다\"고 했더니 충청도식 시간 계산법으로 돌아오는 대답이에요. 이상이 특유의 무표정·느린 말투로 계산이 굴러가서 웃음이 터지는 장면이고, 같은 회차에서 이상이 관련 쇼츠가 54만·20만 뷰로 따로 돌았어요.",
       "cuts": [
-        "\"10분 늦는다\" 대사부터 대답까지 약 25초 (원본에서 대사로 찾기 — 초 확인 필요)",
+        "1:29:29~1:30:23 — 예약 전화 \"2시 20분에 예약했는데 10분 정도 늦을 거 같아서\" → \"그러면 40분쯤 오시는구나\" (자막 패널 실측)",
         "참고: 46:50 \"이상이 왤케 귀여움\" 댓글이 붙은 장면은 같은 인물 후반 컷으로 활용",
         "쇼츠 0:30"
       ],
@@ -1749,10 +1812,10 @@
         "충청도식 계산법"
       ],
       "subs": [
-        "10분 늦는다니까",
-        "그래서 몇 시에",
-        "출발하면 돼",
-        "(대답 원문)",
+        "2시 20분에 예약했는데",
+        "10분 정도 늦어요",
+        "그러면 40분쯤",
+        "오시는구나",
         "계산이 안 됨"
       ],
       "hash": "#깡촌캉스 #이상이 #유재석 #충청도 #뜬뜬 #한국예능 #웃긴영상 #쇼츠 #핑티비",
@@ -1807,6 +1870,8 @@
       "no": "신규 ⑩",
       "kind": "tv",
       "fmt": "single",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "감 따는 소리 살리고 · 멍 표정에서 음악 '뚝' 끊기",
       "emotion": "웃음 😆",
       "title": "감 따다가 멍때림 (나 혼자 산다 던·대호)",
       "mainTitle": {
@@ -1816,8 +1881,8 @@
       "line": "낭만 홈파티인데 갑자기 표정이 멍 — 던의 시그니처",
       "summary": "던과 김대호가 시골집에서 마당 감을 따고 옥상에서 꽃게찜·꽃게조림을 차려 먹는 낭만 홈파티예요. 그런데 중간중간 던이 완전히 멍때리는 표정이 잡혀요. 예전에 던의 멍한 표정만 모은 쇼츠가 633만 뷰를 기록했을 만큼 이 표정은 이미 이 캐릭터의 시그니처예요.",
       "cuts": [
-        "감 따는 장면 10초 + 멍때리는 클로즈업 3초 + 꽃게 상 7초",
-        "원본 27:19 중 마당/옥상 구간 — 정확한 초는 확인 필요",
+        "감 따기 4:12~4:44 중 10초 · 꽃게 상 20:29~21:11 중 7초 (자막 패널 실측)",
+        "멍 표정 3초는 감 깎는 구간(4:51~9:38) 사이에서 제일 멍한 컷 골라 쓰기",
         "쇼츠 0:25"
       ],
       "titles": [
@@ -2825,6 +2890,8 @@
       "no": "신규 ①",
       "kind": "kick",
       "fmt": "rank3",
+      "diff": "🔥 랭킹 컷 (3개 + 인트로)",
+      "sfx": "3위→2위 넘길 때 '팝' · 영어 자막은 안 자르고 위 여백만 사용",
       "emotion": "웃음 😆",
       "title": "말 안 통해도 터지는 해외 몸개그 TOP 3",
       "mainTitle": {
@@ -2855,22 +2922,22 @@
       "srcNote": "Daniel LaBelle 원본 3개(3위·2위·1위) · 최신 2026.10.16~11.16 · 1위 조회 1,197.3만",
       "date": "2026.11.16",
       "views": "원본 1위 1,197만",
-      "len": "—",
+      "len": "35·17·31초",
       "ch": "Daniel LaBelle",
       "sources": [
         {
           "role": "3위",
-          "label": "Daniel LaBelle · 조회 108.7만 · 2026.11.06 · 0:00부터",
+          "label": "Daniel LaBelle · 조회 108.7만 · 2026.11.06 · 35초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/08e6dSlpuds"
         },
         {
           "role": "2위",
-          "label": "Daniel LaBelle · 조회 117.5만 · 2026.11.16 · 0:00부터",
+          "label": "Daniel LaBelle · 조회 117.5만 · 2026.11.16 · 17초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/QGOjy_QgZB8"
         },
         {
           "role": "1위",
-          "label": "Daniel LaBelle · 조회 1,197.3만 · 2026.10.16 · 0:00부터",
+          "label": "Daniel LaBelle · 조회 1,197.3만 · 2026.10.16 · 31초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/F1TTYah2J3w"
         }
       ],
@@ -2912,6 +2979,8 @@
       "no": "신규 ②",
       "kind": "kick",
       "fmt": "rank3",
+      "diff": "🔥 랭킹 컷 (4개 + 인트로)",
+      "sfx": "3위→2위 '팝', 2위 보너스 컷으로 넘어갈 때 '틱' · 영어 대사는 원음 그대로",
       "emotion": "웃음 😆",
       "title": "외국 할머니한테 하면 안 되는 장난 TOP 3",
       "mainTitle": {
@@ -3002,6 +3071,8 @@
       "no": "신규 ③",
       "kind": "kick",
       "fmt": "rank3",
+      "diff": "🔥 랭킹 컷 (3개 + 인트로)",
+      "sfx": "1위가 잘리는 순간 '휙' · 대사가 없으니 효과음만 넣고 BGM은 키우지 않기",
       "emotion": "놀라움 😮",
       "title": "가짜 케이크 감별 TOP 3",
       "mainTitle": {
@@ -3030,22 +3101,22 @@
       "srcNote": "Zach King 원본 3개(3위·2위·1위) · 2026.11.11~11.18 · 1위 조회 2,837.9만",
       "date": "2026.11.18",
       "views": "원본 1위 2,837만",
-      "len": "—",
+      "len": "15·16·18초",
       "ch": "Zach King",
       "sources": [
         {
           "role": "3위",
-          "label": "Zach King · 조회 871.9만 · 2026.11.18 · 0:00부터",
+          "label": "Zach King · 조회 871.9만 · 2026.11.18 · 15초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/rwZvOMVEX2Q"
         },
         {
           "role": "2위",
-          "label": "Zach King · 조회 1,611.4만 · 2026.11.15 · 0:00부터",
+          "label": "Zach King · 조회 1,611.4만 · 2026.11.15 · 16초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/lWPV36cIULw"
         },
         {
           "role": "1위",
-          "label": "Zach King · 조회 2,837.9만 · 2026.11.11 · 0:00부터",
+          "label": "Zach King · 조회 2,837.9만 · 2026.11.11 · 18초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/LRT5ng-SW3g"
         }
       ],
@@ -3087,6 +3158,8 @@
       "no": "신규 ④",
       "kind": "kick",
       "fmt": "compare",
+      "diff": "🔥 비교 컷 (2개 + 인트로)",
+      "sfx": "'냥'/'멍' 바뀔 때 '띠딩' · 원본 소리가 작아서 볼륨만 살짝 올리기",
       "emotion": "웃음 😆",
       "title": "고양이 vs 강아지, 말썽 피우고 당당",
       "mainTitle": {
@@ -3115,17 +3188,17 @@
       "srcNote": "The Pet Collective 원본 2개 · 2026.12.03 / 12-05 · 조회 17.5만 / 10.7만 · 크리스마스 시즌 소재",
       "date": "2026.12.05",
       "views": "원본 17.5만 / 10.7만",
-      "len": "—",
+      "len": "26초 · 14초",
       "ch": "The Pet Collective",
       "sources": [
         {
           "role": "강아지",
-          "label": "The Pet Collective · 조회 17.5만 · 좋아요 2.8천 · 2026.12.03",
+          "label": "The Pet Collective · 조회 17.5만 · 좋아요 2.8천 · 2026.12.03 · 26초",
           "url": "https://www.youtube.com/shorts/oHBBS-fciJ8"
         },
         {
           "role": "고양이",
-          "label": "The Pet Collective · 조회 10.7만 · 2026.12.05",
+          "label": "The Pet Collective · 조회 10.7만 · 2026.12.05 · 14초",
           "url": "https://www.youtube.com/shorts/-1cYznSLFVc"
         }
       ],
@@ -3167,6 +3240,8 @@
       "no": "신규 ⑤",
       "kind": "kick",
       "fmt": "compare",
+      "diff": "🔥 비교 컷 (본편 1개 + 인트로)",
+      "sfx": "코스튬 바뀔 때 '틱' · 영어 자막은 안 자르고 위 여백만 사용",
       "emotion": "웃음 😆",
       "title": "코스튬별 사탕 받는 법",
       "mainTitle": {
@@ -3195,12 +3270,12 @@
       "srcNote": "Daniel LaBelle · 조회 92.0만 · 2026.10.31 · 0:00부터 · 인트로 별도 컷 있음",
       "date": "2026.10.31",
       "views": "92.0만 회",
-      "len": "—",
+      "len": "58초",
       "ch": "Daniel LaBelle",
       "sources": [
         {
           "role": "원본",
-          "label": "Daniel LaBelle · 조회 92.0만 · 2026.10.31 · 0:00부터",
+          "label": "Daniel LaBelle · 조회 92.0만 · 2026.10.31 · 58초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/Bvs-i3PRDMQ"
         }
       ],
@@ -3242,6 +3317,8 @@
       "no": "신규 ⑥",
       "kind": "kick",
       "fmt": "comment",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "마지막 무표정에 '띵' · 원음이 거의 없어 효과음이 필수",
       "emotion": "어이없음 😑",
       "title": "너라면 어떡함?",
       "mainTitle": {
@@ -3270,12 +3347,12 @@
       "srcNote": "Khaby. Lame · 조회 3,582.5만 · 2026.12.01 · 0:00부터",
       "date": "2026.12.01",
       "views": "3,582만 회",
-      "len": "—",
+      "len": "17초",
       "ch": "Khaby. Lame",
       "sources": [
         {
           "role": "원본",
-          "label": "Khaby. Lame · 조회 3,582.5만 · 2026.12.01 · 0:00부터",
+          "label": "Khaby. Lame · 조회 3,582.5만 · 2026.12.01 · 17초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/YQAweIj8lWs"
         }
       ],
@@ -3317,6 +3394,8 @@
       "no": "신규 ⑦",
       "kind": "kick",
       "fmt": "comment",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "3초·7초 지점 '띠링' · 조용한 구간엔 잔잔한 BGM만",
       "emotion": "놀라움 😮",
       "title": "몇 초에 눈치챘어?",
       "mainTitle": {
@@ -3345,12 +3424,12 @@
       "srcNote": "Zach King · 조회 362.3만 · 2026.12.04 · 0:00부터",
       "date": "2026.12.04",
       "views": "362만 회",
-      "len": "—",
+      "len": "19초",
       "ch": "Zach King",
       "sources": [
         {
           "role": "원본",
-          "label": "Zach King · 조회 362.3만 · 2026.12.04 · 0:00부터",
+          "label": "Zach King · 조회 362.3만 · 2026.12.04 · 19초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/0qGlZiJfNd8"
         }
       ],
@@ -3392,6 +3471,8 @@
       "no": "신규 ⑧",
       "kind": "kick",
       "fmt": "single",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "상자 등장 '철컥' · 옆 사람 지나갈 때 '스윽'",
       "emotion": "웃음 😆",
       "title": "회사에서 게임 몰래 하는 법",
       "mainTitle": {
@@ -3403,7 +3484,7 @@
       "cuts": [
         "첫 2초는 상자 뒤 화면만 보이는 컷",
         "그다음 옆 사람 지나가는 컷 → 마지막 3초",
-        "앞 설명 컷은 버리고 8~12초로"
+        "전체 13초 — 앞 설명 컷만 조금 덜어내고 10~12초로"
       ],
       "titles": [
         "회사에서 이걸",
@@ -3420,12 +3501,12 @@
       "srcNote": "Zach King · 조회 395.8만 · 2026.11.21 · 0:00부터",
       "date": "2026.11.21",
       "views": "395만 회",
-      "len": "—",
+      "len": "13초",
       "ch": "Zach King",
       "sources": [
         {
           "role": "원본",
-          "label": "Zach King · 조회 395.8만 · 2026.11.21 · 0:00부터",
+          "label": "Zach King · 조회 395.8만 · 2026.11.21 · 13초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/3zynADUgN9A"
         }
       ],
@@ -3467,6 +3548,8 @@
       "no": "신규 ⑨",
       "kind": "kick",
       "fmt": "single",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "사자 등장 '쿵' · 기린 나올 때 '뿅' · 발소리는 원음 그대로",
       "emotion": "놀라움 😮",
       "title": "사자가 뒤에서 뛰어옴",
       "mainTitle": {
@@ -3495,12 +3578,12 @@
       "srcNote": "Daniel LaBelle · 조회 50.8만 · 2026.11.13 · 0:00부터",
       "date": "2026.11.13",
       "views": "50.8만 회",
-      "len": "—",
+      "len": "42초",
       "ch": "Daniel LaBelle",
       "sources": [
         {
           "role": "원본",
-          "label": "Daniel LaBelle · 조회 50.8만 · 2026.11.13 · 0:00부터",
+          "label": "Daniel LaBelle · 조회 50.8만 · 2026.11.13 · 42초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/lBOz0xbdayA"
         }
       ],
@@ -3542,6 +3625,8 @@
       "no": "신규 ⑩",
       "kind": "kick",
       "fmt": "single",
+      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
+      "sfx": "공이 사라질 때 '휙' · 마지막 무표정에 '띠링'",
       "emotion": "어이없음 😑",
       "title": "공은 나갔는데 사람은 그대로",
       "mainTitle": {
@@ -3570,12 +3655,12 @@
       "srcNote": "Khaby. Lame · 조회 1,283.7만 · 2026.10.08 · 0:00부터",
       "date": "2026.10.08",
       "views": "1,283만 회",
-      "len": "—",
+      "len": "30초",
       "ch": "Khaby. Lame",
       "sources": [
         {
           "role": "원본",
-          "label": "Khaby. Lame · 조회 1,283.7만 · 2026.10.08 · 0:00부터",
+          "label": "Khaby. Lame · 조회 1,283.7만 · 2026.10.08 · 30초 · 0:00부터",
           "url": "https://www.youtube.com/shorts/ouQcbaYAocA"
         }
       ],
@@ -3854,6 +3939,15 @@
     return '';
   }
 
+  /* ---------------- 난이도 배지 헬퍼 (2026.12.06) ---------------- */
+  function diffLabel(i) {
+    if (i.diff) return i.diff;
+    const n = (i.sources || []).length;
+    if (n >= 2) return `🔥 조합 컷 (${n}개)`;
+    return '⚡ 5분 컷 (영상 1개)';
+  }
+  function diffCls(label) { return label.indexOf('⚡') === 0 ? 'easy' : 'fire'; }
+
   /* ---------------- 목록 ---------------- */
   let activeTab = 'pingtv';
 
@@ -3868,21 +3962,21 @@
     const g = CHANNELS[tab];
     if (!g) { el.innerHTML = ''; el.style.display = 'none'; return; }
     el.style.display = 'block';
+    const slot = tab === 'pingtv' ? '주말 오전 10:00~11:30' : '주말 밤 22:30~23:00';
     el.innerHTML = `
-      <div class="guide-card ${g.cls}">
+      <div class="guide-card ${g.cls} guide3">
         <div class="guide-head">
-          <span class="guide-title">${g.icon} ${g.name} · ${esc(g.type)}</span>
-          <span class="guide-axis">고정 축 = "${esc(g.axis)}"</span>
+          <span class="guide-title">${g.icon} ${g.name}</span>
         </div>
-        <div class="guide-sig">🪧 ${esc(g.sig)}</div>
-        <dl class="guide-rows">
-          <dt>첫 3초 패턴</dt><dd>${g.intro.map(x => esc(x)).join('<br />')}</dd>
-          <dt>고정 톤</dt><dd>${esc(g.tone)}</dd>
-          <dt>감정</dt><dd>${esc(g.emotions)}</dd>
-          <dt>소재 게이트</dt><dd>${esc(g.gate)}</dd>
-          <dt>올리는 시간</dt><dd>${esc(g.slot)}</dd>
-        </dl>
-        <div class="guide-warn">⏳ 업로드 후 24시간은 손대지 않기 — 1,000뷰 넘은 영상 삭제 금지 · 안 되면 비공개 전환(승인 후)</div>
+        <ol class="g3">
+          <li>
+            <b>🖼️ 프레임 받기</b>
+            <a class="fdl" href="assets/pingtv_shorts_frame_v3.png" download="pingtv_shorts_frame_v3.png">핑티비 v3 PNG</a>
+            <a class="fdl alt" href="assets/pingkick_shorts_frame_v3.png" download="pingkick_shorts_frame_v3.png">핑킥 v3 PNG</a>
+          </li>
+          <li><b>💬 자막</b><span>1줄 10자 안팎 · 들리는 말 그대로(음성 = 자막)</span></li>
+          <li><b>✅ 업로드 전 체크</b><span>${slot}에 올리기 · 올린 뒤 24시간은 손대지 않기</span></li>
+        </ol>
       </div>`;
   }
 
@@ -3920,6 +4014,7 @@
           <span class="chip ${i.kind}">${TABS[i.tab].icon} ${i.tab === 'pingtv' ? '핑티비' : i.tab === 'pingkick' ? '핑킥' : '대기'}</span>
           <span class="item-no">${esc(i.no)}</span>
           ${i.fmt ? `<span class="fmt-chip ${i.fmt}">${fmtLabel(i.fmt)}</span>` : ''}
+          <span class="diff-chip ${diffCls(diffLabel(i))}">${diffLabel(i)}</span>
           ${i.badge ? `<span class="chip hot">🔥 ${esc(i.badge)}</span>` : ''}
           ${i.emotion ? `<span class="emo-chip">${esc(i.emotion)}</span>` : ''}
           <span class="done-flag">✅ 완료</span>
@@ -4008,8 +4103,9 @@
 
         ${item.fmt ? `<div style="margin-top:10px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
           <span class="fmt-chip fmt-big ${item.fmt}">${fmtLabel(item.fmt)}</span>
+          <span class="diff-chip fmt-big ${diffCls(diffLabel(item))}">${diffLabel(item)}</span>
           <span class="fmt-note">원본 ${(item.sources || []).length}개${item.introSource ? ' + 인트로 컷' : ''}${(item.refs || []).length ? ' · 레퍼런스 ' + item.refs.length + '건' : ''}</span>
-        </div>` : ''}
+        </div>` : `<div style="margin-top:10px;"><span class="diff-chip ${diffCls(diffLabel(item))}">${diffLabel(item)}</span></div>`}
 
         ${item.badge ? `<div style="margin-top:10px;"><span class="chip hot">🔥 ${esc(item.badge)}</span> <span style="font-size:12.5px; color:var(--muted); font-weight:700;">이 편부터 먼저 올리기</span></div>` : ''}
 
@@ -4028,6 +4124,7 @@
             <div class="copy-label"><span>✂️ 어디 자를까? <span class="hint">${trims.length ? '원본 영상 타임' : '붙이는 순서'}</span></span>
               <button class="copy-btn" data-copy="${esc(trims.length ? trimsCopy : cutsCopy)}">구간 복사</button></div>
             ${trims.length ? `<div class="trim-list">${cutRows}</div>` : `<div class="cut-list">${cutRows}</div>`}
+            ${item.sfx ? `<div class="sfx-line"><b>🔉 컷 전환·효과음</b>${esc(item.sfx)}</div>` : ''}
           </div>
 
           <div class="copy-box">

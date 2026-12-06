@@ -656,6 +656,122 @@
     .kind-tag.narr { background: #fff4e0; color: #b37400; }
     .kind-tag.none { background: #f1eef3; color: #8a6d75; }
 
+    /* 블로그 초안 */
+    .blog-bar {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+      background: linear-gradient(135deg, #fff6fa 0%, #ffffff 75%);
+      border: 1.5px solid var(--pink-200);
+      border-radius: 18px; padding: 12px 14px;
+      margin-bottom: 16px; box-shadow: var(--shadow);
+    }
+    .btn-main {
+      background: linear-gradient(135deg, var(--pink-300), var(--pink-400));
+      color: #fff; border: 0; border-radius: 999px;
+      padding: 11px 18px; font-family: inherit; font-size: 13px; font-weight: 800;
+      cursor: pointer; box-shadow: 0 6px 14px rgba(232, 74, 118, .24);
+    }
+    .btn-main:hover { filter: brightness(.97); }
+    .btn-ghost {
+      background: #fff; border: 1.5px solid var(--pink-200); color: var(--pink-500);
+      border-radius: 999px; padding: 10px 15px; font-family: inherit;
+      font-size: 12.5px; font-weight: 800; cursor: pointer;
+    }
+    .btn-ghost:hover { background: var(--bg-soft); }
+    .btn-ghost.on { background: var(--pink-400); color: #fff; border-color: transparent; }
+
+    .blog-article {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 30px 34px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      max-width: 880px;
+    }
+    .ba-head { border-bottom: 1px solid var(--bg-soft); padding-bottom: 16px; margin-bottom: 24px; }
+    .ba-cat {
+      display: inline-block; font-size: 11.5px; font-weight: 800; color: var(--pink-500);
+      background: var(--bg-soft); border-radius: 999px; padding: 4px 11px; margin-bottom: 12px;
+    }
+    .ba-title {
+      font-size: 26px; font-weight: 800; line-height: 1.42;
+      letter-spacing: -.02em; margin-bottom: 12px; color: #2b1a1f;
+    }
+    .ba-meta { font-size: 12.5px; color: var(--muted); display: flex; gap: 7px; flex-wrap: wrap; align-items: center; }
+    .ba-titlebar { margin-top: 13px; }
+
+    .blog-body { font-size: 15.5px; line-height: 2; color: #3d2a30; }
+    .blog-body p { margin: 0 0 20px; }
+    .blog-body strong {
+      font-weight: 800; color: #1f1418;
+      background: linear-gradient(transparent 62%, var(--pink-100) 62%);
+    }
+    .blog-body code {
+      background: var(--bg-soft); border-radius: 6px; padding: 1px 6px;
+      font-family: inherit; font-size: 14px; font-weight: 700; color: var(--pink-500);
+    }
+    .blog-body ul { margin: -6px 0 20px; padding-left: 20px; }
+    .blog-body li { margin-bottom: 6px; }
+    .blog-sep { border: 0; border-top: 1px solid var(--bg-soft); margin: 30px 0; }
+
+    .bp-row { margin: 26px 0 24px; }
+    .bp-row.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .bp-fig { margin: 0; }
+    .bp-fig img {
+      width: 100%; display: block; border-radius: 16px;
+      border: 1px solid var(--bg-soft); background: var(--bg-soft);
+    }
+    .bp-tools { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+    .bp-btn {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: #fff; border: 1.5px solid var(--pink-200); color: var(--pink-500);
+      border-radius: 999px; padding: 6px 11px; font-family: inherit;
+      font-size: 11.5px; font-weight: 800; cursor: pointer; text-decoration: none;
+    }
+    .bp-btn:hover { background: var(--pink-400); color: #fff; border-color: var(--pink-400); }
+    .bp-fig figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
+    .bp-hint { font-size: 11.5px; color: var(--muted); text-align: center; margin-top: 7px; font-weight: 700; }
+
+    .p-copy { display: none; }
+    .blog-body.para-mode .p-copy {
+      display: inline-block; margin-left: 8px; vertical-align: middle;
+      font-family: inherit; font-size: 10.5px; font-weight: 800;
+      color: var(--pink-500); background: var(--pink-100);
+      border: 0; border-radius: 999px; padding: 2px 8px; cursor: pointer;
+    }
+
+    .ba-tags { margin-top: 26px; padding-top: 18px; border-top: 1px dashed var(--pink-200); }
+    .blog-hash {
+      background: var(--bg); border: 1px dashed var(--pink-200); border-radius: 12px;
+      padding: 12px 14px; font-size: 13px; color: #7b4bb7;
+      word-break: break-all; line-height: 1.75; margin-top: 10px;
+    }
+    .ba-endbar { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 22px; }
+
+    .title-picker { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+    .title-chip {
+      text-align: left; font-family: inherit; background: #fff;
+      border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 10px 12px; font-size: 13px; line-height: 1.55;
+      color: var(--text); cursor: pointer;
+    }
+    .title-chip b { color: var(--pink-400); margin-right: 4px; }
+    .title-chip.on { border-color: var(--pink-300); background: var(--bg-soft); }
+
+    .blog-note { font-size: 12.5px; color: var(--muted); line-height: 1.9; }
+    .blog-note b { color: var(--pink-500); }
+
+    @media (max-width: 780px) {
+      .blog-article { padding: 20px 17px 18px; border-radius: 18px; }
+      .ba-title { font-size: 19.5px; }
+      .blog-body { font-size: 14.5px; line-height: 1.95; }
+      .bp-row.pair { gap: 6px; }
+      .bp-fig img { border-radius: 12px; }
+      .bp-btn { font-size: 11px; padding: 6px 9px; }
+      .blog-bar { padding: 10px; gap: 6px; }
+      .blog-bar .btn-main, .blog-bar .btn-ghost { flex: 1 1 auto; padding: 10px 10px; font-size: 12px; }
+    }
+
     @media (max-width: 780px) {
       body { padding: 16px 12px 50px; }
       .beat-grid { grid-template-columns: 1fr; }
@@ -682,15 +798,17 @@
         <img src="./office.png" alt="핑구 비서실 일러스트" />
       </div>
       <div class="hero-info">
-        <div class="badge">🌸 2026.12.05 (토) · 제목·정리 쉽게 개편</div>
+        <div class="badge">🌸 2026.12.06 (일) · 미노라멘 블로그 초안 올림</div>
         <h1>어서 오세요, 핑구 작업실 💕</h1>
         <p class="hero-desc">
-          <strong>31편 전부 읽기 쉽게 다시 정리했어요.</strong>
+          <strong>오늘 받은 동명동 미노라멘 사진 16장 + 후기 초안</strong>을 <strong>📝 미노라멘 초안</strong> 탭에 올렸어요. 제목·본문·해시태그 모두 복사 버튼으로 바로 붙여넣으면 돼요.<br />
+          <strong>쇼츠 31편도 읽기 쉽게 정리돼 있어요.</strong>
           편마다 <strong>무슨 내용? → 어디 자를까? → 제목 &amp; 자막 → 주의할 점</strong> 딱 4개만 남겼어요.
           제목은 설명 빼고 <strong>짧고 센 2개</strong>만, 영상 위 2줄 제목도 한 줄에 6~10자로 줄였어요.
           <strong>토요일에 바로 올릴 2편</strong>엔 🔥 배지를 달았어요.
         </p>
         <div class="status-pills">
+          <div class="pill ok">📝 미노라멘 초안<strong>사진 16장</strong></div>
           <div class="pill ok">🔥 토 오전 1순위<strong>떠Na 신발 3장</strong></div>
           <div class="pill ok">🌙 토 밤 1순위<strong>과자 손 10초</strong></div>
           <div class="pill">📺 핑티비<strong>14편</strong></div>
@@ -713,11 +831,17 @@
 
     <!-- Tabs -->
     <nav class="tabs" id="tabs">
-      <button class="tab-btn active" data-tab="pingtv">📺 핑티비 14편</button>
+      <button class="tab-btn active" data-tab="blog">📝 미노라멘 초안</button>
+      <button class="tab-btn" data-tab="pingtv">📺 핑티비 14편</button>
       <button class="tab-btn" data-tab="pingkick">🎬 핑킥 16편</button>
       <button class="tab-btn" data-tab="waiting">⏳ 대기·후보 1</button>
       <button class="tab-btn" data-tab="today">⏰ 토요일 할 일</button>
     </nav>
+
+    <!-- 블로그 초안 -->
+    <section id="blogView" style="display:none;">
+      <div id="blogRoot"></div>
+    </section>
 
     <!-- 쇼츠 기본 프레임 예시 -->
     <section id="listView">
@@ -793,6 +917,7 @@
           <div style="margin-top:16px; padding-top:14px; border-top:1px dashed var(--border);">
             <div style="font-size:13px; font-weight:800; color:var(--pink-500);">✅ 이미 끝난 일 (12/03~05)</div>
             <div style="font-size:12.5px; color:var(--muted); line-height:2; margin-top:6px;">
+              ✔️ 동명동 미노라멘 블로그 초안 + 사진 16장 비서실 업로드 — 12/06<br />
               ✔️ 쇼츠 31편 제목·정리 쉽게 개편 (무슨 내용 / 어디 자를까 / 제목·자막 / 주의) — 12/05 저녁
               <br />✔️ 핑티비·핑킥 전체 전면 개편 (채널 시그니처 · 한 장면 · 감정 1개 · 10자 자막) — 12/05 새벽
               <br />✔️ 새 소재 20편 발굴·비서실 반영 (핑티비 10 · 핑킥 10) — 12/05 새벽<br />
@@ -823,7 +948,7 @@
     </section>
 
     <p class="foot">
-      핑구 비서실 · 2026.12.05 (토) 제목·정리 쉽게 개편 💕<br />
+      핑구 비서실 · 2026.12.06 (일) 미노라멘 블로그 초안 추가 💕<br />
       완료된 건 바로 지우고, 새 소스는 2~3일 안에 올라온 것만 담아요.
     </p>
   </div>
@@ -833,6 +958,7 @@
   <script>
   /* ---------------- 데이터 ---------------- */
   const TABS = {
+    blog: { name: '📝 블로그 초안 · 미노라멘', icon: '📝' },
     pingtv: { name: '📺 핑티비 · 국내 예능 · 아이돌', icon: '📺' },
     pingkick: { name: '🎬 핑킥 · 해외 밈 · 해외 이야기', icon: '🎬' },
     waiting: { name: '⏳ 대기 중 소재', icon: '⏳' }
@@ -3006,6 +3132,8 @@
   }
 
   document.addEventListener('click', (e) => {
+    const keyBtn = e.target.closest('[data-copykey]');
+    if (keyBtn) { copy((window.BLOG_COPY || {})[keyBtn.getAttribute('data-copykey')] || ''); return; }
     const btn = e.target.closest('[data-copy]');
     if (btn) { copy(btn.getAttribute('data-copy')); }
   });
@@ -3043,6 +3171,15 @@
   }
 
   function renderList() {
+    if (activeTab === 'blog') {
+      $('#listView').style.display = 'none';
+      $('#detailView').style.display = 'none';
+      $('#todayView').style.display = 'none';
+      $('#blogView').style.display = 'block';
+      renderBlog();
+      return;
+    }
+    $('#blogView').style.display = 'none';
     if (activeTab === 'today') {
       $('#listView').style.display = 'none';
       $('#detailView').style.display = 'none';
@@ -3201,6 +3338,183 @@
     `;
   }
 
+  /* ---------------- 블로그 초안 ---------------- */
+  const BLOG = /*__BLOG_DATA_START__*/{"title": "동명동 라멘 맛집 미노라멘 2층 방문 후기｜묵직한 걸로 + 마늘 볶음밥 솔직 리뷰", "date": "2026.12.06 (일)", "label": "하빈 님 리뷰 블로그", "titles": ["동명동 미노라멘 2층 다녀왔어요｜묵직한 걸로·마늘 볶음밥 솔직 후기", "광주 동명동 라멘 미노라멘｜반숙란 가득 '묵직한 걸로' & 닌니꾸 차항 후기", "동명동 미노라멘 2층 후기 (묵직한 걸로 + 마늘 볶음밥 찐후기)"], "hashtags": "#동명동맛집 #동명동라멘 #광주동명동맛집 #미노라멘 #동명동미노라멘 #묵직한걸로 #닌니꾸차항 #마늘볶음밥 #광주라멘맛집 #동명동데이트", "blocks": [{"t": "photos", "items": [{"id": "9371", "label": "외관 전체"}], "alt": false}, {"t": "p", "h": "동명동 지나갈 때마다 보던 <strong>미노라멘</strong> 드디어 다녀왔어요! 원래 1층만 있었던 것 같은데 이번에 가보니까 2층까지 확장영업을 하고 있더라구요.", "idx": 0}, {"t": "photos", "items": [{"id": "9372", "label": "입구 벤치 & 영업시간 입간판"}, {"id": "9370", "label": "출입문"}], "alt": false}, {"t": "p", "h": "입구 앞에 빨간 벤치도 있어서 기다릴 때 앉아 있기 좋고, 앞에 세워둔 입간판에 영업시간이 적혀 있었어요.", "idx": 1}, {"t": "list", "items": ["<strong>영업시간</strong>: 11:30 ~ 21:00", "<strong>브레이크타임</strong>: 15:00 ~ 17:00", "<strong>휴무 공지</strong>: 인스타그램 <code>@mino_ramen</code>"]}, {"t": "p", "h": "참고로 <strong>2층에서 먹을 거면 1층에서 먼저 결제하고 올라가는 방식</strong>이에요! 문 앞에는 일행 다 오면 들어오라는 안내도 붙어 있었어요.", "idx": 2}, {"t": "photos", "items": [{"id": "9376", "label": "2층 올라가는 계단"}, {"id": "9382", "label": "2층 창가 바 테이블 좌석"}], "alt": false}, {"t": "p", "h": "계단 타고 2층 올라가면 깔끔하고 창가 쪽으로 바 테이블이 쭉 있어요. 창이 커서 답답한 느낌도 없고, 양쪽 끝부터 앉아달라고 적혀 있어서 혼밥이나 둘이 와서 나란히 먹기 딱 좋았어요.", "idx": 3}, {"t": "photos", "items": [{"id": "9373", "label": "음식 엘리베이터 & 충전기"}, {"id": "9381", "label": "셀프바"}], "alt": false}, {"t": "p", "h": "신기했던 게 1층에서 만든 음식이 올라오는 엘리베이터가 따로 있더라구요! 옆에 휴대폰 충전 케이블도 여러 개 있어서 센스 있었고, 셀프바에는 단무지랑 갓김치가 있는데 '드실 만큼만 가져가세요,, 모자라믄,, 또 가져가세요,,,' 적혀 있어서 살짝 웃겼어요 ㅋㅋ", "idx": 4}, {"t": "photos", "items": [{"id": "9374", "label": "미노라멘 패러디 포스터"}, {"id": "9384", "label": "미노라멘 패러디 포스터", "opt": true}], "alt": true}, {"t": "p", "h": "벽에 붙은 미노라멘 포스터도 패러디해 둔 게 귀여워서 음식 기다리면서 구경했어요.", "idx": 5}, {"t": "hr"}, {"t": "photos", "items": [{"id": "9369", "label": "전체 한 상"}, {"id": "9383", "label": "전체 한 상", "opt": true}], "alt": true}, {"t": "p", "h": "저희는 <strong>「묵직한 걸로」</strong>랑 사이드로 <strong>마늘 볶음밥(닌니꾸 차항)</strong> 시켰어요!", "idx": 6}, {"t": "photos", "items": [{"id": "9379", "label": "묵직한 걸로 근접"}, {"id": "9378", "label": "반숙란 숟가락 컷"}], "alt": false}, {"t": "p", "h": "「묵직한 걸로」가 일본 된장 베이스에 버터랑 쯔란이 들어간 라멘인데, 나오자마자 비주얼이 진짜 푸짐했어요. 목이버섯, 옥수수콘, 파, 차슈에 반숙 계란이 4조각이나 올라가 있더라구요! 반숙란 노른자가 촉촉해서 국물이랑 같이 떠먹으니까 진짜 맛있었어요.", "idx": 7}, {"t": "photos", "items": [{"id": "9377", "label": "면치기 & 차슈"}, {"id": "9375", "label": "면치기 & 차슈", "opt": true}], "alt": true}, {"t": "p", "h": "면발도 탱글탱글하고 차슈도 부드러워서 호로록 먹기 좋았어요. 전체적으로 국물 진하고 너무 맛있었는데, 딱 하나 먹으면서 느낀 게 있어요!", "idx": 8}, {"t": "p", "h": "국물 안에 작고 거뭇한 통쯔란이랑 후추 알갱이들이 좀 들어 있거든요. 향이 막 심하게 나진 않았는데, 면이랑 국물 먹다가 저 알갱이가 씹히면 식감에서 살짝 방해받는 느낌은 있더라구요. 맛이 없는 건 절대 아니고 제가 원래 깔끔한 식감을 좋아해서 그런 거라, 담엔 알갱이 없는 '늘 먹던 걸로'도 먹어보려구요 ㅎㅎ", "idx": 9}, {"t": "photos", "items": [{"id": "9380", "label": "마늘 볶음밥 근접"}], "alt": false}, {"t": "p", "h": "그리고 같이 시킨 <strong>마늘 볶음밥(닌니꾸 차항)</strong>은 진짜 추천해요! 질지 않고 고슬고슬하게 잘 볶아졌는데, 마늘 향이 은은하게 올라와서 라멘 국물이랑 같이 먹으니까 완전 잘 어울렸어요. 앞접시에 덜어서 국물 살짝 적셔 먹다 보니까 금방 다 먹었네요.", "idx": 10}, {"t": "p", "h": "2층 자리도 편하고 반숙란이랑 마늘 볶음밥까지 맛있게 잘 먹고 나왔어요. 동명동에서 진한 라멘이나 볶음밥 땡길 때 가보시면 좋을 것 같아요!", "idx": 11}], "photoCount": 16, "paraCount": 12, "copy": {"p0": "동명동 지나갈 때마다 보던 미노라멘 드디어 다녀왔어요! 원래 1층만 있었던 것 같은데 이번에 가보니까 2층까지 확장영업을 하고 있더라구요.", "p1": "입구 앞에 빨간 벤치도 있어서 기다릴 때 앉아 있기 좋고, 앞에 세워둔 입간판에 영업시간이 적혀 있었어요.", "p2": "참고로 2층에서 먹을 거면 1층에서 먼저 결제하고 올라가는 방식이에요! 문 앞에는 일행 다 오면 들어오라는 안내도 붙어 있었어요.", "p3": "계단 타고 2층 올라가면 깔끔하고 창가 쪽으로 바 테이블이 쭉 있어요. 창이 커서 답답한 느낌도 없고, 양쪽 끝부터 앉아달라고 적혀 있어서 혼밥이나 둘이 와서 나란히 먹기 딱 좋았어요.", "p4": "신기했던 게 1층에서 만든 음식이 올라오는 엘리베이터가 따로 있더라구요! 옆에 휴대폰 충전 케이블도 여러 개 있어서 센스 있었고, 셀프바에는 단무지랑 갓김치가 있는데 '드실 만큼만 가져가세요,, 모자라믄,, 또 가져가세요,,,' 적혀 있어서 살짝 웃겼어요 ㅋㅋ", "p5": "벽에 붙은 미노라멘 포스터도 패러디해 둔 게 귀여워서 음식 기다리면서 구경했어요.", "p6": "저희는 「묵직한 걸로」랑 사이드로 마늘 볶음밥(닌니꾸 차항) 시켰어요!", "p7": "「묵직한 걸로」가 일본 된장 베이스에 버터랑 쯔란이 들어간 라멘인데, 나오자마자 비주얼이 진짜 푸짐했어요. 목이버섯, 옥수수콘, 파, 차슈에 반숙 계란이 4조각이나 올라가 있더라구요! 반숙란 노른자가 촉촉해서 국물이랑 같이 떠먹으니까 진짜 맛있었어요.", "p8": "면발도 탱글탱글하고 차슈도 부드러워서 호로록 먹기 좋았어요. 전체적으로 국물 진하고 너무 맛있었는데, 딱 하나 먹으면서 느낀 게 있어요!", "p9": "국물 안에 작고 거뭇한 통쯔란이랑 후추 알갱이들이 좀 들어 있거든요. 향이 막 심하게 나진 않았는데, 면이랑 국물 먹다가 저 알갱이가 씹히면 식감에서 살짝 방해받는 느낌은 있더라구요. 맛이 없는 건 절대 아니고 제가 원래 깔끔한 식감을 좋아해서 그런 거라, 담엔 알갱이 없는 '늘 먹던 걸로'도 먹어보려구요 ㅎㅎ", "p10": "그리고 같이 시킨 마늘 볶음밥(닌니꾸 차항)은 진짜 추천해요! 질지 않고 고슬고슬하게 잘 볶아졌는데, 마늘 향이 은은하게 올라와서 라멘 국물이랑 같이 먹으니까 완전 잘 어울렸어요. 앞접시에 덜어서 국물 살짝 적셔 먹다 보니까 금방 다 먹었네요.", "p11": "2층 자리도 편하고 반숙란이랑 마늘 볶음밥까지 맛있게 잘 먹고 나왔어요. 동명동에서 진한 라멘이나 볶음밥 땡길 때 가보시면 좋을 것 같아요!", "body": "동명동 지나갈 때마다 보던 미노라멘 드디어 다녀왔어요! 원래 1층만 있었던 것 같은데 이번에 가보니까 2층까지 확장영업을 하고 있더라구요.\n\n입구 앞에 빨간 벤치도 있어서 기다릴 때 앉아 있기 좋고, 앞에 세워둔 입간판에 영업시간이 적혀 있었어요.\n\n• 영업시간: 11:30 ~ 21:00\n• 브레이크타임: 15:00 ~ 17:00\n• 휴무 공지: 인스타그램 @mino_ramen\n\n참고로 2층에서 먹을 거면 1층에서 먼저 결제하고 올라가는 방식이에요! 문 앞에는 일행 다 오면 들어오라는 안내도 붙어 있었어요.\n\n계단 타고 2층 올라가면 깔끔하고 창가 쪽으로 바 테이블이 쭉 있어요. 창이 커서 답답한 느낌도 없고, 양쪽 끝부터 앉아달라고 적혀 있어서 혼밥이나 둘이 와서 나란히 먹기 딱 좋았어요.\n\n신기했던 게 1층에서 만든 음식이 올라오는 엘리베이터가 따로 있더라구요! 옆에 휴대폰 충전 케이블도 여러 개 있어서 센스 있었고, 셀프바에는 단무지랑 갓김치가 있는데 '드실 만큼만 가져가세요,, 모자라믄,, 또 가져가세요,,,' 적혀 있어서 살짝 웃겼어요 ㅋㅋ\n\n벽에 붙은 미노라멘 포스터도 패러디해 둔 게 귀여워서 음식 기다리면서 구경했어요.\n\n저희는 「묵직한 걸로」랑 사이드로 마늘 볶음밥(닌니꾸 차항) 시켰어요!\n\n「묵직한 걸로」가 일본 된장 베이스에 버터랑 쯔란이 들어간 라멘인데, 나오자마자 비주얼이 진짜 푸짐했어요. 목이버섯, 옥수수콘, 파, 차슈에 반숙 계란이 4조각이나 올라가 있더라구요! 반숙란 노른자가 촉촉해서 국물이랑 같이 떠먹으니까 진짜 맛있었어요.\n\n면발도 탱글탱글하고 차슈도 부드러워서 호로록 먹기 좋았어요. 전체적으로 국물 진하고 너무 맛있었는데, 딱 하나 먹으면서 느낀 게 있어요!\n\n국물 안에 작고 거뭇한 통쯔란이랑 후추 알갱이들이 좀 들어 있거든요. 향이 막 심하게 나진 않았는데, 면이랑 국물 먹다가 저 알갱이가 씹히면 식감에서 살짝 방해받는 느낌은 있더라구요. 맛이 없는 건 절대 아니고 제가 원래 깔끔한 식감을 좋아해서 그런 거라, 담엔 알갱이 없는 '늘 먹던 걸로'도 먹어보려구요 ㅎㅎ\n\n그리고 같이 시킨 마늘 볶음밥(닌니꾸 차항)은 진짜 추천해요! 질지 않고 고슬고슬하게 잘 볶아졌는데, 마늘 향이 은은하게 올라와서 라멘 국물이랑 같이 먹으니까 완전 잘 어울렸어요. 앞접시에 덜어서 국물 살짝 적셔 먹다 보니까 금방 다 먹었네요.\n\n2층 자리도 편하고 반숙란이랑 마늘 볶음밥까지 맛있게 잘 먹고 나왔어요. 동명동에서 진한 라멘이나 볶음밥 땡길 때 가보시면 좋을 것 같아요!", "all": "동명동 지나갈 때마다 보던 미노라멘 드디어 다녀왔어요! 원래 1층만 있었던 것 같은데 이번에 가보니까 2층까지 확장영업을 하고 있더라구요.\n\n입구 앞에 빨간 벤치도 있어서 기다릴 때 앉아 있기 좋고, 앞에 세워둔 입간판에 영업시간이 적혀 있었어요.\n\n• 영업시간: 11:30 ~ 21:00\n• 브레이크타임: 15:00 ~ 17:00\n• 휴무 공지: 인스타그램 @mino_ramen\n\n참고로 2층에서 먹을 거면 1층에서 먼저 결제하고 올라가는 방식이에요! 문 앞에는 일행 다 오면 들어오라는 안내도 붙어 있었어요.\n\n계단 타고 2층 올라가면 깔끔하고 창가 쪽으로 바 테이블이 쭉 있어요. 창이 커서 답답한 느낌도 없고, 양쪽 끝부터 앉아달라고 적혀 있어서 혼밥이나 둘이 와서 나란히 먹기 딱 좋았어요.\n\n신기했던 게 1층에서 만든 음식이 올라오는 엘리베이터가 따로 있더라구요! 옆에 휴대폰 충전 케이블도 여러 개 있어서 센스 있었고, 셀프바에는 단무지랑 갓김치가 있는데 '드실 만큼만 가져가세요,, 모자라믄,, 또 가져가세요,,,' 적혀 있어서 살짝 웃겼어요 ㅋㅋ\n\n벽에 붙은 미노라멘 포스터도 패러디해 둔 게 귀여워서 음식 기다리면서 구경했어요.\n\n저희는 「묵직한 걸로」랑 사이드로 마늘 볶음밥(닌니꾸 차항) 시켰어요!\n\n「묵직한 걸로」가 일본 된장 베이스에 버터랑 쯔란이 들어간 라멘인데, 나오자마자 비주얼이 진짜 푸짐했어요. 목이버섯, 옥수수콘, 파, 차슈에 반숙 계란이 4조각이나 올라가 있더라구요! 반숙란 노른자가 촉촉해서 국물이랑 같이 떠먹으니까 진짜 맛있었어요.\n\n면발도 탱글탱글하고 차슈도 부드러워서 호로록 먹기 좋았어요. 전체적으로 국물 진하고 너무 맛있었는데, 딱 하나 먹으면서 느낀 게 있어요!\n\n국물 안에 작고 거뭇한 통쯔란이랑 후추 알갱이들이 좀 들어 있거든요. 향이 막 심하게 나진 않았는데, 면이랑 국물 먹다가 저 알갱이가 씹히면 식감에서 살짝 방해받는 느낌은 있더라구요. 맛이 없는 건 절대 아니고 제가 원래 깔끔한 식감을 좋아해서 그런 거라, 담엔 알갱이 없는 '늘 먹던 걸로'도 먹어보려구요 ㅎㅎ\n\n그리고 같이 시킨 마늘 볶음밥(닌니꾸 차항)은 진짜 추천해요! 질지 않고 고슬고슬하게 잘 볶아졌는데, 마늘 향이 은은하게 올라와서 라멘 국물이랑 같이 먹으니까 완전 잘 어울렸어요. 앞접시에 덜어서 국물 살짝 적셔 먹다 보니까 금방 다 먹었네요.\n\n2층 자리도 편하고 반숙란이랑 마늘 볶음밥까지 맛있게 잘 먹고 나왔어요. 동명동에서 진한 라멘이나 볶음밥 땡길 때 가보시면 좋을 것 같아요!\n\n#동명동맛집 #동명동라멘 #광주동명동맛집 #미노라멘 #동명동미노라멘 #묵직한걸로 #닌니꾸차항 #마늘볶음밥 #광주라멘맛집 #동명동데이트", "tags": "#동명동맛집 #동명동라멘 #광주동명동맛집 #미노라멘 #동명동미노라멘 #묵직한걸로 #닌니꾸차항 #마늘볶음밥 #광주라멘맛집 #동명동데이트", "title0": "동명동 미노라멘 2층 다녀왔어요｜묵직한 걸로·마늘 볶음밥 솔직 후기", "title1": "광주 동명동 라멘 미노라멘｜반숙란 가득 '묵직한 걸로' & 닌니꾸 차항 후기", "title2": "동명동 미노라멘 2층 후기 (묵직한 걸로 + 마늘 볶음밥 찐후기)"}}/*__BLOG_DATA_END__*/;
+
+  const photoSrc = (id) => `assets/blog/minoramen/minoramen-${id}.jpg`;
+  window.BLOG_COPY = BLOG.copy;
+  let blogTitleIdx = 0;
+
+  function blogPickTitle(i) {
+    blogTitleIdx = i;
+    const t = BLOG.titles[i];
+    const h = document.getElementById('baTitle');
+    if (h) h.textContent = t;
+    const c = document.getElementById('titleCopyBtn');
+    if (c) { c.setAttribute('data-copykey', 'title' + i); }
+    document.querySelectorAll('[data-titlepick]').forEach(b => {
+      b.classList.toggle('on', Number(b.getAttribute('data-titlepick')) === i);
+    });
+  }
+
+  function blogArticleHtml() {
+    return BLOG.blocks.map(b => {
+      if (b.t === 'p') {
+        return `<p>${b.h}<button class="p-copy" data-copykey="p${b.idx}" title="이 문단만 복사">문단 복사</button></p>`;
+      }
+      if (b.t === 'list') {
+        return `<ul>${b.items.map(x => `<li>${x}</li>`).join('')}</ul>`;
+      }
+      if (b.t === 'hr') return '<hr class="blog-sep" />';
+      if (b.t === 'photos') {
+        const pair = b.items.length > 1;
+        return `<div class="bp-row${pair ? ' pair' : ''}">` + b.items.map(p => `
+          <figure class="bp-fig">
+            <img src="${photoSrc(p.id)}" alt="${esc(p.label)}" loading="lazy" />
+            <div class="bp-tools">
+              <button class="bp-btn" data-imgcopy="${p.id}">📋 이미지 복사</button>
+              <a class="bp-btn" href="${photoSrc(p.id)}" download="미노라멘-${p.id}.jpg">⬇️ 저장</a>
+            </div>
+            <figcaption>${esc(p.label)}${p.opt ? ' · 둘 중 하나' : ''}</figcaption>
+          </figure>`).join('') + `</div>` +
+          (b.alt ? '<div class="bp-hint">같은 장면이라 둘 중 하나만 넣으면 돼요</div>' : '');
+      }
+      return '';
+    }).join('');
+  }
+
+  function renderBlog() {
+    if (!BLOG) { $('#blogRoot').innerHTML = '<div class="card">초안 데이터를 불러오지 못했어요.</div>'; return; }
+
+    const titleChips = BLOG.titles.map((t, i) => `
+      <button class="title-chip${i === 0 ? ' on' : ''}" data-titlepick="${i}">
+        <b>${i + 1}</b> ${esc(t)}
+      </button>`).join('');
+
+    $('#blogRoot').innerHTML = `
+      <div class="blog-bar">
+        <button class="btn-main" data-copykey="all">📋 글 전체 복사</button>
+        <button class="btn-ghost" id="richCopyBtn">✨ 서식까지 복사</button>
+        <button class="btn-ghost" data-copykey="tags">#️⃣ 해시태그</button>
+        <button class="btn-ghost" id="paraToggle">문단별 복사</button>
+      </div>
+
+      <div class="blog-article" id="blogArticle">
+        <div class="ba-head">
+          <div class="ba-cat">동명동 맛집 · 라멘 리뷰</div>
+          <h1 class="ba-title" id="baTitle">${esc(BLOG.titles[0])}</h1>
+          <div class="ba-meta">
+            <span>${esc(BLOG.date)}</span><span>·</span><span>사진 ${BLOG.photoCount}장</span>
+          </div>
+          <div class="ba-titlebar">
+            <button class="copy-btn" id="titleCopyBtn" data-copykey="title0">제목 복사</button>
+          </div>
+        </div>
+
+        <div class="blog-body" id="blogBody">${blogArticleHtml()}</div>
+
+        <div class="ba-tags">
+          <div class="copy-label"><span>#️⃣ 해시태그</span><button class="copy-btn" data-copykey="tags">복사</button></div>
+          <div class="blog-hash">${esc(BLOG.hashtags)}</div>
+        </div>
+
+        <div class="ba-endbar">
+          <button class="btn-main" data-copykey="all">📋 글 전체 복사</button>
+          <button class="btn-ghost" data-copykey="body">본문만 복사</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="copy-label"><span>🏷️ 제목 후보 3개</span><span class="hint">누르면 위 제목이 바뀌어요</span></div>
+        <div class="title-picker">${titleChips}</div>
+      </div>
+
+      <div class="card">
+        <div class="copy-label"><span>💡 붙여넣는 순서</span></div>
+        <div class="blog-note" style="margin-top:4px;">
+          ① <b>글 전체 복사</b> → 네이버 글쓰기 본문에 붙여넣기<br />
+          ② 사진 자리마다 <b>📋 이미지 복사</b> → 그 자리에서 붙여넣기 (안 되면 <b>⬇️ 저장</b> 후 사진첩에서 올리기)<br />
+          ③ 해시태그는 글 맨 아래에 붙여넣기<br />
+          ※ 아이폰 사파리에서 이미지 복사가 막히면 저장 버튼을 써 주세요.
+        </div>
+      </div>
+    `;
+
+    document.querySelectorAll('[data-titlepick]').forEach(b => {
+      b.addEventListener('click', () => blogPickTitle(Number(b.getAttribute('data-titlepick'))));
+    });
+    document.querySelectorAll('[data-imgcopy]').forEach(b => {
+      b.addEventListener('click', () => copyImage(b.getAttribute('data-imgcopy')));
+    });
+    const rich = document.getElementById('richCopyBtn');
+    if (rich) rich.addEventListener('click', copyRichPost);
+    const pt = document.getElementById('paraToggle');
+    if (pt) pt.addEventListener('click', () => {
+      const on = document.getElementById('blogBody').classList.toggle('para-mode');
+      pt.classList.toggle('on', on);
+      showToast(on ? '문단마다 복사 버튼이 생겼어요' : '문단 복사 버튼을 숨겼어요');
+    });
+  }
+
+  function blogPlainBody() { return BLOG.copy.body; }
+
+  function blogRichHtml() {
+    const parts = [`<h1>${esc(BLOG.titles[blogTitleIdx])}</h1>`];
+    BLOG.blocks.forEach(b => {
+      if (b.t === 'p') parts.push(`<p>${b.h}</p>`);
+      else if (b.t === 'list') parts.push(`<ul>${b.items.map(x => `<li>${x}</li>`).join('')}</ul>`);
+      else if (b.t === 'hr') parts.push('<hr />');
+      else if (b.t === 'photos') {
+        b.items.forEach(p => {
+          parts.push(`<p><img src="${new URL(photoSrc(p.id), location.href).href}" width="700" alt="${esc(p.label)}" /></p>`);
+        });
+      }
+    });
+    parts.push(`<p>${esc(BLOG.hashtags)}</p>`);
+    return parts.join('\n');
+  }
+
+  async function copyRichPost() {
+    const html = blogRichHtml();
+    const plain = blogPlainBody() + '\n\n' + BLOG.hashtags;
+    try {
+      if (navigator.clipboard && window.ClipboardItem) {
+        await navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([plain], { type: 'text/plain' })
+        })]);
+        showToast('서식까지 복사했어요! 네이버에 붙여넣어 보세요 💕');
+      } else {
+        throw new Error('unsupported');
+      }
+    } catch (e) {
+      copy(plain);
+      showToast('서식 복사가 안 돼서 글자만 복사했어요 — 사진은 이미지 복사로 넣어 주세요');
+    }
+  }
+
+  async function copyImage(id) {
+    const src = photoSrc(id);
+    try {
+      if (!navigator.clipboard || !window.ClipboardItem) throw new Error('no clipboard');
+      const blob = await (await fetch(src)).blob();
+      const pngPromise = (async () => {
+        if (blob.type === 'image/png') return blob;
+        const bmp = await createImageBitmap(blob);
+        const c = document.createElement('canvas');
+        c.width = bmp.width; c.height = bmp.height;
+        c.getContext('2d').drawImage(bmp, 0, 0);
+        return await new Promise(r => c.toBlob(r, 'image/png'));
+      })();
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': pngPromise })]);
+      showToast('이미지 복사 완료! 붙여넣기 하세요 💕');
+    } catch (e) {
+      window.open(src, '_blank');
+      showToast('이미지를 새 창으로 열었어요 — 길게 눌러 저장해 주세요');
+    }
+  }
+
+
   /* ---------------- 라우팅 ---------------- */
   function parseHash() {
     const raw = location.hash.replace(/^#\/?/, '');
@@ -3242,7 +3556,7 @@
   window.addEventListener('hashchange', route);
 
   // 시작
-  if (!location.hash) location.hash = 'pingtv';
+  if (!location.hash) location.hash = 'blog';
   else route();
   </script>
 </body>

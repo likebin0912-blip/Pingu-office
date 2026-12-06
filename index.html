@@ -3210,8 +3210,14 @@
     });
     const pill = document.getElementById('donePill');
     if (pill) {
-      const doneCount = Object.keys(CHECKS).filter((k) => CHECKS[k] && CHECKS[k].checked).length;
-      pill.textContent = (CHK_LOADED || Object.keys(CHECKS).length) ? `${doneCount} / ${ITEMS.length + 1}` : '불러오는 중…';
+      const doneShorts = ITEMS.filter((i) => isDone(i.id)).length;
+      pill.textContent = (CHK_LOADED || Object.keys(CHECKS).length) ? `${doneShorts} / ${ITEMS.length}` : '불러오는 중…';
+    }
+    if (activeTab === 'pingtv' || activeTab === 'pingkick' || activeTab === 'waiting') {
+      const l = ITEMS.filter((i) => i.tab === activeTab);
+      const d = l.filter((i) => isDone(i.id)).length;
+      const c = document.getElementById('listCount');
+      if (c) c.textContent = `${l.length}편 · 완료 ${d}편 · 눌러서 열기`;
     }
   }
 

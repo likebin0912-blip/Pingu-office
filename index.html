@@ -762,6 +762,33 @@
     .blog-note { font-size: 12.5px; color: var(--muted); line-height: 1.9; }
     .blog-note b { color: var(--pink-500); }
 
+    /* ===== 완료 체크 (2026-12-06) ===== */
+    .done-chk {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 12px; padding: 8px 12px;
+      border: 1.5px dashed #e6cdd8; border-radius: 12px;
+      background: #fff; color: var(--muted);
+      font-size: 12.5px; font-weight: 800; cursor: pointer;
+      user-select: none; transition: background .15s ease, border-color .15s ease, color .15s ease;
+    }
+    .done-chk:hover { border-color: var(--pink-300); color: var(--pink-500); }
+    .done-chk input {
+      width: 18px; height: 18px; margin: 0;
+      accent-color: #33b573; cursor: pointer; flex: 0 0 auto;
+    }
+    .done-chk.on { border-style: solid; border-color: #33b573; background: #e8f8ee; color: #1f7d47; }
+    .done-chk .done-when { font-weight: 700; opacity: .8; }
+    .done-chk.mini { margin-top: 8px; padding: 6px 10px; font-size: 11.5px; gap: 6px; }
+    .done-chk.mini input { width: 16px; height: 16px; }
+
+    .item.is-done { opacity: .62; border-color: #cfe9d9; background: #fbfffc; }
+    .item.is-done .item-title { text-decoration: line-through; text-decoration-color: rgba(31,125,71,.5); text-decoration-thickness: 2px; }
+    .item .done-flag { display: none; font-size: 11.5px; font-weight: 800; color: #1f7d47; }
+    .item.is-done .done-flag { display: inline-flex; align-items: center; gap: 4px; }
+    .todo-item.is-done { opacity: .6; background: #f7fdf9; border-color: #cfe9d9; }
+    .todo-item.is-done strong { text-decoration: line-through; text-decoration-color: rgba(31,125,71,.45); }
+    .blog-bar .done-chk { margin-top: 0; }
+
     @media (max-width: 780px) {
       .blog-article { padding: 20px 17px 18px; border-radius: 18px; }
       .ba-title { font-size: 19.5px; }
@@ -807,6 +834,7 @@
           편마다 <strong>무슨 내용? → 어디 자를까? → 제목 &amp; 자막 → 주의할 점</strong> 딱 4개만 남겼어요.
           제목은 설명 빼고 <strong>짧고 센 2개</strong>만, 영상 위 2줄 제목도 한 줄에 6~10자로 줄였어요.
           <strong>토요일에 바로 올릴 2편</strong>엔 🔥 배지를 달았어요.
+          <br /><strong>올린 편·쓴 글은 카드의 ☑️ 이 편 올렸어요</strong>를 눌러 두세요. 체크는 서버에 저장돼서 제가 나중에 보고 정리해요.
         </p>
         <div class="status-pills">
           <div class="pill ok">📝 미노라멘 초안<strong>사진 16장</strong></div>
@@ -814,6 +842,7 @@
           <div class="pill ok">🌙 토 밤 1순위<strong>과자 손 10초</strong></div>
           <div class="pill">📺 핑티비<strong>14편</strong></div>
           <div class="pill">🎬 핑킥<strong>16편</strong></div>
+          <div class="pill done">✅ 완료 체크<strong id="donePill">불러오는 중…</strong></div>
           <div class="pill">🎯 감정 1개<strong>전편 적용</strong></div>
           <div class="pill wait">⏳ 대기·예비<strong>1편</strong></div>
         </div>
@@ -894,19 +923,19 @@
           <div class="card-sub">올리는 시간까지 정해 뒀어요 — 두 편만 하면 됩니다</div>
           <div class="todo-list" style="margin-top:14px;">
             <div class="todo-item">
-              <div><strong>🔥 10:00~11:30 핑티비 업로드</strong><br /><span style="font-size:12px; color:var(--muted);">떠Na · 폰에 광수 신발 3장 → 0:46 · 핑티비 탭 [토 오전 1순위]</span></div>
+              <div><strong>🔥 10:00~11:30 핑티비 업로드</strong><br /><span style="font-size:12px; color:var(--muted);">떠Na · 폰에 광수 신발 3장 → 0:46 · 핑티비 탭 [토 오전 1순위]</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:pingtv-upload" data-title="10:00~11:30 핑티비 업로드 (떠Na 신발 3장)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">오전</span>
             </div>
             <div class="todo-item">
-              <div><strong>🌙 22:30~23:00 핑킥 업로드</strong><br /><span style="font-size:12px; color:var(--muted);">형 자는 사이 과자 훔쳐가는 손 → 10초 · 핑킥 탭 [토 밤 1순위]</span></div>
+              <div><strong>🌙 22:30~23:00 핑킥 업로드</strong><br /><span style="font-size:12px; color:var(--muted);">형 자는 사이 과자 훔쳐가는 손 → 10초 · 핑킥 탭 [토 밤 1순위]</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:pingkick-upload" data-title="22:30~23:00 핑킥 업로드 (과자 손 10초)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">밤</span>
             </div>
             <div class="todo-item">
-              <div><strong>✂️ 짧은 것부터 편집</strong><br /><span style="font-size:12px; color:var(--muted);">과자 10초 → 사슴 13초 → 근조화환 34초 → 떠Na 46초</span></div>
+              <div><strong>✂️ 짧은 것부터 편집</strong><br /><span style="font-size:12px; color:var(--muted);">과자 10초 → 사슴 13초 → 근조화환 34초 → 떠Na 46초</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:edit-order" data-title="짧은 것부터 편집 (과자 10초 → 떠Na 46초)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">틈틈이</span>
             </div>
             <div class="todo-item">
-              <div><strong>🧵 10시 스레드 초안 확인</strong><br /><span style="font-size:12px; color:var(--muted);">@pingu_0904 임시저장함 · 확인하고 직접 발행</span></div>
+              <div><strong>🧵 10시 스레드 초안 확인</strong><br /><span style="font-size:12px; color:var(--muted);">@pingu_0904 임시저장함 · 확인하고 직접 발행</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-06:thread-draft" data-title="10시 스레드 초안 확인·발행" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
               <span class="tag">수시</span>
             </div>
             <div class="todo-item">
@@ -950,7 +979,8 @@
 
     <p class="foot">
       핑구 비서실 · 2026.12.06 (일) 미노라멘 블로그 초안 추가 💕<br />
-      완료된 건 바로 지우고, 새 소스는 2~3일 안에 올라온 것만 담아요.
+      완료된 건 바로 지우고, 새 소스는 2~3일 안에 올라온 것만 담아요.<br />
+      <span style="color:#1f7d47; font-weight:800;">☑️ 완료 체크는 Cloudflare 서버에 저장돼요 — 핑구가 나중에 보고 정리해요.</span>
     </p>
   </div>
 
@@ -3132,6 +3162,88 @@
     }
   }
 
+  /* ---------------- 완료 체크 (Cloudflare Worker + KV) ---------------- */
+  const CHK_API = 'https://pingu-office-checks.pingu-0904.workers.dev';
+  const CHK_KEY = 'pingu-office-2026-x7k4';
+  let CHECKS = {};        // id -> { checked, title, updatedAt }
+  let CHK_LOADED = false;
+
+  const isDone = (id) => !!(CHECKS[id] && CHECKS[id].checked);
+
+  function chkWhen(id) {
+    const u = CHECKS[id] && CHECKS[id].updatedAt;
+    if (!u) return '';
+    const d = new Date(u);
+    if (isNaN(d.getTime())) return '';
+    const p = (n) => String(n).padStart(2, '0');
+    return `${p(d.getMonth() + 1)}/${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  }
+
+  function applyChecks() {
+    document.querySelectorAll('[data-check]').forEach((el) => {
+      const id = el.getAttribute('data-check');
+      const on = isDone(id);
+      if (el.checked !== on) el.checked = on;
+      const lab = el.closest('.done-chk');
+      if (lab) {
+        lab.classList.toggle('on', on);
+        const when = lab.querySelector('[data-chk-when]');
+        if (when) when.textContent = on ? chkWhen(id) : '';
+      }
+      const card = el.closest('.item');
+      if (card) card.classList.toggle('is-done', on);
+      const row = el.closest('.todo-item');
+      if (row) row.classList.toggle('is-done', on);
+    });
+    const pill = document.getElementById('donePill');
+    if (pill) {
+      const doneCount = Object.keys(CHECKS).filter((k) => CHECKS[k] && CHECKS[k].checked).length;
+      pill.textContent = CHK_LOADED ? `${doneCount} / ${ITEMS.length + 1}` : '불러오는 중…';
+    }
+  }
+
+  async function loadChecks() {
+    try {
+      const r = await fetch(CHK_API + '/checks', { cache: 'no-store' });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      CHECKS = j.checks || {};
+      CHK_LOADED = true;
+    } catch (e) {
+      CHK_LOADED = false;
+    }
+    applyChecks();
+  }
+
+  async function toggleCheck(id, title, checked) {
+    const before = CHECKS[id] || {};
+    CHECKS[id] = { checked, title: title || before.title || '', updatedAt: new Date().toISOString() };
+    applyChecks();
+    try {
+      const r = await fetch(CHK_API + '/checks', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-pingu-key': CHK_KEY },
+        body: JSON.stringify({ id, checked, title })
+      });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      if (j && j.check) CHECKS[id] = { checked: j.check.checked, title: j.check.title, updatedAt: j.check.updatedAt };
+      CHK_LOADED = true;
+      applyChecks();
+      showToast(checked ? '✅ 완료로 저장했어요' : '완료를 풀었어요');
+    } catch (e) {
+      CHECKS[id] = before;
+      applyChecks();
+      showToast('저장이 안 됐어요 — 잠시 뒤 다시 눌러 주세요');
+    }
+  }
+
+  document.addEventListener('change', (e) => {
+    const box = e.target.closest('[data-check]');
+    if (!box) return;
+    toggleCheck(box.getAttribute('data-check'), box.getAttribute('data-title') || '', box.checked);
+  });
+
   document.addEventListener('click', (e) => {
     const keyBtn = e.target.closest('[data-copykey]');
     if (keyBtn) { copy((window.BLOG_COPY || {})[keyBtn.getAttribute('data-copykey')] || ''); return; }
@@ -3195,16 +3307,17 @@
 
     const list = ITEMS.filter(i => i.tab === activeTab)
       .sort((a, b) => (b.badge ? 1 : 0) - (a.badge ? 1 : 0));
-    $('#listTitle').textContent = TABS[activeTab].name;
-    $('#listCount').textContent = list.length + '편 · 눌러서 열기';
+    const doneInList = list.filter((i) => isDone(i.id)).length;
+    $('#listCount').textContent = `${list.length}편 · 완료 ${doneInList}편 · 눌러서 열기`;
 
     $('#listItems').innerHTML = list.map(i => `
-      <button class="item ${i.badge ? 'hot' : 'new'}" data-open="${i.id}">
+      <div class="item ${i.badge ? 'hot' : 'new'}" data-open="${i.id}" role="button" tabindex="0">
         <div class="item-top">
           <span class="chip ${i.kind}">${TABS[i.tab].icon} ${i.tab === 'pingtv' ? '핑티비' : i.tab === 'pingkick' ? '핑킥' : '대기'}</span>
           <span class="item-no">${esc(i.no)}</span>
           ${i.badge ? `<span class="chip hot">🔥 ${esc(i.badge)}</span>` : ''}
           ${i.emotion ? `<span class="emo-chip">${esc(i.emotion)}</span>` : ''}
+          <span class="done-flag">✅ 완료</span>
           <span class="item-go">열기 →</span>
         </div>
         <div class="item-title">${esc(i.title)}</div>
@@ -3213,8 +3326,13 @@
           <span>${esc(i.date)}</span><span>·</span><span>조회 <b>${esc(i.views)}</b></span>
           <span>·</span><span>${esc(i.len)}</span><span>·</span><span>${esc(i.ch)}</span>
         </div>
-      </button>
+        <label class="done-chk" title="올렸으면 체크해 주세요">
+          <input type="checkbox" data-check="${i.id}" data-title="${esc(i.title)}" />
+          <span>이 편 올렸어요</span><span class="done-when" data-chk-when></span>
+        </label>
+      </div>
     `).join('');
+    applyChecks();
   }
 
   /* ---------------- 상세 (쉬운 4덩어리) ---------------- */
@@ -3234,6 +3352,7 @@
     $('#crumb').textContent = `${TABS[item.tab].icon} ${item.no} · 목록으로 돌아가기`;
 
     dvBody(item, item.sources[0]);
+    applyChecks();
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
 
@@ -3259,6 +3378,11 @@
         <div class="card-sub">${esc(item.srcNote)}</div>
 
         ${item.badge ? `<div style="margin-top:10px;"><span class="chip hot">🔥 ${esc(item.badge)}</span> <span style="font-size:12.5px; color:var(--muted); font-weight:700;">이 편부터 먼저 올리기</span></div>` : ''}
+
+        <label class="done-chk">
+          <input type="checkbox" data-check="${item.id}" data-title="${esc(item.title)}" />
+          <span>이 편 올렸어요</span><span class="done-when" data-chk-when></span>
+        </label>
 
         <div class="section">
           <div class="copy-box">
@@ -3398,6 +3522,10 @@
         <button class="btn-ghost" id="richCopyBtn">✨ 서식까지 복사</button>
         <button class="btn-ghost" data-copykey="tags">#️⃣ 해시태그</button>
         <button class="btn-ghost" id="paraToggle">문단별 복사</button>
+        <label class="done-chk">
+          <input type="checkbox" data-check="blog:minoramen" data-title="미노라멘 블로그 초안 발행" />
+          <span>이 글 발행했어요</span><span class="done-when" data-chk-when></span>
+        </label>
       </div>
 
       <div class="blog-article" id="blogArticle">
@@ -3455,6 +3583,7 @@
       pt.classList.toggle('on', on);
       showToast(on ? '문단마다 복사 버튼이 생겼어요' : '문단 복사 버튼을 숨겼어요');
     });
+    applyChecks();
   }
 
   function blogPlainBody() { return BLOG.copy.body; }
@@ -3541,6 +3670,7 @@
       location.hash = tabBtn.dataset.tab;
       return;
     }
+    if (e.target.closest('[data-check]') || e.target.closest('.done-chk')) return;
     const open = e.target.closest('[data-open]');
     if (open) {
       location.hash = activeTab + '/' + open.getAttribute('data-open');
@@ -3556,9 +3686,18 @@
 
   window.addEventListener('hashchange', route);
 
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const card = e.target.closest('[data-open]');
+    if (!card || e.target.closest('[data-check]') || e.target.closest('.done-chk')) return;
+    e.preventDefault();
+    location.hash = activeTab + '/' + card.getAttribute('data-open');
+  });
+
   // 시작
   if (!location.hash) location.hash = 'blog';
   else route();
+  loadChecks();
   </script>
 </body>
 </html>

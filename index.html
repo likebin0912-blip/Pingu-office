@@ -874,6 +874,20 @@
     .todo-item.is-done strong { text-decoration: line-through; text-decoration-color: rgba(31,125,71,.45); }
     .blog-bar .done-chk { margin-top: 0; }
 
+    /* ===== 쇼츠 컷 초안 영상 (2026-12-07) ===== */
+    .draft-box { border-color: #d9d0f0; background: #faf8ff; }
+    .draft-item { margin-top: 10px; }
+    .draft-item + .draft-item { margin-top: 18px; padding-top: 14px; border-top: 1px dashed #e3d9f5; }
+    .draft-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .draft-head b { font-size: 13px; color: #4b3a7a; }
+    .draft-meta { font-size: 11.5px; font-weight: 800; color: #8a7bb5; }
+    .draft-item video {
+      display: block; width: 100%; max-width: 300px; aspect-ratio: 9 / 16;
+      margin: 0 auto; background: #000; border-radius: 12px; box-shadow: 0 4px 14px rgba(70,50,120,.16);
+    }
+    .draft-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+    .draft-foot span { flex: 1 1 190px; font-size: 11.5px; color: var(--muted); line-height: 1.7; }
+
     @media (max-width: 780px) {
       .blog-article { padding: 20px 17px 18px; border-radius: 18px; }
       .ba-title { font-size: 19.5px; }
@@ -1123,7 +1137,7 @@
       "kind": "tv",
       "fmt": "flow",
       "diff": "⚡ 단일 흐름 컷 (원본 1개)",
-      "sfx": "1:01 음악 인에 '톡' 한 번 · 컷은 노래 박자에 맞춰 넘기기 · 가사 자막 없이 원본 소리만",
+      "sfx": "0:56 음악 인에 '톡' 한 번 · 컷은 노래 박자에 맞춰 넘기기 · 가사 자막 없이 원본 소리만",
       "emotion": "뭉클함 🥲",
       "title": "이소라 첫 소절에 다들 얼어붙음",
       "mainTitle": {
@@ -1133,12 +1147,28 @@
       "line": "떨린다던 이소라, 첫 소절부터 전원 눈 감음",
       "summary": "놀면 뭐하니 '95 서울가요제 특집, 이소라가 즉석에서 '난 행복해'를 부른 2분이에요. \"너무 떨려, 박수 한번 좀\" 하던 이소라가 첫 소절을 열자 옆자리 거미·정은지가 눈을 감고, 마지막 소절이 끝나자 스튜디오 전원이 기립박수로 답해요. 0:42~2:43 안에서만 이어 붙인 한 흐름이라 중간에 다른 영상·다른 장면이 없어요.",
       "cuts": [
-        "① 0:42~0:47 (5초) — 이소라 \"아우 나 이렇게 너무 떨려. 박수 한번 좀.\"",
-        "② 1:03~1:21 (18초) — 음악 인 + 첫 소절 \"너에게 이런 말 정말 하고 싶진 않아\"",
-        "③ 1:43~1:53 (10초) — \"해달라고 기도했어 / 하지만 이제 너무 늦었어\" 두 소절",
-        "④ 2:00~2:08 (8초) — 와이드: 옆자리 거미·정은지 눈 감고 듣는 리액션",
-        "⑤ 2:30~2:43 (13초) — \"제발 행복해야 해\" → 환호 → 전원 기립박수 · \"이소라 이소라\"",
-        "합계 0:54 (59초 이하) · ②③④는 소절 끝음에서 0.2~0.3초 당겨 자르기"
+        "① 0:42.0~0:46.9 (4.9초) — 곡 소개 자막 '난 행복해' + 이소라 \"나 이런 게 너무 떨려..\"",
+        "② 0:56.6~1:14.6 (18초) — 음악 인 + '괜찮은 척만 했어 → 그 사람을 사랑하게 됐어'",
+        "③ 1:43.0~1:53.2 (10.2초) — '너를 이제는 사랑하게 됐어 → 하지만 이제 너무 늦었어'",
+        "④ 2:00.0~2:08.0 (8초) — 와이드: 옆자리 거미·정은지 눈 감고 듣는 리액션",
+        "⑤ 2:29.9~2:43.0 (13.1초) — '제발 행복해야 해' → 환호 → 전원 기립박수",
+        "합계 0:54.2 (59초 이하) · 컷 끝은 소절이 끝나는 무음 지점(실측)에서 0.1~0.2초 여유를 두고 자르기"
+      ],
+      "drafts": [
+        {
+          "label": "🎬 앞부분 초안 · 29초",
+          "file": "videos/tv18_isora_opening_29s.mp4",
+          "len": "0:28.7",
+          "size": "4.1 MB",
+          "note": "도입 \"나 이런 게 너무 떨려\" → 음악 인 → '너에게 이런 말 정말 하고 싶진 않아'까지 한 번에 (도입→노래 0.15초 페이드로 이어 붙임)"
+        },
+        {
+          "label": "🎬 전체 초안 · 54초 5컷",
+          "file": "videos/tv18_isora_full_54s.mp4",
+          "len": "0:54.2",
+          "size": "9.2 MB",
+          "note": "위 ①~⑤ 순서 그대로 · 1080×1920 검정 바탕, 영상 1080×608을 y=600에 배치 (위 제목 600px · 아래 자막 712px 여백)"
+        }
       ],
       "titles": [
         "이소라 첫 소절에 다들 얼어붙음",
@@ -2376,6 +2406,7 @@
           <span class="diff-chip ${diffCls(diffLabel(i))}">${diffLabel(i)}</span>
           ${i.badge ? `<span class="chip hot">🔥 ${esc(i.badge)}</span>` : ''}
           ${i.emotion ? `<span class="emo-chip">${esc(i.emotion)}</span>` : ''}
+          ${i.drafts && i.drafts.length ? `<span class="emo-chip" style="background:#efe8fb;border-color:#d9cdf5;color:#5b49a0;">🎥 초안 ${i.drafts.length}개</span>` : ''}
           <span class="done-flag">✅ 완료</span>
           <span class="item-go">열기 →</span>
         </div>
@@ -2472,6 +2503,20 @@
           <input type="checkbox" data-check="${item.id}" data-title="${esc(item.title)}" />
           <span>이 편 올렸어요</span><span class="done-when" data-chk-when></span>
         </label>
+
+        ${item.drafts && item.drafts.length ? `
+        <div class="copy-box draft-box" style="margin-top:12px;">
+          <div class="copy-label"><span>🎥 컷 초안 (9:16 · 1080×1920) <span class="hint">바로 재생 · 필요하면 저장</span></span></div>
+          ${item.drafts.map(d => `
+            <div class="draft-item">
+              <div class="draft-head"><b>${esc(d.label)}</b><span class="draft-meta">${esc(d.len)} · ${esc(d.size)}</span></div>
+              <video controls playsinline preload="metadata" src="${esc(d.file)}"></video>
+              <div class="draft-foot">
+                <span>${esc(d.note || '')}</span>
+                <a class="link-btn" href="${esc(d.file)}" download="${esc(d.file.split('/').pop())}">⬇️ 저장</a>
+              </div>
+            </div>`).join('')}
+        </div>` : ''}
 
         <div class="section">
           <div class="copy-box">

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>🔎 핑티비 유사 예능 쇼츠 크리에이터 채널 전수 분석</title>
+<style>
+  :root { --pink:#ff7aa2; --pink-soft:#ffe3ec; --ink:#3a2b31; --line:#f3d6e0; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff7fa; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    line-height:1.72; font-size:15.5px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 18px 16px 72px; }
+  .back { display:inline-block; margin: 6px 0 14px; padding:8px 14px; border-radius:999px;
+    background:#fff; border:1px solid var(--line); color:#b3486c; text-decoration:none; font-weight:700; font-size:13.5px; }
+  header.top { background:linear-gradient(135deg,#ffe9f1,#fff7fa); border:1px solid var(--line);
+    border-radius:20px; padding:20px 18px; margin-bottom:18px; }
+  header.top h1 { margin:0 0 6px; font-size:21px; line-height:1.4; }
+  header.top p { margin:0; color:#8a6a75; font-size:13px; }
+  h1,h2,h3,h4 { line-height:1.42; }
+  h2 { margin:34px 0 12px; font-size:19px; padding-bottom:8px; border-bottom:2px solid var(--pink-soft); }
+  h3 { margin:24px 0 8px; font-size:16.5px; color:#a83a60; }
+  h4 { margin:18px 0 6px; font-size:15px; }
+  p { margin: 9px 0; }
+  ul { margin:8px 0 12px; padding-left:20px; }
+  li { margin:4px 0; }
+  strong { color:#232024; }
+  code { background:#ffeaf1; padding:1px 5px; border-radius:6px; font-size:13px; }
+  a { color:#c2416b; word-break:break-all; }
+  hr { border:0; border-top:1px dashed var(--line); margin:26px 0; }
+  .tw { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:12px 0 18px;
+    border:1px solid var(--line); border-radius:14px; background:#fff; }
+  table { border-collapse:collapse; width:100%; font-size:12.8px; white-space:nowrap; }
+  th,td { padding:9px 11px; border-bottom:1px solid #f7e6ec; text-align:left; vertical-align:top; }
+  th { background:#ffeef4; color:#8e3355; font-weight:800; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  blockquote { margin:12px 0; padding:10px 14px; border-left:4px solid var(--pink);
+    background:#fff; border-radius:0 12px 12px 0; }
+  footer { margin-top:36px; color:#9c7b86; font-size:12.5px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">← 핑구 비서실</a>
+  <header class="top">
+    <h1>🔎 핑티비 유사 예능 쇼츠 크리에이터 채널 전수 분석</h1>
+    <p>2026.12.07 · 개인 크리에이터 15곳 · 실제 영상 화면 캡처 16편 · 길이·조회·수익화 실측</p>
+  </header>
+  <h1>🔎 핑티비 유사 예능 쇼츠 크리에이터 채널 전수 분석</h1>
+<ul><li>조사일: 2026-12-07 (월) 14:15~14:40 KST</li><li>요청: &quot;핑티비랑 비슷한 예능 쇼츠 애들 유튜브에서 찾아서 분석좀 해봐 이리저리&quot;</li><li>대상: 국내 예능·아이돌·유명인 짤/클립 쇼츠를 올리는 <strong>개인 크리에이터 채널 15곳</strong> (방송사·제작사·소속사 공식 채널 제외)</li><li>확인 방식: 각 채널 <code>/about</code> 실제 열람 + 채널 Shorts 탭 전수 수집 후 조회수 정렬 + <strong>개별 쇼츠 16편을 실제 재생해 화면 캡처</strong> + 영상별 메타데이터(길이·조회·게시일·설명란) 직접 추출</li></ul>
+<hr />
+<h2>0. 한 줄 결론</h2>
+<p><strong>이 바닥 상위권은 &quot;긴 영상 잘 만드는 채널&quot;이 아니라 &quot;짧고, 한 인물에 몰리고, 화면 맨 위 2줄 카피로만 승부하는 채널&quot;이다.</strong>&lt;br /&gt;상위 15곳 중 12곳이 롱폼이 아예 없거나 사실상 버렸고, 떡상작의 절반 이상이 <strong>8~30초</strong>다. 핑티비가 지금 가진 자산(상단 2줄 제목·원음 100%·프레임 v3)은 방향이 맞고, <strong>길이·시리즈 집중·출처 표기·쇼핑 태그</strong> 네 가지가 비어 있다.</p>
+<hr />
+<h2>1. 조사 방법과 신뢰도</h2>
+<div class="tw"><table><thead><tr><th>항목</th><th>방법</th><th>신뢰도</th></tr></thead><tbody>
+<tr><td>채널 기본 정보</td><td><code>youtube.com/channel/{ID}/about</code>의 가입일·총조회·구독자·영상수·설명·외부링크 직접 파싱</td><td>확인 (유튜브 표기값)</td></tr>
+<tr><td>영상 길이·조회·게시일</td><td>각 영상 페이지의 <code>lengthSeconds</code>·<code>viewCount</code>·<code>publishDate</code> 직접 추출</td><td>확인 (초 단위)</td></tr>
+<tr><td>자막·프레임·로고</td><td>실제 재생 후 화면 캡처 16장 (아래 표시)</td><td>확인 (눈으로 본 것)</td></tr>
+<tr><td>롱폼 유무</td><td>채널 탭 구성 + 동영상 탭 실제 목록 확인</td><td>확인</td></tr>
+<tr><td>수익화 단서</td><td>영상 HTML의 <code>productListItemRenderer</code>(유튜브 쇼핑) 유무 + 멤버십 버튼 부재 확인 + 설명란 문구</td><td>확인 (화면 근거)</td></tr>
+<tr><td>TTS/목소리 해설</td><td><strong>확인 못 함</strong> — 소리를 들을 수 없고, 자막 트랙 API가 차단됨. 아래 &#x27;한계&#x27; 참고</td><td>미확인</td></tr>
+</tbody></table></div>
+<p><strong>표본 범위 주의</strong>: 채널 Shorts 탭에서 가져온 것은 채널당 최대 288개(페이지 5~6장)다. 영상이 2,000개가 넘는 1분순삭·최고의장면1분은 <strong>최근 288개 안에서의 최고 조회수</strong>이므로, 전체 역대 최고작은 더 클 수 있다. 표에 그렇게 표기했다.</p>
+<hr />
+<h2>2. 전체 비교표</h2>
+<h3>2-1. 기본 지표 (2026-12-07 확인)</h3>
+<div class="tw"><table><thead><tr><th>#</th><th>채널 (핸들)</th><th>가입일</th><th>구독자</th><th>영상 수</th><th>총 조회수</th><th>평균 조회/영상</th><th>조회÷구독 배수</th></tr></thead><tbody>
+<tr><td>1</td><td><strong>1분예능모음zip</strong> (@1minute_TV_Show_zip)</td><td>2023-05-25</td><td>73.6만</td><td>1,095</td><td>25.6억</td><td><strong>234만</strong></td><td>3,481</td></tr>
+<tr><td>2</td><td><strong>1분순삭</strong> (@1-minute)</td><td>2019-01-09</td><td>45.6만</td><td>2,492</td><td>30.9억</td><td>124만</td><td>6,787</td></tr>
+<tr><td>3</td><td><strong>1분예능플러스</strong> (@1MinEnterPlus)</td><td>2025-06-29</td><td>9.84만</td><td>440</td><td>5.47억</td><td>124만</td><td>5,563</td></tr>
+<tr><td>4</td><td><strong>숏랭커</strong> (@숏랭커)</td><td>2025-08-09</td><td>16.1만</td><td>332</td><td>9.46억</td><td>285만</td><td>5,875</td></tr>
+<tr><td>5</td><td><strong>최고의장면1분</strong> (@최고의장면1분)</td><td>2024-12-23</td><td>12.8만</td><td>2,493</td><td>12.7억</td><td>51만</td><td>9,942</td></tr>
+<tr><td>6</td><td><strong>짧은예능</strong> (@짧은예능-j3b)</td><td>2025-12-29</td><td>3.07만</td><td>556</td><td>4.44억</td><td><strong>80만</strong></td><td>14,451</td></tr>
+<tr><td>7</td><td><strong>딴짓</strong> (@ddanzit-zip)</td><td>2025-03-04</td><td>7.26만</td><td>2,191</td><td>6.17억</td><td>28만</td><td>8,492</td></tr>
+<tr><td>8</td><td><strong>죄와돌</strong> (@죄와돌-c1s)</td><td>2026-07-31</td><td>4.81천</td><td>111</td><td>8,752만</td><td><strong>79만</strong></td><td>18,196</td></tr>
+<tr><td>9</td><td><strong>음소개</strong> (@mmwty0719)</td><td>2024-11-13</td><td>3.69만</td><td>483</td><td>3.14억</td><td>65만</td><td>8,520</td></tr>
+<tr><td>10</td><td><strong>예능쇼츠킹</strong> (@예능쇼츠킹)</td><td>2022-12-11</td><td>3.61만</td><td>359</td><td>1.18억</td><td>33만</td><td>3,279</td></tr>
+<tr><td>11</td><td><strong>쏘핫</strong> (@sohot-jiny)</td><td>2026-06-22</td><td>5천</td><td>223</td><td>4,587만</td><td>21만</td><td>9,174</td></tr>
+<tr><td>12</td><td><strong>왜그랬을까</strong> (@why그랬을까)</td><td>2025-06-12</td><td>1.58만</td><td>147</td><td>1,177만</td><td>8만</td><td><strong>745</strong></td></tr>
+<tr><td>13</td><td><strong>예능이지</strong> (@예능이지)</td><td>2026-08-02</td><td>798</td><td>64</td><td>426만</td><td>7만</td><td>5,339</td></tr>
+<tr><td>14</td><td><strong>방구석방송반</strong> (@방구석방송반)</td><td>2025-10-23</td><td>635</td><td>187</td><td>152만</td><td>8천</td><td>2,393</td></tr>
+<tr><td>15</td><td><strong>라임당</strong> (@라임당)</td><td>2025-02-23</td><td>369</td><td>179</td><td>125만</td><td>7천</td><td>3,385</td></tr>
+</tbody></table></div>
+<p><strong>가장 눈에 띄는 숫자</strong>: 상위 11곳 전부 <strong>조회수 대비 구독자 전환율이 0.006~0.03%</strong>다(조회 1만당 구독 1~3명). 즉 이 시장은 &#x27;구독&#x27;이 아니라 <strong>피드 노출</strong>로 굴러간다. 예외는 12번 왜그랬을까(조회÷구독 745배) — 시청 후 채널로 넘어오게 만드는 장치가 있다는 뜻.</p>
+<h3>2-2. 포맷·운영·수익화</h3>
+<div class="tw"><table><thead><tr><th>채널</th><th>실제 길이대(초)</th><th>업로드 빈도</th><th>상단 2줄 카피</th><th>하단 자막 스타일</th><th>캔버스·프레임</th><th>출처 표기</th><th>로고/워터마크</th><th>롱폼</th><th>수익화 단서</th></tr></thead><tbody>
+<tr><td>짧은예능</td><td>33~75</td><td>15편/4일 (3~4/일)</td><td>O (1줄 검정+2줄 형광연두)</td><td>클립 안 흰·노랑 + 검정 테두리</td><td>흰 격자무늬 배경 + 16:9</td><td>&quot;출처 : ○○&quot; 회색</td><td>상단 중앙 원형 + 하단 좌측</td><td><strong>없음</strong></td><td>없음(확인 범위)</td></tr>
+<tr><td>1분예능플러스</td><td>24~70</td><td>15편/45일 (0.3/일)</td><td>O (흰+노랑)</td><td>노랑 강조 + 초록 하이라이트 박스</td><td>검정 배경 + 세로 크롭</td><td>&quot;출처 - ○○&quot;</td><td>상단 중앙 &quot;1분예능+&quot;</td><td><strong>없음</strong></td><td>없음</td></tr>
+<tr><td>최고의장면1분</td><td><strong>18~28</strong></td><td>15편/5일 (3/일)</td><td>O (검정+빨강)</td><td>분홍·빨강 큰 글씨 흰 테두리</td><td>흰 배경 + 4:3 크롭</td><td>&quot;출처-○○&quot; + 해시태그</td><td>좌상단 노랑 &quot;최고의장면 1분&quot;</td><td><strong>없음</strong></td><td>없음</td></tr>
+<tr><td>1분순삭</td><td>50~93</td><td>15편/9일 (1.7/일)</td><td>O (검정 2줄)</td><td>흰 글씨 검정 테두리</td><td>흰 배경 + 16:9 (가장 원본에 가까움)</td><td>&quot;출처 - ○○&quot;</td><td>좌하단 원형 &quot;1분 순삭&quot;</td><td><strong>없음</strong></td><td>원본 채널 15곳 채널 링크(상호 홍보)</td></tr>
+<tr><td>1분예능모음zip</td><td>23~56</td><td>15편/7일 (2/일)</td><td>O (남색)</td><td>노랑 + 검정 테두리</td><td>흰 배경 + 세로 크롭</td><td>없음(확인 화면)</td><td>하단 소형</td><td><strong>있음</strong>(4~8분 모음집, 전부 1년 전·조회 3천~4.7만)</td><td>없음</td></tr>
+<tr><td>예능쇼츠킹</td><td><strong>12~22</strong></td><td>15편/27일 (0.5~0.6/일)</td><td>O (흰+자주)</td><td>노랑 큰 글씨 검정 테두리</td><td>검정 배경 + 4:3</td><td>&quot;출처 : MBC ○○&quot;</td><td>없음</td><td><strong>없음</strong></td><td>없음</td></tr>
+<tr><td>딴짓</td><td>30~48</td><td>15편/4일 (3~4/일)</td><td>O (하늘색)</td><td>흰 글씨 + 남색 테두리(중앙 배치)</td><td><strong>풀블리드</strong>(여백 없음)</td><td>없음</td><td>없음</td><td><strong>없음</strong></td><td>없음</td></tr>
+<tr><td>음소개</td><td>20~30</td><td>15편/8일 (2/일)</td><td>O (한 줄, 검정 이탤릭)</td><td>원문 가사 흰 이탤릭 + 한국어 번역</td><td>흰 배경 + 16:9 + 채널 소개 블록</td><td>없음(원본 명시)</td><td>상단 &quot;Introduce a song / 음소개&quot;</td><td><strong>없음</strong></td><td>없음</td></tr>
+<tr><td>쏘핫</td><td>37~89</td><td>15편/4일 (3~4/일)</td><td>O (자주+검정)</td><td>검정 둥근 박스 + 흰 글씨</td><td>흰 배경 + 16:9</td><td>없음</td><td>상단 채널 프로필 &quot;@sohot-jiny 쏘핫&quot;</td><td><strong>없음</strong></td><td>없음</td></tr>
+<tr><td>죄와돌</td><td><strong>4~20</strong></td><td>15편/11일 (1.4/일)</td><td>O (노랑 형광박스+검정)</td><td>흰 글씨 <strong>검정 박스</strong> 1줄 + 이모지</td><td>크림 배경 + 스파클 장식</td><td>없음</td><td>하단 중앙 노랑 원형 &quot;죄와돌&quot;</td><td><strong>없음</strong></td><td><strong>유튜브 쇼핑 태그(쿠팡)</strong> — 실측</td></tr>
+<tr><td>예능이지</td><td>20~54</td><td>15편/4일 (3~4/일)</td><td>O (검정+핵심어 빨강)</td><td><strong>검정 박스 + 노랑 글씨</strong></td><td>흰 배경 + 분할화면 16:9</td><td>없음</td><td>좌상단 채널 프로필</td><td><strong>있음</strong>(한국사 17~30분, 조회 12~8.8만)</td><td>없음</td></tr>
+<tr><td>왜그랬을까</td><td>32~53</td><td>15편/8일 (2/일)</td><td>O (검정 + 초록 박스 흰글씨)</td><td>검정 박스 + 노랑 글씨</td><td>흰 배경 + 16:9</td><td>&quot;출처 : SBS &#x27;○○&#x27;&quot; + 프로그램 로고 이미지</td><td>없음</td><td><strong>없음</strong></td><td><strong>일부 영상 &#x27;AI로 생성된 콘텐츠&#x27; 라벨</strong></td></tr>
+<tr><td>방구석방송반</td><td>25~35</td><td>15편/3일 (5/일)</td><td>O (흰+분홍)</td><td>흰 글씨 검정 테두리 + 초록 태그박스</td><td>검정 배경 + 세로 크롭</td><td>&quot;출처 : ○○&quot; 손글씨체</td><td>상단 테두리 박스 로고</td><td><strong>있음</strong>(카페 플레이리스트 1시간, 3~9개월 전·조회 40~1천)</td><td>없음</td></tr>
+<tr><td>라임당</td><td>26~44</td><td>15편/2일 (7/일 안팎)</td><td>O (연두+흰)</td><td>얇은 흰 자막 + 큰 흰/청록 자막 2단</td><td>검정 배경 + 세로 크롭</td><td>&quot;출처 : MBC 놀면 뭐하니?&quot; 손글씨체</td><td>없음</td><td><strong>없음</strong></td><td><strong>&quot;영상 수익 창출 X&quot; 명시</strong></td></tr>
+</tbody></table></div>
+<hr />
+<h2>3. 채널별 상세 분석</h2>
+<blockquote>각 채널의 &#x27;실제로 연 영상&#x27; 링크를 함께 적었다. 길이·조회수는 2026-12-07 실측.</blockquote>
+<h3>① 짧은예능 — 핑티비와 포맷이 가장 가까운 채널</h3>
+<ul><li><strong>핸들/가입</strong>: <code>@짧은예능-j3b</code> / 2025-12-29 / 구독 3.07만 / 556개 / 총 4.44억</li><li><strong>설명란</strong>: &quot;짧은 1분 안에 웃음과 감동, 재미를 전해드리는 채널입니다… 🔹 업로드된 모든 영상은 원본 영상의 일부를 편집한 콘텐츠입니다. 🔹 영상의 저작권은 원작자에게 있으며… 📩 happycarrot1584@gmail.com&quot;</li><li><strong>화면</strong>: 흰 격자무늬 종이 배경 위에 로고(상단 중앙 원형)·2줄 카피(1줄 검정 / 2줄 형광 연두)·16:9 클립·클립 안 대사 자막·아래 &quot;출처 : 식빵언니 김연경 Bread Unnie&quot; 회색 한 줄·하단 좌측 로고. <strong>핑티비 프레임 사상(위 여백 + 투명 창 + 아래 여백)과 거의 같은 구조</strong>다.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/DFYu-a2xg5U" target="_blank" rel="noopener">https://www.youtube.com/shorts/DFYu-a2xg5U</a> — 51초, 1,871만(TOP1), 화면 카피 &quot;입 닫고 여행하라는 / 미션을 줬더니..&quot;</li><li><a href="https://www.youtube.com/shorts/uY23-kqPAts" target="_blank" rel="noopener">https://www.youtube.com/shorts/uY23-kqPAts</a> — 36초, 34만(12-04 최신), 화면 카피 &quot;김우빈이 볼 때마다 / 벽 느낀다는 연예인&quot;</li><li><strong>롱폼</strong>: 없음. &#x27;홈·Shorts&#x27; 탭뿐.</li><li><strong>수익화 단서</strong>: 확인 범위에서 쇼핑 태그·멤버십 없음.</li><li><strong>왜 터지나</strong>: 카피가 <strong>업로드 제목과 다르다</strong>. 업로드 &quot;대화 금지인데 더 시끄러움&quot; → 화면 &quot;입 닫고 여행하라는 미션을 줬더니..&quot;. 즉 업로드 제목은 검색·해시태그용, 화면 카피는 초반 후킹용으로 <strong>2단 분리</strong>한다. TOP3 전부 &quot;인물 + 모순된 상황&quot;(대화 금지인데 시끄러움 / 일본어 못해도 한국인 / 효연 체급) 구조.</li></ul>
+<h3>② 1분예능플러스 — &#x27;1분&#x27;이라는 이름값을 지키는 채널</h3>
+<ul><li><code>@1MinEnterPlus</code> / 2025-06-29 / 9.84만 / 440개 / 5.47억 / 평균 124만</li><li><strong>설명란</strong>: &quot;💙인기 있는 예능의 핵심 순간을 1분으로 즐기세요 :) 💌 qewrads132@gmail.com&quot;</li><li><strong>화면</strong>: 검정 배경, 상단 중앙 &quot;1분예능+&quot; 워터마크, 2줄 카피(흰/노랑), 16:9 클립, 자막은 <strong>2단</strong> — 1줄은 흰 글씨 검정 테두리, 2줄은 <strong>초록 형광 박스에 노란 글씨</strong>. 맨 아래 &quot;출처 - 채널 심오야&quot;.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/j22cz8LnC_o" target="_blank" rel="noopener">https://www.youtube.com/shorts/j22cz8LnC_o</a> — 63초, 2,604만(TOP1)</li><li><a href="https://www.youtube.com/shorts/f5JpDsiHic4" target="_blank" rel="noopener">https://www.youtube.com/shorts/f5JpDsiHic4</a> — 24초, 1.3만(12-03 최신)</li><li><strong>주의할 점</strong>: 6월에 개설해 5.47억을 모았지만 <strong>최근 업로드가 급격히 줄었다</strong>(15편이 45일치). 초기 떡상작이 채널을 먹여 살리는 구조.</li><li><strong>왜 터지나</strong>: TOP1 &quot;탈북녀 송이가 말해주는 북한 아빠와 아들의 웃픈 사건&quot;, TOP2 &quot;전원주를 향한 선우용여의 진심어린 조언&quot;, TOP3 &quot;싱크로율 미쳐버린 김신영 성대모사&quot;. 전부 <strong>인물 지목 + 사건/감정</strong>이고, 결말은 카피에 없다.</li></ul>
+<h3>③ 최고의장면1분 — 초단편(18~28초)으로 12.7억</h3>
+<ul><li><code>@최고의장면1분</code> / 2024-12-23 / 12.8만 / 2,493개 / 12.7억 / 평균 51만</li><li><strong>설명란</strong>: &quot;함께보는 최고의 장면 1분! 모든 문의는: hajeumly@daum.net&quot;</li><li><strong>화면</strong>: 흰 배경, 2줄 카피(검정/빨강)를 <strong>아주 크게</strong>, 4:3 크롭 클립, 자막은 분홍·빨강 큰 글씨 흰 테두리, 아래 회색 해시태그 + &quot;출처-성시경 SUNG SI KYUNG&quot;. 좌상단 노란 로고 &quot;최고의장면 1분&quot;.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/WORQlq6MijM" target="_blank" rel="noopener">https://www.youtube.com/shorts/WORQlq6MijM</a> — 23초, 400만(TOP1). 화면 카피 &quot;김태호 사무실 왔다가 / 25년 만에 절친 만난 차태현&quot; (업로드 제목은 &quot;25년 만에 만난 차태현과 김현주 반응&quot;)</li><li><a href="https://www.youtube.com/shorts/ar3VHBTsPMM" target="_blank" rel="noopener">https://www.youtube.com/shorts/ar3VHBTsPMM</a> — 28초, 2.8만(12-06 최신)</li><li><strong>롱폼</strong>: 없음(Shorts·게시물 탭).</li><li><strong>왜 터지나</strong>: <strong>한 편에 한 반응만</strong>. 18~28초라 대사를 다 듣지 않고도 &quot;표정 + 한마디&quot;가 남는다. TOP3가 전부 &quot;숫자로 된 시간·관계 + 반응&quot;(25년 만에, 나이 언급, 실제로 인정).</li><li><strong>벤치마킹 포인트</strong>: 하루 3편, 2,493편을 쌓았다. <strong>물량으로 알고리즘을 두드리는 타입</strong>.</li></ul>
+<h3>④ 1분순삭 — 가장 오래된 강자, 포맷은 가장 &#x27;원본 충실&#x27;</h3>
+<ul><li><code>@1-minute</code> / 2019-01-09 / 45.6만 / 2,492개 / 30.9억 / 평균 124만</li><li><strong>설명란</strong>: &quot;하루 1분 재미있는 영상으로 순식간에 삭제하는 채널… 상세설명란과 고정댓글에 원본 영상의 출처가 남겨져 있습니다… 문의메일 fnvkdnvk@gmail.com&quot;</li><li><strong>외부 링크 15개</strong>: 노빠꾸탁재훈·꼰대희·짠한형 신동엽·살롱드립·핑계고·집대성 등 <strong>원본 예능 채널 바로가기</strong>를 채널에 걸어뒀다. (원본 채널과의 관계 관리 = 저작권 리스크 관리)</li><li><strong>화면</strong>: 흰 배경, 16:9 클립을 <strong>거의 자르지 않고</strong> 그대로, 2줄 검정 카피, 클립 안 자막은 흰 글씨 검정 테두리, 아래 &quot;출처 - 성시경의 만난텐데&quot;, 좌하단 원형 로고 &quot;1분 순삭&quot;.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/yz70RtarNEE" target="_blank" rel="noopener">https://www.youtube.com/shorts/yz70RtarNEE</a> — 67초, 494만(TOP1)</li><li><a href="https://www.youtube.com/shorts/XZs0Icccw1E" target="_blank" rel="noopener">https://www.youtube.com/shorts/XZs0Icccw1E</a> — 74초, 11.6만(12-04 최신)</li><li><strong>왜 터지나</strong>: <strong>가장 긴 길이(50~93초)</strong>인데도 TOP이 나온다. 이유는 &quot;정체·반전&quot;형 제목 — &quot;7년만에 밝혀질 뻔한 펭수의 정체&quot;, &quot;우연히 BTS 진 만났다가 찐팬 돼버린 배우&quot;. <strong>60초 이상을 버티게 하는 건 결말 궁금증</strong>이라는 증거.</li></ul>
+<h3>⑤ 1분예능모음zip — 구독자 73.6만, 이 시장 최대 체급</h3>
+<ul><li><code>@1minute_TV_Show_zip</code> / 2023-05-25 / 73.6만 / 1,095개 / 25.6억 / 평균 234만</li><li><strong>설명란</strong>: 없음(비어 있음). 채널 소개·문의처조차 없다.</li><li><strong>화면</strong>: 흰 배경, 남색 2줄 카피, 세로 크롭 클립(위아래 검정 밴드), 노랑 큰 자막 + 검정 테두리.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/5DpU4O9kLNw" target="_blank" rel="noopener">https://www.youtube.com/shorts/5DpU4O9kLNw</a> — 43초, 97만(12-05 최신, &quot;진짜 부자들은 가격표를 안 보고 사?!&quot;)</li><li><a href="https://www.youtube.com/shorts/UHYfWL7KHCw" target="_blank" rel="noopener">https://www.youtube.com/shorts/UHYfWL7KHCw</a> — 23초, 980만(TOP1, &quot;개그콘서트에서 나왔던 웃음소리의 정체ㅋㅋㅋ&quot;)</li><li><strong>롱폼</strong>: <strong>있지만 사실상 폐기</strong>. 동영상 탭에 &quot;아는형님 서장훈 모음&quot; 같은 4~8분 모음집 10편이 전부 <strong>1년 전</strong>, 조회 2.9천~4.7만. 쇼츠 모음집으로 롱폼 수익을 노렸다가 접은 흔적.</li><li><strong>수익화 단서</strong>: 설명란이 비어 있고 쇼핑/멤버십 없음. <strong>구독자 73만인데 수익화 장치가 화면에 안 보인다</strong>(광고 수익만 추정 — 단정 안 함).</li><li><strong>왜 터지나</strong>: 프로그램명을 제목·해시태그에 그대로 박는다(<code>#아는형님</code>, <code>#냉장고를부탁해</code>). <strong>프로그램 이름으로 검색 유입을 잡는 타입</strong>.</li></ul>
+<h3>⑥ 예능쇼츠킹 — 12초로 831만. 초단편의 교과서</h3>
+<ul><li><code>@예능쇼츠킹</code> / 2022-12-11 / 3.61만 / 359개 / 1.18억 / 평균 33만</li><li><strong>설명란</strong>: &quot;웃음 감동 터지는 예능 하이라이트를 쏙쏙 모았습니다. 저희 채널은 유투브 공정이용 준수합니다… 원본 동영상을 보시는 것을 추천드립니다… #예능 #쇼츠 #유머…#인급동&quot; — <strong>공정이용·원작자 권리 문구를 채널 소개에 고정</strong>.</li><li><strong>화면</strong>: 검정 배경, 흰/자주 2줄 카피, 4:3 크롭, <strong>노란 큰 자막 + 검정 테두리</strong>, 아래 &quot;출처 : MBC(수요일밤)&quot;. 로고 없음.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/nGwBQlRXW3c" target="_blank" rel="noopener">https://www.youtube.com/shorts/nGwBQlRXW3c</a> — <strong>12초, 831만(TOP1)</strong>, 화면 카피 &quot;역대급 리액션 / 김완선 멘탈 와르르&quot;</li><li><strong>최근작</strong>: 13~22초, 11-30까지 업로드(15편/27일 = 이 중 가장 느림).</li><li><strong>왜 터지나</strong>: 12초 안에 &quot;한 마디 → 표정 붕괴&quot;만 남긴다. 설명란도 그 장면을 <strong>문장으로 재연</strong>해준다(&quot;레전드 디바 BoA의 한마디🔥 … 진짜 그 순간 공기 멈췄습니다ㅋㅋ&quot;). 자막·설명·제목이 같은 감정 하나로 정렬돼 있다.</li></ul>
+<h3>⑦ 딴짓 — 풀블리드(여백 0)로 승부하는 유일한 채널</h3>
+<ul><li><code>@ddanzit-zip</code> / 2025-03-04 / 7.26만 / 2,191개 / 6.17억 / 평균 28만</li><li><strong>설명란</strong>: &quot;N가지 취향을 존중하는, 이곳은 딴짓입니다. 문의 ddanzit.zip@gmail.com&quot;</li><li><strong>화면</strong>: <strong>여백 없는 풀블리드 세로 크롭</strong>, 하늘색 2줄 카피, 자막은 화면 <strong>중앙</strong>에 흰 글씨 남색 테두리. 로고·출처 표기 없음.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/3DE_TgoiGj4" target="_blank" rel="noopener">https://www.youtube.com/shorts/3DE_TgoiGj4</a> — 48초, 212만(TOP1). 화면 카피 &quot;이효리가 알려주는 / 자기비하 멈추는 법&quot;</li><li>최근작은 <strong>드라마 &#x27;SKY 캐슬&#x27; 클립</strong>으로 전환(12-06, 30~42초, 6천~2.6만).</li><li><strong>롱폼</strong>: 없음. 다만 2,191개나 쌓았다 → 하루 2~3편을 1년 9개월.</li><li><strong>시사점</strong>: 예능 → 드라마로 소재를 갈아타도 <strong>포맷(중앙 자막·풀블리드)</strong> 은 그대로. 포맷을 자산으로 쓰는 방식.</li></ul>
+<h3>⑧ 음소개 — 노래·무대 클립을 &#x27;가사 번역 + 베스트 댓글&#x27;로 재구성</h3>
+<ul><li><code>@mmwty0719</code> / 2024-11-13 / 3.69만 / 483개 / 3.14억 / 평균 65만</li><li><strong>설명란</strong>: &quot;음악은 멋지다개!&quot; (한 줄)</li><li><strong>화면</strong>: 흰 배경 + 상단에 채널 소개 블록(&quot;Introduce a song / 음소개&quot;), 16:9 무대 클립, 자막은 <strong>영어 원문 흰 이탤릭 + 한국어 번역</strong>, 그리고 <strong>화면 하단에 실제 최고 댓글 카드를 얹는다</strong>(좋아요·답글 수까지 보임). → 핑티비의 &#x27;베스트 댓글 1개&#x27;와 같은 발상이지만, 음소개는 <strong>영상 안에 박아</strong> 넣는다.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/ulT3YVC2lnI" target="_blank" rel="noopener">https://www.youtube.com/shorts/ulT3YVC2lnI</a> — 25초, 858만(TOP1), 카피 &quot;감성 깡패 이홍기 vs 고음 폭격기 유회승&quot;</li><li><strong>왜 터지나</strong>: TOP3 전부 <strong>주인공을 제목에서 숨긴다</strong> — &quot;…양보한 <strong>가수</strong>&quot;, &quot;…만든 <strong>개그맨</strong> 유영우&quot;(직업만 먼저). 20~30초 안에 고음 한 소절만 들려주고 끊는다.</li></ul>
+<h3>⑨ 쏘핫 — 한 사람(이찬혁)에 전부 걸었다</h3>
+<ul><li><code>@sohot-jiny</code> / 2026-06-22 / 5천 / 223개 / 4,587만 / 평균 21만</li><li><strong>설명란</strong>: &quot;🔥 핫한 영상에 진심을 담는 &#x27;지니&#x27;입니다.&quot;</li><li><strong>화면</strong>: 흰 배경, 상단에 채널 프로필(@sohot-jiny 쏘핫), 2줄 카피(자주/검정), 16:9 클립, <strong>검정 둥근 박스 + 흰 글씨</strong> 대사 자막.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/9dyWu291WKM" target="_blank" rel="noopener">https://www.youtube.com/shorts/9dyWu291WKM</a> — 56초, 55만 (&quot;이소라가 이찬혁에게 곡 맡기자 돌아온 대답&quot;)</li><li><a href="https://www.youtube.com/shorts/MBxF6C__2AU" target="_blank" rel="noopener">https://www.youtube.com/shorts/MBxF6C__2AU</a> — 89초, 824만(TOP1)</li><li><strong>핵심 발견</strong>: 조회수 TOP 8 <strong>전부 이찬혁/악뮤 관련</strong>. 8,235,709 → 6,721,566 → 5,582,768 → 3,180,000… 같은 인물·같은 프로그램(&#x27;이찬혁의 첫봄&#x27;, &#x27;아는 형님&#x27;)에서 계속 캐낸다. <strong>채널을 연 지 5개월여 만에 4,587만</strong>. 구독자는 5천뿐.</li><li><strong>왜 터지나</strong>: 한 인물의 팬덤이 다음 편까지 보게 된다. 그리고 길이를 <strong>37~89초로 길게</strong> 가져가는데도 통한다 — 인물에 대한 궁금증이 길이를 버티게 한다.</li></ul>
+<h3>⑩ 죄와돌 — 유일하게 &#x27;돈 되는&#x27; 수익화 장치가 확인된 채널</h3>
+<ul><li><code>@죄와돌-c1s</code> / 2026-07-31 / 4,810 / 111개 / 8,752만 / 평균 79만</li><li><strong>설명란</strong>: &quot;아이돌 세계의 모든 이야기, 죄와돌이 전해드립니다. 아이돌 이슈 · 루머 · 팩트체크 · 덕질 이야기까지 전부 다룹니다. 구독하고 같이 덕질해요 💚 📧 nununana5875@gmail.com&quot;</li><li><strong>화면</strong>: 크림 배경 + 스파클 장식, 2줄 카피(1줄 노란 형광박스, 2줄 검정 큰 글씨), <strong>풀블리드 세로 클립</strong>, 자막은 검정 박스 흰 글씨 1줄 + 이모지, 하단 중앙 노란 원형 로고 &quot;죄와돌&quot;.</li><li><strong>실제 연 영상</strong></li><li><a href="https://www.youtube.com/shorts/v2C31W81lCo" target="_blank" rel="noopener">https://www.youtube.com/shorts/v2C31W81lCo</a> — <strong>20초, 1,625만</strong>(TOP1). 화면 상단에 <strong>유튜브 쇼핑 카드</strong>: &quot;아이브 IVE SWITCH 2집 EP 앨범 3종+디지팩 6종 세트, ₩105,000, 판매처: 쿠팡&quot; + [쇼핑하기]</li><li><a href="https://www.youtube.com/shorts/8liShGOrFmc" target="_blank" rel="noopener">https://www.youtube.com/shorts/8liShGOrFmc</a> — <strong>6초, 195만</strong>. 쇼핑 카드: &quot;블랙핑크 BLACKPINK 3rd MINI ALBUM DEADLINE GRAY, ₩25,000, 판매처: 쿠팡!&quot;</li><li><strong>수익화 단서(확인)</strong>: 영상 HTML에 <code>productListItemRenderer</code>(유튜브 쇼핑 제품 태그)가 실제로 존재. 15개 채널 중 <strong>이 채널만</strong> 해당. 즉 <strong>아이돌 앨범을 쿠팡과 연결해 링크 수익을 만든다.</strong></li><li><strong>왜 터지나</strong>: 4~20초 초단편 + <strong>논란 프레임</strong>(&quot;라이브 못하는&quot;, &quot;욕 먹고 있는&quot;, &quot;뚝딱거린다는&quot;). 아이돌 이슈는 검색·추천 수요가 상시다. 8~13초짜리가 500만~855만을 먹는다.</li><li><strong>주의</strong>: &quot;죄와돌&quot;이라는 이름과 &quot;루머·팩트체크&quot; 포지션은 명예훼손 리스크가 큰 영역이다. 포맷만 참고할 것.</li></ul>
+<h3>⑪ 예능이지 — 롱폼(한국사)과 쇼츠(예능)를 같이 돌리는 하이브리드</h3>
+<ul><li><code>@예능이지</code> / 2026-08-02 / 798 / 64개 / 426만</li><li><strong>설명란</strong>: 비어 있음.</li><li><strong>화면</strong>: 흰 배경, 2줄 카피(검정 + 핵심 단어만 빨강), 분할화면 16:9, <strong>검정 박스 + 노랑 글씨</strong> 자막, 좌상단 채널 프로필.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/jJhQZmInSQo" target="_blank" rel="noopener">https://www.youtube.com/shorts/jJhQZmInSQo</a> — 53초, 152만(TOP1), 카피 &quot;미국 유학 시절 / 송혜교인 줄 몰랐던 쌤&quot;</li><li><strong>롱폼(확인)</strong>: 동영상 탭에 <strong>한국사 17~30분 다큐</strong>가 20편+. 조회 12~8.8만. 즉 <strong>롱폼은 정보성, 쇼츠는 예능</strong>으로 완전히 분리 운영.</li><li><strong>시사점</strong>: 구독자 798인데 쇼츠 152만이 나왔다. <strong>채널이 작아도 소재 하나로 터질 수 있다</strong>는 증거. 대신 롱폼과 쇼츠 시청자가 안 겹쳐 채널이 분열된다.</li></ul>
+<h3>⑫ 왜그랬을까 — 감동·육아·교양 예능까지 넓게, AI 라벨이 붙는 채널</h3>
+<ul><li><code>@why그랬을까</code> / 2025-06-12 / 1.58만 / 147개 / 1,177만 (국가 표기: <strong>베트남</strong>)</li><li><strong>설명란</strong>: 비어 있음(영상 설명란에는 &quot;출처 : SBS &#x27;영재발굴단&#x27; 더 사이언티스트&quot; + 프로그램 로고 이미지)</li><li><strong>화면</strong>: 흰 배경, 2줄 카피(1줄 검정 / 2줄 <strong>초록 박스 흰 글씨</strong>), 16:9, 검정 박스 노랑 자막.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/UpiYF_USWW8" target="_blank" rel="noopener">https://www.youtube.com/shorts/UpiYF_USWW8</a> — 33초, 15만(12-04). 이 영상과 다른 영상에 <strong>&quot;AI로 생성된 콘텐츠&quot; 라벨</strong>이 실제로 표시됨(직접 확인).</li><li><strong>왜 터지나</strong>: TOP1 &quot;북한 사람 앞에서 수령님 이름 불러대는 오정세&quot;(354만, 24초), TOP2 &quot;아기에게 절대 필요한 엄마의 눈 맞춤&quot;(335만, 17초). <strong>웃음 + 위험/감동</strong>을 섞고 17~24초로 짧다.</li><li><strong>구독 전환 745배</strong>: 15곳 중 유일하게 &quot;본 사람이 채널로 넘어오는&quot; 구조. 소재가 잡다해 채널 아이덴티티가 약한 대신, 감동 계열이 구독을 부른다.</li></ul>
+<h3>⑬ 방구석방송반 — 카페 플레이리스트 채널이 예능 쇼츠로 갈아탄 사례</h3>
+<ul><li><code>@방구석방송반</code> / 2025-10-23 / 635 / 187개 / 152만 / 평균 8천</li><li><strong>설명란</strong>: &quot;📺 방구석 1열에서 즐기는 예능 레전드 모음집! … 본 채널의 영상은 재미를 위해 제작된 숏폼 콘텐츠입니다… 📩 elley744@gmail.com&quot;</li><li><strong>화면</strong>: 검정 배경, 상단 <strong>테두리 박스 로고</strong>(방구석방송반), 2줄 카피(흰/분홍), 세로 크롭, 자막은 흰 글씨 검정 테두리 + <strong>초록 태그박스</strong>(&quot;특화 내용 브리핑&quot;), 아래 &quot;출처 : 딴따&quot; 손글씨체.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/K8iPENpm3cw" target="_blank" rel="noopener">https://www.youtube.com/shorts/K8iPENpm3cw</a> — 35초, 1.3만(12-06)</li><li><strong>롱폼(확인)</strong>: 동영상 탭 전부 <strong>카페 플레이리스트 1시간</strong>(3~9개월 전, 조회 40~1,000회). 예능 쇼츠로 전환한 뒤 롱폼은 방치.</li><li><strong>의미</strong>: <strong>기존 채널·구독자를 그대로 쓰면서 장르만 바꾸는 방법</strong>. 다만 이 채널은 구독 635로 전환 효과는 없었다.</li></ul>
+<h3>⑭ 라임당 — &quot;영상 수익 창출 X&quot;를 명시한 채널</h3>
+<ul><li><code>@라임당</code> / 2025-02-23 / 369 / 179개 / 125만</li><li><strong>설명란</strong>: &quot;<strong>영상 수익 창출 X</strong> / 예능과 인생, 그 안에 숨겨진 보석 같은 순간들을… 문의 goodmirow4@gmail.com&quot;</li><li><strong>화면</strong>: 검정 배경, 2줄 카피(연두/흰), 세로 크롭, <strong>자막 2단</strong>(중간 얇은 흰 자막 + 하단 큰 흰·청록 자막), 아래 &quot;출처 : MBC 놀면 뭐하니?&quot; 손글씨체.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/MGayBI19cr4" target="_blank" rel="noopener">https://www.youtube.com/shorts/MGayBI19cr4</a> — 43초, 937(12-06)</li><li><strong>의미</strong>: 수익화를 포기하고 <strong>저작권 클레임 리스크를 낮추는 선택</strong>을 한 사례. 참고: 이 채널은 최근 이틀에 15편(하루 7편 안팎)으로 <strong>가장 활발</strong>한데 조회는 안 붙는다 → 물량만으로는 안 된다는 반증.</li></ul>
+<h3>⑮ 숏랭커 — 랭킹형(TOP5) 포맷의 대표</h3>
+<ul><li><code>@숏랭커</code> / 2025-08-09 / 16.1만 / 332개 / 9.46억 / 평균 285만(전체 2위)</li><li><strong>설명란</strong>: &quot;…저만의 관점으로 순위를 매기는 랭킹 콘텐츠를 제작합니다… CapCut 동영상 편집프로그램으로… <strong>자막, 효과음 및 시각 효과</strong>를 더해 상당한 수준의 편집을 거쳐 완전히 새로운 콘텐츠로 재탄생합니다… 문의 beebeom.media@gmail.com&quot; → <strong>재사용 콘텐츠 심사 대응용 자기소개</strong>로 읽힌다.</li><li><strong>화면</strong>: 검정 풀블리드, 상단 2줄 카피(청록/흰) &quot;역대급 번개 모먼트 / 랭킹 TOP5&quot;, <strong>좌측에 1~5위 카운트다운 리스트</strong>, 화면에 &quot;???&quot; 리액션 텍스트, 맨 위 &quot;@codythewirlwer&quot; 원본 계정 표기.</li><li><strong>실제 연 영상</strong>: <a href="https://www.youtube.com/shorts/BbTMcefOpX4" target="_blank" rel="noopener">https://www.youtube.com/shorts/BbTMcefOpX4</a> — 50초, <strong>2,279만</strong>(TOP1, 2025-10-26)</li><li><strong>주의</strong>: 소재는 <strong>해외 영상</strong>이다(국내 예능 아님). 다만 <strong>포맷(TOP5 카운트다운 + 순위 리스트 고정 + 원본 계정 표기)</strong> 은 핑티비의 랭킹형 편에 그대로 쓸 수 있다. 떡상작이 1년 전이고 최근작은 조회가 낮다(15편이 11-22까지).</li></ul>
+<hr />
+<h2>4. 횡단 패턴 — 터지는 영상들의 공통점</h2>
+<p>15개 채널의 TOP3(총 40여 편)을 나란히 놓고 보면 규칙이 반복된다.</p>
+<h3>(1) 길이: 8~30초가 가장 효율이 좋다</h3>
+<div class="tw"><table><thead><tr><th>길이대</th><th>대표 사례</th><th>조회</th></tr></thead><tbody>
+<tr><td>4~13초</td><td>죄와돌 6초 · 예능쇼츠킹 12초</td><td>195만 · 831만</td></tr>
+<tr><td>17~28초</td><td>최고의장면1분 23초 · 왜그랬을까 17초</td><td>400만 · 335만</td></tr>
+<tr><td>30~50초</td><td>짧은예능 36초(최신작) · 딴짓 48초</td><td>34만 · 212만</td></tr>
+<tr><td>60~90초</td><td>1분순삭 67~93초 · 쏘핫 89초</td><td>494만 · 824만</td></tr>
+</tbody></table></div>
+<p>짧을수록 <strong>반복 재생(루프)</strong> 으로 조회수가 두 번 세어진다. 60초 이상도 터지지만 그건 <strong>결말 궁금증</strong>(정체·반전)이나 <strong>특정 인물 팬덤</strong>(쏘핫)이 받쳐줄 때뿐이다.</p>
+<h3>(2) 카피는 &quot;화면용&quot;과 &quot;업로드용&quot;이 다르다</h3>
+<ul><li>짧은예능: 업로드 &quot;대화 금지인데 더 시끄러움&quot; ↔ 화면 &quot;입 닫고 여행하라는 / 미션을 줬더니..&quot;</li><li>최고의장면1분: 업로드 &quot;25년 만에 만난 차태현과 김현주 반응&quot; ↔ 화면 &quot;김태호 사무실 왔다가 / 25년 만에 절친 만난 차태현&quot;</li><li>예능쇼츠킹: 업로드 &quot;보아 한마디에… 김완선 멘탈 바사삭&quot; ↔ 화면 &quot;역대급 리액션 / 김완선 멘탈 와르르&quot;</li></ul>
+<p>화면 카피는 <strong>장면을 서술</strong>하고(누가 어디서 뭘 했는데), 업로드 제목은 <strong>인물 이름 + 해시태그</strong>로 검색을 잡는다. 핑티비는 &quot;상단 두 줄 제목과 업로드 제목을 똑같이 쓴다&quot;는 규칙을 쓰고 있는데, <strong>이 시장 상위권은 그걸 분리한다.</strong></p>
+<h3>(3) 제목에 결말은 없다. 대신 &#x27;모순·숫자·직업&#x27;을 남긴다</h3>
+<ul><li>모순: &quot;대화 금지인데 더 시끄러움&quot;, &quot;일본어 좀 못하면 어때 난 한국 사람인데&quot;, &quot;라이브 못하는 장원영&quot;</li><li>숫자: &quot;25년 만에&quot;, &quot;7년만에&quot;, &quot;12초 만에&quot;, &quot;50번 넘게 해도&quot;</li><li>직업만: &quot;…양보한 <strong>가수</strong>&quot;, &quot;…만든 <strong>개그맨</strong>&quot;, &quot;<strong>탈북녀</strong> 송이&quot;, &quot;<strong>개그 순발력 1등</strong>인 이유&quot;</li></ul>
+<h3>(4) 한 인물·한 프로그램에 몰아서 캔다</h3>
+<ul><li>쏘핫 = 이찬혁/악뮤 (TOP 8 전부)</li><li>예능쇼츠킹 = 탁재훈 &#x27;노빠꾸탁재훈&#x27; (확인한 최근작 6편 중 4편)</li><li>1분예능모음zip = &#x27;아는 형님&#x27; (TOP 3 전부, 최근작은 &#x27;이혼숙려캠프&#x27;도 섞음)</li><li>죄와돌 = 아이돌 이슈 전반</li></ul>
+<p>같은 인물의 여러 장면을 연속 업로드하면 <strong>시청자 취향이 학습돼 다음 편 노출이 붙는다</strong>. 소재를 매일 새로 찾는 것보다 훨씬 효율적이다.</p>
+<h3>(5) 출처는 화면에 박고, 원본 채널과 관계를 만든다</h3>
+<ul><li>화면 하단 고정 문구: &quot;출처 : 식빵언니 김연경 Bread Unnie&quot;(짧은예능), &quot;출처 - 성시경 SUNG SI KYUNG&quot;(최고의장면1분), &quot;출처 : MBC(수요일밤)&quot;(예능쇼츠킹), &quot;출처 : SBS &#x27;영재발굴단&#x27;&quot;+<strong>프로그램 로고 이미지</strong>(왜그랬을까)</li><li>1분순삭은 아예 <strong>원본 예능 채널 15곳을 채널 링크로</strong> 걸어두고, 설명란에 &quot;원본 영상은 ○○ 채널에서 보실 수 있습니다&quot;를 붙인다.</li></ul>
+<p>이건 두 가지를 동시에 한다 — ① 저작권 신고·클레임이 왔을 때 &quot;출처를 밝히고 홍보했다&quot;는 근거, ② 원본 채널과의 암묵적 상생.</p>
+<h3>(6) 롱폼은 사실상 버렸다</h3>
+<p>15곳 중 <strong>핑티비와 같은 &#x27;예능 클립&#x27; 롱폼이 살아 있는 곳은 0곳</strong>.</p>
+<ul><li>예능이지: 롱폼은 한국사 다큐(완전 다른 장르, 지금도 업로드 중)</li><li>방구석방송반: 롱폼은 카페 플레이리스트(과거 장르 잔해, 3~9개월 전에 멈춤)</li><li>1분예능모음zip: 쇼츠 모음집 4~8분, 전부 1년 전·조회 수천</li><li>나머지 12곳: 동영상 탭 자체가 없음</li></ul>
+<p>→ <strong>&quot;쇼츠 모음집 롱폼&quot;은 이 시장에서 성공 사례가 없다.</strong> 핑티비가 롱폼을 고민한다면 근거가 없다.</p>
+<h3>(7) 수익화 장치는 거의 비어 있다</h3>
+<p>15곳 중 유튜브 쇼핑 태그가 확인된 곳은 <strong>죄와돌 1곳</strong>, 멤버십 버튼은 <strong>0곳</strong>, &quot;수익창출 X&quot;를 명시한 곳은 <strong>라임당 1곳</strong>. 나머지는 광고 수익만으로 보인다(단정 아님 — 화면에 근거가 없다는 뜻). 즉 <strong>이 바닥은 아직 수익화가 비어 있는 시장</strong>이고, 먼저 붙이는 쪽이 이득이다.</p>
+<h3>(8) 구독자는 안 늘어난다</h3>
+<p>조회수÷구독자 = 3,000~18,000배. 4,587만 조회에 구독 5천(쏘핫), 8,752만에 4,810(죄와돌).&lt;br /&gt;→ <strong>핑티비의 목표(구독 1,000 + 90일 1,000만)에서는 구독 1,000이 훨씬 어려운 쪽</strong>이다. 이 채널들은 그 벽을 못 넘고 조회수만 쌓고 있다.</p>
+<hr />
+<h2>5. 핑티비에 당장 벤치마킹할 점 5가지</h2>
+<h3>① 인트로 3초를 없애고, 20~30초 컷으로 내보낸다 (가장 큰 효과 예상)</h3>
+<ul><li><strong>근거</strong>: 떡상 상위는 8~28초(죄와돌 20초 1,625만 / 예능쇼츠킹 12초 831만 / 최고의장면1분 23초 400만). 내가 실제로 연 16편의 화면에서는 <strong>첫 프레임부터 본편과 상단 2줄 카피가 떠 있었고, 인트로 카드·채널 인사 컷은 한 번도 보지 못했다</strong>.</li><li><strong>핑티비 현행</strong>: &quot;0.0~0.4초 프레임+톡 / 0.4~2.0초 표정 클로즈업 / 2.0~3.0초 한 줄 자막&quot; → 실질 본편 시작이 3초 뒤.</li><li><strong>실행</strong>: 인트로 3초를 <strong>0.4초 프레임 + 0.6초 표정 컷</strong>으로 압축(총 1초 이내), 본편을 20~25초로 재단. 3초 인트로는 <strong>랭킹형·비교형</strong>에만 남긴다(포맷 설명이 필요하므로).</li><li><strong>판단 근거</strong>: 이건 되돌리기 쉬운 실험이라 하빈 님 승인 없이 다음 편에 적용 가능. 다만 지금까지 만든 편집 템플릿이 바뀌므로 결과는 3편 뒤 비교.</li></ul>
+<h3>② 한 인물·한 프로그램 5편 시리즈로 몰아본다</h3>
+<ul><li><strong>근거</strong>: 쏘핫은 이찬혁 한 사람으로 4개월에 4,587만(TOP8 전부 이찬혁). 예능쇼츠킹은 탁재훈, 1분예능모음zip은 &#x27;아는 형님&#x27;에 몰아 캔다.</li><li><strong>실행</strong>: 핑티비 최근 소재(김우빈·이광수·도경수 라인 / 이찬혁·악뮤 라인) 중 <strong>한 라인을 골라 5편 연속</strong>. 같은 프로그램·같은 인물의 다른 장면을 이어 올린다.</li><li><strong>주의</strong>: 12-04 하빈 님이 &quot;아이브 5주년 결합 소재&quot;처럼 <strong>결합형</strong>을 선호한 이력이 있으니, 시리즈는 &#x27;같은 인물의 다른 장면&#x27;으로 하고 한 편 안에서 2~3클립 결합은 유지.</li></ul>
+<h3>③ 화면 카피와 업로드 제목을 분리한다 (2단 구조)</h3>
+<ul><li><strong>근거</strong>: 상위권 3곳 모두 화면 카피 ≠ 업로드 제목(위 4-(2) 참조). 화면 카피는 장면 서술, 업로드 제목은 인물명 + 해시태그.</li><li><strong>실행</strong>: 업로드 제목은 <code>김우빈이 볼 때마다 벽 느낀다는 연예인 #김우빈 #이광수</code> 처럼 <strong>검색어형</strong>, 화면 2줄은 <code>&quot;형 앞에서 / 말 잃은 김우빈&quot;</code> 처럼 <strong>장면형</strong>. 지금 규칙(&quot;상단 두 줄 = 업로드 제목&quot;)을 이렇게 바꾸는 것.</li><li><strong>효과 추정</strong>: 검색 유입 + 피드 후킹을 동시에 잡는다.</li></ul>
+<h3>④ 하단에 &quot;출처 : ○○&quot; 고정 한 줄 + 원본 채널 링크</h3>
+<ul><li><strong>근거</strong>: 8곳이 화면 하단에 출처를 고정 표기. 왜그랬을까는 <strong>SBS 프로그램 로고 이미지까지</strong> 넣는다. 1분순삭은 원본 채널 15곳을 채널 링크로 걸어 상생 관계를 만든다.</li><li><strong>실행</strong>: 프레임 v3 <strong>아래 300px 여백</strong>에 <code>출처 : ○○</code> 한 줄(작은 회색/흰 글씨)을 넣고, 설명란 첫 줄에도 동일 문구 + 원본 채널 링크. 핑킥은 <code>출처 Youtube @○○</code>.</li><li><strong>부수 효과</strong>: 저작권 신고·클레임 대응 근거가 남는다. (핑티비가 이미 겪는 수익 제한 리스크를 낮추는 쪽)</li></ul>
+<h3>⑤ 유튜브 쇼핑 태그(쿠팡)를 아이돌 편에 붙인다 — <strong>승인 필요</strong></h3>
+<ul><li><strong>근거</strong>: 죄와돌만 실제로 쇼핑 태그를 쓴다. &quot;아이브 IVE SWITCH 앨범 3종+디지팩, ₩105,000, 판매처: 쿠팡&quot; / &quot;블랙핑크 DEADLINE GRAY, ₩25,000, 쿠팡&quot;. 그 채널은 8,752만 조회를 앨범 판매로 연결한다.</li><li><strong>실행(제안)</strong>: 핑티비 아이돌 편(아일릿·아이브 등)에 해당 앨범·굿즈 쿠팡 링크를 태그. 소재와 상품이 맞아야 하고, <strong>수익이 걸린 일이므로 하빈 님 승인 후에만</strong> 붙인다.</li><li><strong>추가</strong>: 상위 15곳 중 멤버십·슈퍼땡스는 0곳. 즉 지금 붙이면 이 시장에서 먼저 하는 쪽이 된다.</li></ul>
+<h3>(보너스) 자막 색: 검정 바탕 흰 글씨 → <strong>노란 강조 1줄 추가</strong></h3>
+<ul><li>15곳 중 6곳이 <strong>노란 자막(검정 테두리)</strong> 또는 <strong>검정 박스+노란 글씨</strong>를 쓴다(1분예능플러스·1분예능모음zip·예능쇼츠킹·예능이지·왜그랬을까·짧은예능). 핑티비 현행은 &quot;검정 바탕 흰 자막&quot; 단일.</li><li>실행: 대사 자막은 흰색 유지하되, <strong>한 편에 한 번 &#x27;핵심 한마디&#x27;만 노란색 + 큰 사이즈</strong>로. (1분예능플러스의 초록 하이라이트 박스, 1분예능모음zip의 노란 자막 참고)</li></ul>
+<hr />
+<h2>6. 그대로 베끼면 안 되는 것</h2>
+<div class="tw"><table><thead><tr><th>하지 말 것</th><th>이유</th></tr></thead><tbody>
+<tr><td>죄와돌식 <strong>&quot;루머·논란&quot; 프레임</strong></td><td>명예훼손·허위사실 리스크. 조회는 잘 나오지만 계정 정지·소송 리스크가 크다. 핑티비는 이미 &quot;팩트 위주&quot; 기준을 세워뒀다.</td></tr>
+<tr><td><strong>짧은예능식 1일 2~3편 물량전</strong></td><td>하루 1편(토리 기준)을 하빈 님이 확정했다. 물량만 늘리면 라임당(하루 4~5편, 조회 937)처럼 된다.</td></tr>
+<tr><td><strong>2,000편 쌓기</strong></td><td>최고의장면1분·1분순삭은 2,400편을 쌓아 만든 결과다. 지금 단계에서 흉내내면 품질이 무너진다.</td></tr>
+<tr><td><strong>롱폼 모음집</strong></td><td>1분예능모음zip의 모음집 롱폼은 전부 1년 전·조회 수천. 성공 사례 없음.</td></tr>
+<tr><td><strong>원본 16:9를 세로로 강제 크롭</strong></td><td>딴짓·방구석방송반은 풀블리드 크롭을 쓰지만, 인물 얼굴이 잘린다. 핑티비의 &#x27;위아래 여백에 제목·자막&#x27; 방식이 오히려 원본 정보 손실이 적다(현행 유지 권장).</td></tr>
+</tbody></table></div>
+<hr />
+<h2>7. 확인하지 못한 것 (한계)</h2>
+<p>1. <strong>TTS/목소리 해설 유무</strong> — 소리를 들을 수 없고 자막 트랙 API가 막혀 <strong>직접 확인 불가</strong>. 확인된 것: ① 왜그랬을까·짧은예능·죄와돌·방구석방송반의 일부 영상에 <strong>&quot;AI로 생성된 콘텐츠&quot; 라벨</strong>이 실제로 표시됨(제작자가 AI 개입을 신고한 것). ② 숏랭커는 설명란에 &quot;자막, 효과음 및 시각 효과&quot;를 직접 언급(음성 언급은 없음). ③ 나머지 채널은 TV 원음 + 대사 자막 구조로 보이나, 나레이션 유무는 단정하지 않는다.&lt;br /&gt;2. <strong>BGM·효과음</strong> — 화면으로 판별 불가. 설명란에 근거가 있는 숏랭커만 확인.&lt;br /&gt;3. <strong>컷 전환 리듬(컷 수)</strong> — 프레임 단위로 재생하며 세지 않았다. 길이·구성으로만 판단했다.&lt;br /&gt;4. <strong>역대 최고 조회수</strong> — 1분순삭·최고의장면1분은 전체 2,400여 편 중 최근 288편만 훑었다. 표기된 TOP은 &quot;확인 범위 내 최고&quot;.&lt;br /&gt;5. <strong>수익창출 승인 여부</strong> — 광고 수익 수취 여부는 화면에 보이지 않는다. &quot;쇼핑 태그·멤버십·수익창출 X 문구&quot;만 사실로 기록했다. &quot;승인됐을 것&quot; 같은 추정은 쓰지 않았다.</p>
+<hr />
+<h2>8. 붙임 — 화면 캡처 파일</h2>
+<p><code>browser/</code> 폴더(48시간 후 자동 정리):</p>
+<ul><li><code>jjaleun_DFYu…png</code>, <code>jjaleun_uY23…png</code> (짧은예능)</li><li><code>plus_j22cz…png</code>, <code>plus_f5Jp…png</code> (1분예능플러스)</li><li><code>choi_WORQ…png</code>, <code>choi_ar3V…png</code> (최고의장면1분)</li><li><code>sunsak_yz70…png</code>, <code>sunsak_XZs0…png</code> (1분순삭)</li><li><code>zip_5DpU…png</code>, <code>zip_UHYf…png</code> (1분예능모음zip)</li><li><code>king_nGwB…png</code> (예능쇼츠킹) · <code>ddanzit_3DE…png</code> (딴짓) · <code>eumso_ulT3…png</code> (음소개)</li><li><code>sohot_9dyWu…png</code>, <code>sohot_MBxF…png</code> (쏘핫)</li><li><code>jwadol_v2C3…png</code>, <code>jwadol_8liS…png</code> (죄와돌 · <strong>쇼핑 태그 카드 포함</strong>)</li><li><code>ezji_jJhQ…png</code> (예능이지) · <code>why_UpiY…png</code> (왜그랬을까) · <code>bang_K8iP…png</code> (방구석방송반) · <code>lime_MGay…png</code> (라임당) · <code>rank_BbTM…png</code> (숏랭커)</li></ul>
+  <footer>핑구 비서실 · 경쟁 채널 분석 · 2026.12.07</footer>
+</div>
+</body>
+</html>

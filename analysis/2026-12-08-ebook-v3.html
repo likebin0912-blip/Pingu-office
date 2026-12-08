@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>새 전자책 v3 『첫 줄 3초』 검수 · 핑구 비서실</title>
+<title>새 전자책 v4 『첫 줄 3초』 검수 · 핑구 비서실</title>
 <style>
   :root { --pink:#ff7aa2; --pink-soft:#ffe3ec; --ink:#3a2b31; --line:#f3d6e0; --mute:#8a6a75; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -36,13 +36,11 @@
   .tag { font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:#8e3355; background:#fff5f8; white-space:nowrap; }
   .tag.ok { background:#eafaf0; border-color:#bfe9cd; color:#1f7a46; }
   .tag.no { background:#fdf0f0; border-color:#f5cdcd; color:#a33; }
-  /* 쪽 이미지 */
   .pages { display:flex; flex-direction:column; gap:18px; align-items:center; margin:10px 0 4px; }
   .pg { width:100%; max-width:360px; }
   .pg img { width:100%; height:auto; display:block; border-radius:14px; border:1px solid var(--line);
     box-shadow:0 8px 22px rgba(200,120,150,.14); }
   .pg figcaption { font-size:12.5px; color:var(--mute); margin-top:7px; text-align:center; }
-  /* 복붙 블록 */
   .copybox { margin:10px 0 16px; }
   .copybox .hd { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px; }
   .copybox .hd b { font-size:13px; color:#a83a60; }
@@ -63,7 +61,8 @@
   .toc li:last-child { border-bottom:0; }
   .toc .n { flex:0 0 auto; width:18px; font-weight:800; color:var(--pink); font-size:12.5px; }
   .toc .t { flex:1; font-weight:700; }
-  .toc .g { flex:0 0 auto; font-size:13px; color:#7a6a5e; letter-spacing:.5px; }
+  .toc .s { display:block; font-weight:500; font-size:12px; color:var(--mute); margin-top:2px; }
+  .toc .g { flex:0 0 auto; font-size:13px; color:#7a6a5e; letter-spacing:.5px; text-align:right; }
   .foot { font-size:12px; color:var(--mute); margin-top:22px; }
   .ba { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:10px 0 6px; }
   .ba figure { margin:0; }
@@ -74,6 +73,9 @@
   .dv h3 { margin:12px 0 6px; }
   .dv ul { margin:6px 0 10px; }
   .dv li { font-size:14.2px; }
+  .quote { background:#fff; border:1px solid var(--line); border-left:4px solid #ff7aa2; border-radius:14px; padding:12px 14px; margin:10px 0; }
+  .quote .who { font-size:12.5px; font-weight:800; color:#b3486c; margin-bottom:6px; }
+  .quote p { margin:0; font-size:13.8px; color:#3d3439; white-space:pre-wrap; }
   code { background:#fff2f7; padding:1px 5px; border-radius:6px; font-size:12.8px; }
 </style>
 </head>
@@ -82,64 +84,81 @@
   <a class="back" href="../index.html">← 비서실로</a>
 
   <header class="top">
-    <h1>📘 새 전자책 v3 — 『첫 줄 3초』</h1>
-    <p>2026.12.08 (화) · 검수용 · <strong>디자인 전면 교체(표지·내지)</strong> · <strong>리틀리·스레드·블로그에는 아무것도 올리지 않았습니다</strong></p>
+    <h1>📘 새 전자책 v4 — 『첫 줄 3초』 (셋톡 검수 반영)</h1>
+    <p>2026.12.08 (화) · 검수용 · <strong>셋톡 AI 교차 검수(뮤즈·제미나이) 반영 완료</strong> · <strong>리틀리·스레드·블로그에는 아무것도 올리지 않았습니다</strong></p>
   </header>
 
   <div class="stats">
-    <div class="stat"><b>첫 줄 3초</b><span>제목 (부제: 373만 뷰가 나온 글은, 여기서 갈렸습니다)</span></div>
+    <div class="stat"><b>첫 줄 3초</b><span>제목 (부제: 373만 뷰가 나온 글은, 여기서 갈렸다)</span></div>
     <div class="stat"><b>29,000원</b><span>본편 한 칸</span></div>
-    <div class="stat"><b>5쪽 · 540×960</b><span>모바일 세로 맛보기 (디자인 v3)</span></div>
+    <div class="stat"><b>5쪽 · 540×960</b><span>모바일 세로 맛보기 (v4)</span></div>
     <div class="stat"><b>2칸</b><span>리틀리 슬롯 (무료 0 + 본편 1)</span></div>
     <div class="stat"><b>0건</b><span>외부 게시</span></div>
   </div>
 
-  <h2>1. 먼저 이 5쪽부터 (폰에서 그대로 보이는 화면)</h2>
-  <p>540 × 960pt (9:16) 세로 판형, 본문 18~19pt. PDF는 <code>work/ebook_v3_preview/preview_mobile.pdf</code>에 있고, 폰에서 바로 열 수 있게 <a href="../assets/ebook-v3/preview-5p.pdf" target="_blank" rel="noopener"><strong>PDF로 내려받기</strong></a>도 걸어뒀습니다. 아래는 그 PDF를 이미지로 그대로 뽑은 것입니다.</p>
-  <div class="pages">
-    <figure class="pg"><img src="../assets/ebook-v3/1.jpg" alt="1쪽 표지" loading="lazy" /><figcaption>1쪽 · 표지</figcaption></figure>
-    <figure class="pg"><img src="../assets/ebook-v3/2.png" alt="2쪽 프롤로그" loading="lazy" /><figcaption>2쪽 · 프롤로그 (날것 숫자)</figcaption></figure>
-    <figure class="pg"><img src="../assets/ebook-v3/3.png" alt="3쪽 발견 1" loading="lazy" /><figcaption>3쪽 · 발견 1 — 리뷰 367개를 읽었더니</figcaption></figure>
-    <figure class="pg"><img src="../assets/ebook-v3/4.png" alt="4쪽 초성 목차" loading="lazy" /><figcaption>4쪽 · 본편 목차 (결론 가림)</figcaption></figure>
-    <figure class="pg"><img src="../assets/ebook-v3/5.png" alt="5쪽 클로징" loading="lazy" /><figcaption>5쪽 · 클로징 (2일 한정 + 소감 댓글)</figcaption></figure>
+  <h2>0. 셋톡 AI 교차 검수 반영 내역 (v3 → v4)</h2>
+  <p>v3 검수 페이지를 셋톡 AI 회의실에 올려 <strong>@뮤즈 · @제미나이</strong>에게 구매자 관점으로 검수를 받았습니다. 지적 7건 전부 반영했습니다.</p>
+
+  <div class="quote">
+    <div class="who">@뮤즈 (원문)</div>
+    <p>검수했어요. 구매자 입장에서 딱 짚을게요.
+1. 결제에서 막히는 지점: 본편이 아직 안 쓰인 상태라 29,000원 선결제 느낌이 제일 세요. 대문에 '지금 사면 본편 1장 먼저 보내드려요' 같은 걸 박으면 풀려요.
+2. AI 티: '읽었습니다' 반복이랑 2쪽 '이 조사에 쓴 돈 0원' 카드가 제일 나요. 공짜로 읽은 걸 판다는 인상이에요.
+3. 목차: 2장 '첫 줄 5형식'이 제일 안 궁금해요. 문법 용어 같아서 정답인 '감정 수식 배제'를 제목 쪽으로 끌어오는 게 나아요. 표지는 하단 밴드에 해시태그+월계관+계정이 다 들어가서 썸네일에서 산만해 보일 수 있어요.</p>
   </div>
 
-  <h2>1-1. 디자인 업그레이드 — 유료 전자책 수준으로</h2>
-  <p style="font-size:13.6px;color:var(--mute);margin-top:0;">하빈 님 피드백("디자인도 좀 참고해방..")으로 표지·내지를 전면 다시 만들었습니다. 위 5쪽이 새 디자인입니다. 아래는 이전(아이보리 종이 표지)과 새 표지, 그리고 4쪽 목차 비교입니다.</p>
+  <div class="quote">
+    <div class="who">@제미나이 (원문)</div>
+    <p>무료 5쪽에서 본편(29,000원)으로 넘어갈 때 가격 설득 문구가 약해 결제가 주춤할 수 있어요.
+표지는 제목 폰트감을 더 키워 직관성을 높이고, 내지 여백을 조금 더 확보하면 가독성이 살아납니다.
+초성 목차는 직관성이 다소 떨어지니, 궁금증을 자극하는 키워드를 함께 표기해 주면 훨씬 매력적일 것 같아요!</p>
+  </div>
 
+  <h3>반영표 — 지적 → v4에서 한 것</h3>
+  <table>
+    <tr><th style="width:22%">지적</th><th style="width:26%">v3 (지적받은 상태)</th><th>v4</th></tr>
+    <tr><td>2쪽 카드가 "공짜로 읽은 걸 판다"는 인상 <span class="tag">뮤즈</span></td><td><code>0원 — 이 조사에 쓴 돈</code></td><td><strong>카드 삭제</strong> → <code>혼자 훑으면 2주~한 달 / 66곳·24개를 한 번 앉아서 읽을 분량으로 접었다</code> (삽질 비용 카드)</td></tr>
+    <tr><td>'읽었습니다' 반복 = AI 티 <span class="tag">뮤즈</span> <span class="tag">하빈 님</span></td><td>표지·2·3·5쪽이 전부 <code>~습니다</code></td><td>표지·2·3·5쪽 + 리틀리·블로그·스레드 카피 <strong>전부 '~다'체</strong>. PDF에 남은 존댓말은 <strong>인용된 실제 리뷰 1건뿐</strong></td></tr>
+    <tr><td>2장 제목이 제일 안 궁금 <span class="tag">뮤즈</span></td><td><code>2. 첫 줄 5형식</code></td><td><code>2. 읽게 만드는 첫 줄의 공통점</code> — 5형식은 지우지 않고 <strong>장 안의 내용</strong>으로</td></tr>
+    <tr><td>초성 목차가 직관적이지 않음 <span class="tag">제미나이</span></td><td>제목 + 초성 칩만</td><td>7장 전부 <strong>부제(궁금증 키워드)</strong> 추가 + 초성 칩 <strong>13→15pt, 대비·자간 강화</strong></td></tr>
+    <tr><td>표지 하단 밴드가 산만 <span class="tag">뮤즈</span></td><td>해시태그 3개 + 월계관 + 계정 + 날짜</td><td><strong>해시태그 3개 삭제</strong> → 핵심 한 줄 <code>삽질은 내가 했다. 남은 건 자리뿐.</code> + 월계관 + <code>@pingu_0904</code> + 날짜만</td></tr>
+    <tr><td>표지 제목이 더 커야 <span class="tag">제미나이</span></td><td>타이틀 폭 418pt</td><td>타이틀 폭 <strong>456pt</strong> (좌우 여백 없이 꽉) + 내지 여백 재배치</td></tr>
+    <tr><td>29,000원 설득이 약함 <span class="tag">제미나이</span> <span class="tag">뮤즈</span></td><td>'한 번 사면 업데이트 무료' 한 줄</td><td>5쪽에 <strong>'왜 29,000원인가'</strong> 박스(2주~한 달 비교) + <strong>'결제하면 바로 내려받는다 · 예약도 선착순도 없음'</strong></td></tr>
+  </table>
+
+  <p><strong>뮤즈가 제안한 '본편 1장 먼저 보내드려요'는 지금 쓰지 않았습니다.</strong> 12/29 오픈 일정이면 그때는 본편이 이미 완성본이라 "먼저 보낸다"가 오히려 이상해집니다. 대신 <strong>'결제하면 바로 내려받는다 · 예약도 선착순도 없음'</strong>으로 선결제 불안을 없앴습니다. <strong>본편 완성 전에 미리 팔기로 하면</strong> 그 문구를 <code>지금 결제하면 본편 1장 + 첫 줄 100개를 먼저 보낸다</code>로 바꾸면 됩니다(아래 5-5에 따로 적어뒀습니다).</p>
+
+  <h2>1. 이 5쪽부터 (폰에서 그대로 보이는 화면 · v4)</h2>
+  <p>540 × 960pt (9:16) 세로 판형, 본문 18~19pt. PDF는 <code>work/ebook_v3_preview/preview_mobile.pdf</code> · <code>downloads/첫줄3초_미리보기_5쪽.pdf</code>에 있고, 폰에서 바로 열 수 있게 <a href="../assets/ebook-v3/preview-5p.pdf" target="_blank" rel="noopener"><strong>PDF로 내려받기</strong></a>도 걸어뒀습니다. 아래는 그 PDF를 이미지로 그대로 뽑은 것입니다.</p>
+  <div class="pages">
+    <figure class="pg"><img src="../assets/ebook-v3/1.jpg" alt="1쪽 표지" loading="lazy" /><figcaption>1쪽 · 표지 — 밴드는 핵심 한 줄 + 월계관 + 계정만</figcaption></figure>
+    <figure class="pg"><img src="../assets/ebook-v3/2.jpg" alt="2쪽 프롤로그" loading="lazy" /><figcaption>2쪽 · 프롤로그 — 0원 카드 삭제, '2주~한 달' 카드</figcaption></figure>
+    <figure class="pg"><img src="../assets/ebook-v3/3.jpg" alt="3쪽 발견 1" loading="lazy" /><figcaption>3쪽 · 발견 1 — '~다'체로 교체</figcaption></figure>
+    <figure class="pg"><img src="../assets/ebook-v3/4.jpg" alt="4쪽 초성 목차" loading="lazy" /><figcaption>4쪽 · 본편 목차 — 장마다 부제 + 초성 확대</figcaption></figure>
+    <figure class="pg"><img src="../assets/ebook-v3/5.jpg" alt="5쪽 클로징" loading="lazy" /><figcaption>5쪽 · 클로징 — 바로 내려받기 + '왜 29,000원인가'</figcaption></figure>
+  </div>
+
+  <h2>1-1. v3 → v4 비교 (바뀐 쪽만)</h2>
   <div class="ba">
-    <figure><span class="tag no">이전</span><img src="../assets/ebook-v3/before_1.png" alt="이전 표지" loading="lazy" /><figcaption>이전 표지 — 아이보리 종이, 텍스트만</figcaption></figure>
-    <figure><span class="tag ok">새 표지</span><img src="../assets/ebook-v3/1.jpg" alt="새 표지" loading="lazy" /><figcaption>새 표지 — 다크 + 빛 웨이브 + 그라데이션 타이틀</figcaption></figure>
-    <figure><span class="tag no">이전</span><img src="../assets/ebook-v3/before_4.png" alt="이전 목차" loading="lazy" /><figcaption>이전 4쪽 — 밋밋한 목록</figcaption></figure>
-    <figure><span class="tag ok">새 4쪽</span><img src="../assets/ebook-v3/4.png" alt="새 목차" loading="lazy" /><figcaption>새 4쪽 — 번호 뱃지 + 초성 칩 + 부록 카드</figcaption></figure>
+    <figure><span class="tag no">v3 표지</span><img src="../assets/ebook-v3/before_1.jpg" alt="v3 표지" loading="lazy" /><figcaption>해시태그 3개 + 월계관 + 계정 + 날짜가 한 밴드에</figcaption></figure>
+    <figure><span class="tag ok">v4 표지</span><img src="../assets/ebook-v3/1.jpg" alt="v4 표지" loading="lazy" /><figcaption>핵심 한 줄 + 월계관 + 계정만, 제목 확대</figcaption></figure>
+    <figure><span class="tag no">v3 2쪽</span><img src="../assets/ebook-v3/before_2.jpg" alt="v3 2쪽" loading="lazy" /><figcaption>'0원 — 이 조사에 쓴 돈' 카드</figcaption></figure>
+    <figure><span class="tag ok">v4 2쪽</span><img src="../assets/ebook-v3/2.jpg" alt="v4 2쪽" loading="lazy" /><figcaption>'혼자 훑으면 2주~한 달' 카드</figcaption></figure>
+    <figure><span class="tag no">v3 4쪽</span><img src="../assets/ebook-v3/before_4.jpg" alt="v3 4쪽" loading="lazy" /><figcaption>'첫 줄 5형식' + 초성만</figcaption></figure>
+    <figure><span class="tag ok">v4 4쪽</span><img src="../assets/ebook-v3/4.jpg" alt="v4 4쪽" loading="lazy" /><figcaption>'읽게 만드는 첫 줄의 공통점' + 장별 부제</figcaption></figure>
+    <figure><span class="tag no">v3 5쪽</span><img src="../assets/ebook-v3/before_5.jpg" alt="v3 5쪽" loading="lazy" /><figcaption>카드 하나에 부록·업데이트만</figcaption></figure>
+    <figure><span class="tag ok">v4 5쪽</span><img src="../assets/ebook-v3/5.jpg" alt="v4 5쪽" loading="lazy" /><figcaption>'바로 내려받는다' + '왜 29,000원인가' 박스</figcaption></figure>
   </div>
 
   <div class="dv">
-    <h3>표지에서 바꾼 것</h3>
+    <h3>v4에서 손본 것 (전부)</h3>
     <ul>
-      <li><strong>상단 72% 다크 그라운드(#111116)</strong> — 아이보리 종이 → 딥 블랙. 참고한 BrainY·Trio-Brain 표지와 같은 계열입니다.</li>
-      <li><strong>빛·데이터 웨이브</strong> — 코드로 그린 46가닥 빛줄기(핑크→바이올렛→시안). 표지의 유일한 그림이고, 글자 뒤에서 방해하지 않게 하단에만 깔았습니다.</li>
-      <li><strong>대형 그라데이션 타이틀 「첫 줄 3초」</strong> — 폭을 거의 다 채우는 크기(전체 폭 452pt 중 418pt). 썸네일로 줄여도 제목이 먼저 읽힙니다.</li>
-      <li><strong>리본 뱃지</strong> — 우상단 <code>2026 실전판 / 무료 5쪽</code>. 그라데이션 벡터 리본.</li>
-      <li><strong>원형 칩 01</strong> — 시리즈 표시. 참고 표지의 넘버 칩 자리를 그대로 가져왔습니다.</li>
-      <li><strong>하단 28% 화이트 밴드</strong> — 해시태그 3개 + 월계관 뱃지(★★★★★ 2026 실전 큐레이션) + @pingu_0904.</li>
-      <li><strong>필름 그레인</strong> — 다크 그라데이션이 계단처럼 보이는 밴딩을 막는 용도입니다.</li>
-    </ul>
-    <h3>내지(2~5쪽)에서 바꾼 것</h3>
-    <ul>
-      <li><strong>다크 섹션 바</strong> — 페이지마다 상단에 검은 띠 + 섹션명 + <code>02 / 05</code>. 아래에 핑크→시안 1.6pt 헤어라인.</li>
-      <li><strong>숫자 강조 카드</strong>(2쪽) — 5개 지표를 흰 카드로. 숫자는 검정, 단위(만·명·원)는 핑크. 설명은 우측 정렬.</li>
-      <li><strong>둥근 인용 카드</strong>(3쪽) — 리뷰 원문 2줄을 좌측 핑크 바가 있는 카드로 분리.</li>
-      <li><strong>다크 콜아웃</strong>(3·5쪽) — 핵심 두 문장은 형광펜 대신 검은 카드에 흰 글씨/핑크 글씨.</li>
-      <li><strong>초성 칩 뱃지</strong>(4쪽) — <code>[ㅅㅅ 3ㅊ ㅂㅊ]</code> 같은 초성을 둥근 칩으로. 번호 뱃지와 세로 축으로 이어 붙였습니다. <strong>초성 글자는 한 자도 안 바꿨습니다.</strong></li>
-      <li><strong>본문 18~19pt / 줄간 30~32 / 한 줄 30~40자</strong> — 원래 판형(540×960)과 본문 크기는 그대로 살렸습니다.</li>
-    </ul>
-    <h3>참고한 것</h3>
-    <ul>
-      <li>하빈 님이 보내주신 <strong>BrainY · Trio-Brain 표지</strong>(다크 그라운드 + 넘버 칩 + 리본 + 화이트 밴드 + 월계관)</li>
-      <li>전자책 표지 조사: 썸네일 160px에서 제목이 읽혀야 함, 제목은 폭을 채우게, 포컬은 하나, 대비를 크게, 그라데이션엔 그레인 — <a href="https://kapa99.com/blog/ebook-cover-design/" target="_blank" rel="noopener">kapa99</a> · <a href="https://gradiently.design/guide/ebook-cover-design" target="_blank" rel="noopener">gradiently</a> · <a href="https://reedsy.com/blog/book-cover-trends/" target="_blank" rel="noopener">reedsy</a></li>
-      <li>내지 조사: 화면용은 본문 12~14pt 이상·줄간 160~180%·한 줄 30~40자, 강조는 페이지당 1~2곳만 — <a href="https://softbook.kr/blog/pdf-ebook-layout-typography" target="_blank" rel="noopener">SoftBook 가이드</a> · <a href="https://borabii.com/blog/" target="_blank" rel="noopener">보라비디자인</a></li>
-      <li>크몽 전자책 내지·표지 실사례: "디자인이 안 된 PDF는 성의 없어 보인다, 가독성이 후기를 만든다" — <a href="https://kmong.com/gig/291656" target="_blank" rel="noopener">크몽</a></li>
+      <li><strong>표지</strong> — 프리타이틀 <code>잘 팔리는 계정 66곳, 하나도 안 빼고 읽었다.</code> / 부제 <code>373만 뷰가 나온 글은, 여기서 갈렸다.</code> / 타이틀 폭 456pt. 하단 밴드는 <code>삽질은 내가 했다. 남은 건 자리뿐.</code> + ★★★★★ 2026 실전 큐레이션 + @pingu_0904 + 날짜. <strong>해시태그 3개 삭제.</strong></li>
+      <li><strong>2쪽</strong> — 숫자 카드 4개(373만·2,033명·66·24)로 정리하고, 5번째 자리에 <strong>다크 카드</strong> <code>혼자 훑으면 2주~한 달. / 66곳·24개를 한 번 앉아서 읽을 분량으로 접었다.</code></li>
+      <li><strong>3쪽</strong> — <code>97,000원짜리 330쪽 전자책. 리뷰 367개, 평점 4.8.</code> / <code>후기를 처음부터 훑었다.</code> / <code>읽기 전에 쓴 리뷰가 대부분이었다.</code> / 콜아웃 <code>사람은 읽기 전에 후기를 쓴다. 그래서 후기 0건은, 좋아도 안 팔린다.</code></li>
+      <li><strong>4쪽</strong> — 2장 제목 교체, 7장 전부 부제 추가, 초성 칩 15pt(자간·대비 강화), 부록 카드 유지.</li>
+      <li><strong>5쪽</strong> — <code>이 5쪽은 2일 뒤에 내린다.</code> / <code>소감 한 줄 남기면 첫 줄 12개와 본편 1장을 따로 보낸다.</code> / 카드에 <code>결제하면 바로 내려받는다 · 예약도 선착순도 없음</code> / <strong>'왜 29,000원인가'</strong> 박스.</li>
+      <li><strong>검증</strong> — p1~p5를 1080×1920으로 뽑아 <strong>다섯 쪽 전부 눈으로 확인</strong>. 글자 겹침 0건(텍스트 bbox 교차 검사), 잘림 0건, 초성 8개 전부 본문 단어와 일치(3-2 정답표).</li>
     </ul>
   </div>
 
@@ -150,7 +169,7 @@
       <li><strong>리틀리 연 20건 한도를 계산에 넣었습니다.</strong> 올해 10건 썼고 남은 10건으로 9,900원을 팔면 99,000원, 29,000원을 팔면 290,000원입니다.</li>
       <li><strong>제목에서 'AI'를 뺐습니다.</strong> 『AI 활용 실전 가이드』는 수단 이름이라 안 팔립니다. 새 제목은 <strong>『첫 줄 3초』</strong>.</li>
       <li><strong>수익 인증을 안 씁니다.</strong> "월 천" 대신 <strong>"계정 66곳, 상품 24개를 직접 읽었다"</strong>는 기록을 팝니다.</li>
-      <li><strong>목차는 결론을 가렸습니다(초성).</strong> 본문에 실제로 채울 내용은 아래 정답표에 다 적어뒀습니다.</li>
+      <li><strong>목차는 결론을 가렸습니다(초성).</strong> 대신 장마다 부제로 무슨 얘기인지 감이 오게 했고, 본문에 실제로 채울 내용은 3-2 정답표에 다 적어뒀습니다.</li>
     </ol>
   </div>
 
@@ -166,16 +185,16 @@
     <p style="font-size:13.4px;margin-top:10px;">리틀리 블로그에는 2026-05 글 한 곳만 <strong>"50건"</strong>으로 적혀 있습니다. 보수적으로 <strong>20건 기준</strong>으로 잡았습니다. 50건이 맞다면 여유가 늘어날 뿐 결론(9,900원 입문작 안 만들기)은 그대로입니다.</p>
   </div>
 
-  <h2>4. 본편 목차 (초성)</h2>
-  <p style="font-size:13.5px;color:var(--mute);margin-top:0;">결론은 가렸습니다. 본문에는 다 있습니다.</p>
+  <h2>4. 본편 목차 (초성 + 장별 부제)</h2>
+  <p style="font-size:13.5px;color:var(--mute);margin-top:0;">결론은 가렸습니다. 본문에는 다 있습니다. 부제는 '무슨 얘기인지'만 알려주고 답은 안 알려줍니다.</p>
   <ul class="toc">
-    <li><span class="n">1</span><span class="t">첫 줄이 끝내는 일</span><span class="g">[ㅅㅅ 3ㅊ ㅂㅊ]</span></li>
-    <li><span class="n">2</span><span class="t">첫 줄 5형식</span><span class="g">[ㄱㅈ ㅅㅅ ㅂㅈ]</span></li>
-    <li><span class="n">3</span><span class="t">저장되는 글, 지나가는 글</span><span class="g">[ㅈㅇ ㅂㄹ ㅂ]</span></li>
-    <li><span class="n">4</span><span class="t">무료로 다 주지 않는 법</span><span class="g">[ㅁㄹ → ㅇㄹ ㅈㅎ ㅌㅇㅁ]</span></li>
-    <li><span class="n">5</span><span class="t">링크 한 곳에서 결제까지</span><span class="g">[ㅍㄹㄱ ㄱㅈㄱ 3ㄱ] [ㅈㅎ 0%의 함정]</span></li>
-    <li><span class="n">6</span><span class="t">첫 10건 만들기</span><span class="g">[ㅎㄱ 10ㄱㅇ ㅂㅁ]</span></li>
-    <li><span class="n">7</span><span class="t">안 팔린 날에도 하는 일</span><span class="g">[ㅅㅍ ㅈㄹ ㄱㅊ]</span></li>
+    <li><span class="n">1</span><span class="t">첫 줄이 끝내는 일<span class="s">3초에 갈리는 한 가지</span></span><span class="g">[ㅅㅅ 3ㅊ ㅂㅊ]</span></li>
+    <li><span class="n">2</span><span class="t">읽게 만드는 첫 줄의 공통점<span class="s">형식은 다 달랐는데, 남은 건 같았다</span></span><span class="g">[ㄱㅈ ㅅㅅ ㅂㅈ]</span></li>
+    <li><span class="n">3</span><span class="t">저장되는 글, 지나가는 글<span class="s">저장을 누르게 만드는 한 줄</span></span><span class="g">[ㅈㅇ ㅂㄹ ㅂ]</span></li>
+    <li><span class="n">4</span><span class="t">무료로 다 주지 않는 법<span class="s">어디서 끊고, 언제 닫나</span></span><span class="g">[ㅁㄹ → ㅇㄹ ㅈㅎ ㅌㅇㅁ]</span></li>
+    <li><span class="n">5</span><span class="t">링크 한 곳에서 결제까지<span class="s">리틀리 5블록, 놓는 순서</span></span><span class="g">[ㅍㄹㄱ ㄱㅈㄱ 3ㄱ]<br>[ㅈㅎ 0%의 함정]</span></li>
+    <li><span class="n">6</span><span class="t">첫 10건 만들기<span class="s">수량이 아니라 날짜로</span></span><span class="g">[ㅎㄱ 10ㄱㅇ ㅂㅁ]</span></li>
+    <li><span class="n">7</span><span class="t">안 팔린 날에도 하는 일<span class="s">안 터진 글, 다시 쓰는 규칙</span></span><span class="g">[ㅅㅍ ㅈㄹ ㄱㅊ]</span></li>
   </ul>
   <p style="font-size:13.5px;">부록 A 첫 줄 100개 · B 30일 글감 캘린더(엑셀) · C 상세페이지 템플릿 · D 프롬프트 140선(기존 자산 재편)</p>
 
@@ -194,70 +213,84 @@
     <p style="font-size:12.5px;color:var(--mute);">이 페이지는 공개 주소라 정답은 접어뒀습니다. 본문 쓸 때만 펼쳐 보세요.</p>
   </details>
 
-  <h2>5. 리틀리 복붙본</h2>
+  <h2>5. 리틀리 복붙본 (v4 · '~다'체)</h2>
 
   <div class="copybox">
     <div class="hd"><b>5-1. 대문 소개글 (지금 0자)</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>스레드 계정 하나로 30일 동안 373만 뷰를 만들었습니다. 팔로워는 2,033명이었습니다.
+    <pre>스레드 계정 하나로 30일 동안 373만 뷰. 그때 팔로워는 2,033명이었다.
 
-잘 팔리는 계정 66곳과 상품 24개를 직접 읽고, 반복해서 나오는 자리만 남겼습니다.
-수익 인증 대신 읽은 기록을 넣었습니다.
+잘 팔리는 계정 66곳과 상품 24개를 직접 읽었다. 반복해서 나오는 자리만 남겼다.
+수익 인증 대신 읽은 기록을 넣었다.
 
-『첫 줄 3초』 — 읽고 바로 쓸 수 있는 것만.</pre>
+『첫 줄 3초』 — 읽고 바로 쓸 것만.</pre>
   </div>
 
   <div class="copybox">
     <div class="hd"><b>5-2. 본편 상품명</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>첫 줄 3초 — 373만 뷰가 나온 글은, 여기서 갈렸습니다</pre>
+    <pre>첫 줄 3초 — 373만 뷰가 나온 글은, 여기서 갈렸다</pre>
   </div>
 
   <div class="copybox">
     <div class="hd"><b>5-3. 본편 상품 설명</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>수익 인증 없습니다.
+    <pre>수익 인증은 넣지 않았다.
 
-"이 책 읽고 월 300 벌었습니다" 같은 문장은 넣지 않았습니다.
-대신 계정 66곳의 글과 상품 24개의 가격을 직접 읽은 기록을 넣었습니다.
-읽는 데 걸린 시간을 돈으로 바꾸는 게 이 책입니다.
+"이 책 읽고 월 300 벌었습니다" 같은 문장도 없다.
+대신 계정 66곳의 글과 상품 24개의 가격을 직접 읽은 기록을 넣었다.
+읽는 데 걸린 시간을 돈으로 바꾸는 게 이 책이다.
 
-■ 이런 분께
-· 조회수는 나오는데 팔리는 게 없습니다
-· 첫 줄에서 늘 막힙니다
-· 무료로 뭘 얼마나 줘야 하는지 모르겠습니다
-· 후기 0건에서 시작해야 합니다
+■ 이런 사람에게
+· 조회수는 나오는데 팔리는 게 없다
+· 첫 줄에서 늘 막힌다
+· 무료로 뭘 얼마나 줘야 하는지 모르겠다
+· 후기 0건에서 시작해야 한다
 
 ■ 들어 있는 것
 · 본문 90~120쪽 (7장)
 · 부록 A 첫 줄 100개 — 유형별로 나눠서 바로 복붙
-· 부록 B 30일 글감 캘린더 — 엑셀, 매일 칸이 비어 있지 않습니다
+· 부록 B 30일 글감 캘린더 — 엑셀, 매일 칸이 비어 있지 않다
 · 부록 C 상세페이지 문구 템플릿 — 리틀리 5블록 순서 그대로
 · 부록 D 프롬프트 140선 — 기존 자료 재편
 
 ■ 목차
 1. 첫 줄이 끝내는 일 [ㅅㅅ 3ㅊ ㅂㅊ]
-2. 첫 줄 5형식 [ㄱㅈ ㅅㅅ ㅂㅈ]
+2. 읽게 만드는 첫 줄의 공통점 [ㄱㅈ ㅅㅅ ㅂㅈ]
 3. 저장되는 글, 지나가는 글 [ㅈㅇ ㅂㄹ ㅂ]
 4. 무료로 다 주지 않는 법 [ㅁㄹ → ㅇㄹ ㅈㅎ ㅌㅇㅁ]
-5. 링크 한 곳에서 결제까지 [ㅍㄹㄱ ㄱㅈㄱ 3ㄱ]
+5. 링크 한 곳에서 결제까지 [ㅍㄹㄱ ㄱㅈㄱ 3ㄱ] [ㅈㅎ 0%의 함정]
 6. 첫 10건 만들기 [ㅎㄱ 10ㄱㅇ ㅂㅁ]
 7. 안 팔린 날에도 하는 일 [ㅅㅍ ㅈㄹ ㄱㅊ]
-결론은 가렸습니다. 본문에는 다 있습니다.
+결론은 가렸다. 본문에는 다 있다.
+
+■ 받는 것
+결제하면 바로 내려받는다. 예약도, 선착순도 없다.
+한 번 사면 업데이트는 계속 무료. 리뷰 조건 없다.
+
+■ 왜 29,000원인가
+66곳·24개를 혼자 훑으면 2주~한 달이 걸린다.
+그동안 안 팔린 글은 그대로 쌓인다.
+그 한 달을 안 쓰는 값이 29,000원이다.
 
 ■ 가격
-지금 29,000원입니다.
-다음 업데이트 때 39,000원으로 올리고, 올린 뒤에는 다시 안 내립니다.
-
-■ 업데이트
-한 번 사면 계속 무료입니다. 리뷰 조건 없습니다.
+지금 29,000원. 다음 업데이트 때 39,000원으로 올리고, 올린 뒤에는 다시 안 내린다.
 
 ■ 환불
-읽어보시고 도움이 안 되면 7일 안에 말씀해 주세요. 그때는 그냥 돌려드립니다.</pre>
+읽어보고 도움이 안 되면 7일 안에 말씀해 주세요. 그때는 그냥 돌려드립니다.</pre>
   </div>
 
   <div class="copybox">
     <div class="hd"><b>5-4. 무료 맛보기 배포 문구</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>『첫 줄 3초』 5쪽 미리보기입니다.
-2일만 열어두고 내립니다.
+    <pre>『첫 줄 3초』 5쪽 미리보기.
+2일만 열어두고 내린다.
 받으신 분은 소감 한 줄만 남겨주세요. 다음 편에 그대로 반영합니다.</pre>
+  </div>
+
+  <div class="warn">
+    <h3>5-5. [본편 완성 후 오픈 시 문구] — 지금은 안 씀</h3>
+    <p style="font-size:13.6px;">5-3 설명과 5쪽 카드의 <strong>'결제하면 바로 내려받는다. 예약도, 선착순도 없다.'</strong>는 <strong>본편이 완성된 뒤 파는 경우에만</strong> 맞는 문장입니다. 12/29 오픈이면 이대로 쓰면 됩니다.</p>
+    <p style="font-size:13.6px;"><strong>본편이 완성되기 전에 미리 팔기로 하면</strong> — 그 두 줄을 아래로 바꾸고, <code>바로 내려받는다</code>는 <strong>빼야 합니다</strong>(안 그러면 거짓말이 됩니다).</p>
+    <pre style="margin-top:6px;">지금 결제하면 본편 1장 + 첫 줄 100개를 먼저 보낸다.
+완성본이 나오면 나머지 6장과 부록 3종을 바로 보낸다.</pre>
+    <p style="font-size:12.8px;color:var(--mute);margin-bottom:10px;">미리 팔기로 하면 판매 페이지에도 "본편은 12/29 완성"을 같이 적어야 합니다.</p>
   </div>
 
   <p style="font-size:12.8px;color:var(--mute);">환불 문구는 지금 1편·2편에 걸린 문구와 같은 기준으로 맞춰야 합니다(12-06 검수 때 "두 상품 동일하게"로 정리한 것).</p>
@@ -268,23 +301,23 @@
 
   <div class="copybox">
     <div class="hd"><b>① 도입부 바로 아래 (3줄)</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>조회수가 모자란 게 아니었습니다.
+    <pre>조회수가 모자란 게 아니었다.
 
-잘 팔리는 계정 66곳을 읽어보니, 팔로워 114명짜리 계정도 팔고 있었습니다.
-팔고 있던 건 글솜씨가 아니라 순서였습니다.</pre>
+잘 팔리는 계정 66곳을 읽어보니, 팔로워 114명짜리 계정도 팔고 있었다.
+팔고 있던 건 글솜씨가 아니라 순서였다.</pre>
   </div>
 
   <div class="copybox">
     <div class="hd"><b>② 두 번째 소제목 아래</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>여기서부터는 글로 설명하면 길어서, 5쪽으로 만들어봤습니다.
-『첫 줄 3초』 미리보기 — 2일만 열어둡니다.
+    <pre>여기서부터는 글로 설명하면 길어서, 5쪽으로 만들어봤다.
+『첫 줄 3초』 미리보기 — 2일만 열어둔다.
 [미리보기 받기]</pre>
   </div>
 
   <div class="copybox">
     <div class="hd"><b>③ 글 맨 끝, 리틀리 링크 위</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>이 글에서 말한 순서를 7장으로 늘려놓은 게 『첫 줄 3초』입니다.
-지금 29,000원입니다. 다음 업데이트 때 39,000원으로 올립니다.</pre>
+    <pre>이 글에서 말한 순서를 7장으로 늘려놓은 게 『첫 줄 3초』다.
+지금 29,000원. 다음 업데이트 때 39,000원으로 올린다.</pre>
   </div>
 
   <h3>6-2. 새로 쓸 경우 (다리 글 900자)</h3>
@@ -295,25 +328,25 @@
 ② 잘 팔리는 계정 66곳을 읽고 알게 된 것
 ③ 첫 줄에서 사람이 멈추는 자리
 
-잘 팔리는 계정 66곳을 읽었습니다.
+잘 팔리는 계정 66곳을 읽었다.
 
-공통점은 딱 하나였습니다. 첫 줄에 "내 이야기인가"를 판정할 재료가 있었습니다.
+공통점은 딱 하나였다. 첫 줄에 "내 이야기인가"를 판정할 재료가 있었다.
 
-1. 손해를 먼저 씁니다
-   "이렇게 하면 됩니다"보다 "이거 안 하면 다음 달도 그대로입니다"가 먼저 멈춥니다.
-   단, 진짜 겪은 손해만 씁니다. 지어내면 한 명에게 들키고 끝납니다.
+1. 손해를 먼저 쓴다
+   "이렇게 하면 됩니다"보다 "이거 안 하면 다음 달도 그대로다"가 먼저 멈춘다.
+   단, 진짜 겪은 손해만 쓴다. 지어내면 한 명에게 들키고 끝난다.
 
-2. 숫자는 하나만 씁니다
+2. 숫자는 하나만 쓴다
    "많이" 대신 "373만". "여러 개" 대신 "66곳".
-   숫자가 두 개를 넘으면 아무것도 안 남습니다.
+   숫자가 두 개를 넘으면 아무것도 안 남는다.
 
-3. 결론을 가립니다
-   97,000원짜리 전자책이 목차를 초성으로 가려놓고 367개 리뷰를 받았습니다.
-   [ㅅㅅ 3ㅊ ㅂㅊ] ← 이렇게요. 대신 본문에는 실제로 답이 있어야 합니다.
+3. 결론을 가린다
+   97,000원짜리 전자책이 목차를 초성으로 가려놓고 367개 리뷰를 받았다.
+   [ㅅㅅ 3ㅊ ㅂㅊ] ← 이렇게. 대신 본문에는 실제로 답이 있어야 한다.
 
-이 세 개만 바꿔도 첫 줄에서 나가는 사람이 줄어듭니다.
-순서 전체(첫 줄 → 본문 → 결제)는 5쪽짜리 미리보기로 만들어뒀습니다.
-2일만 열어두고 내립니다.
+이 세 개만 바꿔도 첫 줄에서 나가는 사람이 줄어든다.
+순서 전체(첫 줄 → 본문 → 결제)는 5쪽짜리 미리보기로 만들어뒀다.
+2일만 열어두고 내린다.
 
 [미리보기 받기]</pre>
   </div>
@@ -323,11 +356,11 @@
 
   <div class="copybox">
     <div class="hd"><b>훅 1 · 숫자형 (2타래)</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>1/ 잘 팔리는 계정 66곳을 읽었습니다.
-   팔로워 114명짜리 계정도 팔고 있었습니다.
-   팔던 건 글솜씨가 아니었습니다.
+    <pre>1/ 잘 팔리는 계정 66곳을 읽었다.
+   팔로워 114명짜리 계정도 팔고 있었다.
+   팔던 건 글솜씨가 아니었다.
 
-2/ 첫 줄에 있던 건 딱 하나였습니다.
+2/ 첫 줄에 있던 건 딱 하나였다.
    "내 이야기인가"를 판정할 재료.
    손해 하나, 숫자 하나, 그리고 가린 결론 하나.
    순서는 저장해두세요. 다음 글 쓸 때 씁니다.</pre>
@@ -335,32 +368,32 @@
 
   <div class="copybox">
     <div class="hd"><b>훅 2 · 반직관형 (2타래)</b><button class="btn" onclick="cp(this)">복사</button></div>
-    <pre>1/ 잘 팔린 전자책의 리뷰 367개를 읽었습니다.
-   읽기 전에 쓴 리뷰가 많았습니다.
+    <pre>1/ 잘 팔린 전자책의 리뷰 367개를 읽었다.
+   읽기 전에 쓴 리뷰가 많았다.
 
-2/ 그런데 그 리뷰가 다음 사람을 데려옵니다.
-   사람은 읽기 전에 후기를 씁니다.
-   그래서 후기 0건은 좋아도 안 팔립니다.
-   상세페이지 고치기 전에 순서를 바꿔야 하는 이유입니다.</pre>
+2/ 그런데 그 리뷰가 다음 사람을 데려온다.
+   사람은 읽기 전에 후기를 쓴다.
+   그래서 후기 0건은 좋아도 안 팔린다.
+   상세페이지 고치기 전에 순서를 바꿔야 하는 이유다.</pre>
   </div>
 
   <div class="copybox">
     <div class="hd"><b>훅 3 · 손실형 (3타래)</b><button class="btn" onclick="cp(this)">복사</button></div>
     <pre>1/ 조회수는 나오는데 팔리는 게 없다면,
-   십중팔구 글솜씨를 고치고 있습니다.
+   십중팔구 글솜씨를 고치고 있다.
 
-2/ 잘 팔리는 66곳에서 안 나온 건 딱 두 가지입니다.
+2/ 잘 팔리는 66곳에서 안 나온 건 딱 두 가지다.
    첫 줄에 판정 재료가 없다.
    결론을 다 보여줘서 살 이유가 없다.
 
-3/ 둘 다 첫 줄에서 끝납니다.
+3/ 둘 다 첫 줄에서 끝난다.
    다음 달에도 같은 고민 하고 싶지 않으면, 오늘 쓴 글 첫 줄만 다시 보세요.</pre>
   </div>
 
   <h2>8. 실행 순서</h2>
   <table>
     <tr><th>날짜</th><th>할 일</th><th>슬롯</th></tr>
-    <tr><td>12/08 화</td><td>이 문서 + 맛보기 5쪽 검수</td><td>0</td></tr>
+    <tr><td>12/08 화</td><td>이 문서 + 맛보기 5쪽(v4) 검수</td><td>0</td></tr>
     <tr><td>12/09 수</td><td>리틀리 대문 소개글·본편 설명 반영 / 환불 문구 1·2편과 통일</td><td>0</td></tr>
     <tr><td>12/10 목</td><td>블로그 2편 보강 3블록 + 다리 글 발행, 스레드 훅 1회</td><td>0</td></tr>
     <tr><td>12/10~11</td><td><strong>맛보기 2일 배포</strong> (블로그 첨부·댓글·DM)</td><td>0</td></tr>
@@ -386,10 +419,10 @@
     <li><span class="tag no">안 함</span> 리틀리 대문·상품 등록·가격 수정 — 하나도 안 건드렸습니다</li>
     <li><span class="tag no">안 함</span> 스레드 게시·임시저장 — 안 올렸습니다 (훅 초안만)</li>
     <li><span class="tag no">안 함</span> 블로그 발행·수정 — 안 했습니다 (보강 문구만)</li>
-    <li><span class="tag ok">한 것</span> 기획·목차·카피 문서, 맛보기 PDF 5쪽, 이 검수 페이지</li>
+    <li><span class="tag ok">한 것</span> v4 맛보기 PDF 5쪽·쪽 이미지, 검수 페이지 갱신, 리틀리·블로그·스레드 카피 '~다'체 교체</li>
   </ul>
 
-  <p class="foot">리틀리 슬롯·가격 계산 근거: 리틀리 공식 안내(사업자 없는 크리에이터, 연 거래 20건 이하) · 전자책 판매 구조: 2026-12-08 크몽·리틀리·스레드 실사례 조사(계정 66곳·상품 24개) · 핑구 비서실</p>
+  <p class="foot">리틀리 슬롯·가격 계산 근거: 리틀리 공식 안내(사업자 없는 크리에이터, 연 거래 20건 이하) · 전자책 판매 구조: 2026-12-08 크몽·리틀리·스레드 실사례 조사(계정 66곳·상품 24개) · 셋톡 AI 교차 검수: @뮤즈·@제미나이 (2026-12-08 11:06) · 핑구 비서실</p>
 </div>
 
 <script>

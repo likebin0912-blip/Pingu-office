@@ -65,6 +65,15 @@
   .toc .t { flex:1; font-weight:700; }
   .toc .g { flex:0 0 auto; font-size:13px; color:#7a6a5e; letter-spacing:.5px; }
   .foot { font-size:12px; color:var(--mute); margin-top:22px; }
+  .ba { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:10px 0 6px; }
+  .ba figure { margin:0; }
+  .ba img { width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--line); }
+  .ba figcaption { font-size:12px; color:var(--mute); margin-top:6px; text-align:center; }
+  .ba .tag { display:inline-block; margin-bottom:6px; }
+  .dv { background:#fff; border:1px solid var(--line); border-radius:18px; padding:4px 16px 10px; margin:12px 0; }
+  .dv h3 { margin:12px 0 6px; }
+  .dv ul { margin:6px 0 10px; }
+  .dv li { font-size:14.2px; }
   code { background:#fff2f7; padding:1px 5px; border-radius:6px; font-size:12.8px; }
 </style>
 </head>
@@ -74,13 +83,13 @@
 
   <header class="top">
     <h1>📘 새 전자책 v3 — 『첫 줄 3초』</h1>
-    <p>2026.12.08 (화) · 검수용 · <strong>리틀리·스레드·블로그에는 아무것도 올리지 않았습니다</strong></p>
+    <p>2026.12.08 (화) · 검수용 · <strong>디자인 전면 교체(표지·내지)</strong> · <strong>리틀리·스레드·블로그에는 아무것도 올리지 않았습니다</strong></p>
   </header>
 
   <div class="stats">
     <div class="stat"><b>첫 줄 3초</b><span>제목 (부제: 373만 뷰가 나온 글은, 여기서 갈렸습니다)</span></div>
     <div class="stat"><b>29,000원</b><span>본편 한 칸</span></div>
-    <div class="stat"><b>5쪽</b><span>모바일 세로 맛보기</span></div>
+    <div class="stat"><b>5쪽 · 540×960</b><span>모바일 세로 맛보기 (디자인 v3)</span></div>
     <div class="stat"><b>2칸</b><span>리틀리 슬롯 (무료 0 + 본편 1)</span></div>
     <div class="stat"><b>0건</b><span>외부 게시</span></div>
   </div>
@@ -93,6 +102,45 @@
     <figure class="pg"><img src="../assets/ebook-v3/3.png" alt="3쪽 발견 1" loading="lazy" /><figcaption>3쪽 · 발견 1 — 리뷰 367개를 읽었더니</figcaption></figure>
     <figure class="pg"><img src="../assets/ebook-v3/4.png" alt="4쪽 초성 목차" loading="lazy" /><figcaption>4쪽 · 본편 목차 (결론 가림)</figcaption></figure>
     <figure class="pg"><img src="../assets/ebook-v3/5.png" alt="5쪽 클로징" loading="lazy" /><figcaption>5쪽 · 클로징 (2일 한정 + 소감 댓글)</figcaption></figure>
+  </div>
+
+  <h2>1-1. 디자인 업그레이드 — 유료 전자책 수준으로</h2>
+  <p style="font-size:13.6px;color:var(--mute);margin-top:0;">하빈 님 피드백("디자인도 좀 참고해방..")으로 표지·내지를 전면 다시 만들었습니다. 위 5쪽이 새 디자인입니다. 아래는 이전(아이보리 종이 표지)과 새 표지, 그리고 4쪽 목차 비교입니다.</p>
+
+  <div class="ba">
+    <figure><span class="tag no">이전</span><img src="../assets/ebook-v3/before_1.png" alt="이전 표지" loading="lazy" /><figcaption>이전 표지 — 아이보리 종이, 텍스트만</figcaption></figure>
+    <figure><span class="tag ok">새 표지</span><img src="../assets/ebook-v3/1.png" alt="새 표지" loading="lazy" /><figcaption>새 표지 — 다크 + 빛 웨이브 + 그라데이션 타이틀</figcaption></figure>
+    <figure><span class="tag no">이전</span><img src="../assets/ebook-v3/before_4.png" alt="이전 목차" loading="lazy" /><figcaption>이전 4쪽 — 밋밋한 목록</figcaption></figure>
+    <figure><span class="tag ok">새 4쪽</span><img src="../assets/ebook-v3/4.png" alt="새 목차" loading="lazy" /><figcaption>새 4쪽 — 번호 뱃지 + 초성 칩 + 부록 카드</figcaption></figure>
+  </div>
+
+  <div class="dv">
+    <h3>표지에서 바꾼 것</h3>
+    <ul>
+      <li><strong>상단 72% 다크 그라운드(#111116)</strong> — 아이보리 종이 → 딥 블랙. 참고한 BrainY·Trio-Brain 표지와 같은 계열입니다.</li>
+      <li><strong>빛·데이터 웨이브</strong> — 코드로 그린 46가닥 빛줄기(핑크→바이올렛→시안). 표지의 유일한 그림이고, 글자 뒤에서 방해하지 않게 하단에만 깔았습니다.</li>
+      <li><strong>대형 그라데이션 타이틀 「첫 줄 3초」</strong> — 폭을 거의 다 채우는 크기(전체 폭 452pt 중 418pt). 썸네일로 줄여도 제목이 먼저 읽힙니다.</li>
+      <li><strong>리본 뱃지</strong> — 우상단 <code>2026 실전판 / 무료 5쪽</code>. 그라데이션 벡터 리본.</li>
+      <li><strong>원형 칩 01</strong> — 시리즈 표시. 참고 표지의 넘버 칩 자리를 그대로 가져왔습니다.</li>
+      <li><strong>하단 28% 화이트 밴드</strong> — 해시태그 3개 + 월계관 뱃지(★★★★★ 2026 실전 큐레이션) + @pingu_0904.</li>
+      <li><strong>필름 그레인</strong> — 다크 그라데이션이 계단처럼 보이는 밴딩을 막는 용도입니다.</li>
+    </ul>
+    <h3>내지(2~5쪽)에서 바꾼 것</h3>
+    <ul>
+      <li><strong>다크 섹션 바</strong> — 페이지마다 상단에 검은 띠 + 섹션명 + <code>02 / 05</code>. 아래에 핑크→시안 1.6pt 헤어라인.</li>
+      <li><strong>숫자 강조 카드</strong>(2쪽) — 5개 지표를 흰 카드로. 숫자는 검정, 단위(만·명·원)는 핑크. 설명은 우측 정렬.</li>
+      <li><strong>둥근 인용 카드</strong>(3쪽) — 리뷰 원문 2줄을 좌측 핑크 바가 있는 카드로 분리.</li>
+      <li><strong>다크 콜아웃</strong>(3·5쪽) — 핵심 두 문장은 형광펜 대신 검은 카드에 흰 글씨/핑크 글씨.</li>
+      <li><strong>초성 칩 뱃지</strong>(4쪽) — <code>[ㅅㅅ 3ㅊ ㅂㅊ]</code> 같은 초성을 둥근 칩으로. 번호 뱃지와 세로 축으로 이어 붙였습니다. <strong>초성 글자는 한 자도 안 바꿨습니다.</strong></li>
+      <li><strong>본문 18~19pt / 줄간 30~32 / 한 줄 30~40자</strong> — 원래 판형(540×960)과 본문 크기는 그대로 살렸습니다.</li>
+    </ul>
+    <h3>참고한 것</h3>
+    <ul>
+      <li>하빈 님이 보내주신 <strong>BrainY · Trio-Brain 표지</strong>(다크 그라운드 + 넘버 칩 + 리본 + 화이트 밴드 + 월계관)</li>
+      <li>전자책 표지 조사: 썸네일 160px에서 제목이 읽혀야 함, 제목은 폭을 채우게, 포컬은 하나, 대비를 크게, 그라데이션엔 그레인 — <a href="https://kapa99.com/blog/ebook-cover-design/" target="_blank" rel="noopener">kapa99</a> · <a href="https://gradiently.design/guide/ebook-cover-design" target="_blank" rel="noopener">gradiently</a> · <a href="https://reedsy.com/blog/book-cover-trends/" target="_blank" rel="noopener">reedsy</a></li>
+      <li>내지 조사: 화면용은 본문 12~14pt 이상·줄간 160~180%·한 줄 30~40자, 강조는 페이지당 1~2곳만 — <a href="https://softbook.kr/blog/pdf-ebook-layout-typography" target="_blank" rel="noopener">SoftBook 가이드</a> · <a href="https://borabii.com/blog/" target="_blank" rel="noopener">보라비디자인</a></li>
+      <li>크몽 전자책 내지·표지 실사례: "디자인이 안 된 PDF는 성의 없어 보인다, 가독성이 후기를 만든다" — <a href="https://kmong.com/gig/291656" target="_blank" rel="noopener">크몽</a></li>
+    </ul>
   </div>
 
   <h2>2. 이번에 바꾼 것 5개</h2>

@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>핑구 비서실 💕</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -139,6 +140,59 @@
       .ql-body strong { font-size: 14px; }
       .ql-body em { font-size: 11.5px; }
       .ql-go { width: 28px; height: 28px; font-size: 13px; }
+    }
+
+    /* 📘 전자책 수정용 원고 다운로드 박스 (2026.12.09) */
+    .dl-box {
+      background: linear-gradient(135deg, #fffdfd 0%, #fff2f6 55%, #ffe4ec 100%);
+      border: 1.5px solid var(--pink-300);
+      border-left: 5px solid var(--pink-500);
+      border-radius: 22px;
+      padding: 18px 18px 14px;
+      margin: 4px 0 18px;
+      box-shadow: 0 14px 34px rgba(232, 74, 118, .16);
+    }
+    .dl-head { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+    .dl-kicker { font-size: 11.5px; font-weight: 800; color: #b3215a; letter-spacing: .02em; }
+    .dl-head h2 { font-size: 18.5px; font-weight: 800; color: #b91c4e; line-height: 1.4; letter-spacing: -0.01em; }
+    .dl-head p { font-size: 12.8px; font-weight: 600; color: #8a5a68; line-height: 1.65; }
+    .dl-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .dl-btn {
+      display: flex; align-items: center; gap: 11px;
+      background: #fff; border: 1.5px solid var(--pink-200);
+      border-radius: 16px; padding: 12px 14px;
+      text-decoration: none; color: inherit; min-width: 0;
+      transition: transform .14s ease, border-color .14s ease, box-shadow .14s ease;
+    }
+    .dl-btn:hover { transform: translateY(-2px); border-color: var(--pink-300); box-shadow: 0 12px 26px rgba(232, 74, 118, .2); }
+    .dl-btn:active { transform: translateY(0); }
+    .dl-btn.main { background: linear-gradient(135deg, #e84a76, #fb6f92); border-color: #e84a76; }
+    .dl-btn.main .dl-ico { background: #fff; }
+    .dl-btn.main strong { color: #fff; }
+    .dl-btn.main em { color: #ffe4ec; }
+    .dl-btn.main .dl-go { background: #fff; color: #e84a76; }
+    .dl-ico {
+      flex: 0 0 38px; height: 38px; border-radius: 12px;
+      background: #ffeef4; border: 1.5px solid var(--pink-200);
+      display: flex; align-items: center; justify-content: center; font-size: 18px;
+    }
+    .dl-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .dl-txt strong { font-size: 14px; font-weight: 800; color: #c81e55; line-height: 1.35; word-break: keep-all; }
+    .dl-txt em { font-style: normal; font-size: 11.5px; font-weight: 600; color: #8a5a68; line-height: 1.45; word-break: keep-all; }
+    .dl-go {
+      margin-left: auto; flex: 0 0 auto;
+      width: 28px; height: 28px; border-radius: 999px;
+      background: #ffe4ec; color: #e84a76;
+      font-size: 14px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .dl-note { margin-top: 10px; font-size: 11.8px; font-weight: 600; color: #8a6d75; line-height: 1.7; }
+    .dl-note b { color: #b3215a; }
+    @media (max-width: 780px) {
+      .dl-box { padding: 15px 14px 12px; border-radius: 18px; }
+      .dl-head h2 { font-size: 16.5px; }
+      .dl-btns { grid-template-columns: 1fr; gap: 8px; }
+      .dl-btn { padding: 11px 12px; }
     }
 
     /* Tabs */
@@ -999,7 +1053,7 @@
         <img src="./office.png" alt="핑구 비서실 일러스트" />
       </div>
       <div class="hero-info">
-        <div class="badge">🌸 2026.12.09 (수) · 해외 스레드 5편 추가 (쇼츠 18편 그대로)</div>
+        <div class="badge">🌸 2026.12.09 (수) · 전자책 수정용 원고(.docx·.txt) 올림 · 쇼츠 18편 · 스레드 5편</div>
         <h1>어서 오세요, 핑구 작업실 💕</h1>
         <p class="hero-desc">
           <strong>핑킥은 12월 1~7일에 새로 올라온 해외 원본 10편으로 전부 갈아엎었어요.</strong> 영어를 못 읽어도 장면만으로 웃기거나 통쾌한 것만 골랐고, 원본이 11월인 소재는 하나도 없어요.<br />
@@ -1021,6 +1075,34 @@
           <div class="pill">🎯 감정 1개<strong>전편 적용</strong></div>
         </div>
       </div>
+    </section>
+
+    <!-- 📘 전자책 수정용 원고 다운로드 (2026.12.09 12:23) -->
+    <section class="dl-box" id="edit-files">
+      <div class="dl-head">
+        <span class="dl-kicker">✏️ 수정용 원고 · 2026.12.09 12:23 업로드</span>
+        <h2>📘 『스레드 치트키』 본편 — 직접 고치실 파일</h2>
+        <p>회사 PC에서 바로 내려받아 빨간펜 하시면 돼요. 워드·한글은 <b>.docx</b>, 메모장이나 붙여넣기는 <b>.txt</b>로 받으시면 내용은 같아요. 고치신 파일 다시 주시면 그대로 반영할게요.</p>
+      </div>
+      <div class="dl-btns">
+        <a class="dl-btn main" href="./files/threads-cheatkey-edit.docx" download="스레드_치트키_본편_수정용.docx">
+          <span class="dl-ico">📄</span>
+          <span class="dl-txt">
+            <strong>.docx · 워드/한글용</strong>
+            <em>서식·문단 그대로 · 58KB</em>
+          </span>
+          <span class="dl-go" aria-hidden="true">↓</span>
+        </a>
+        <a class="dl-btn" href="./files/threads-cheatkey-edit.txt" download="스레드_치트키_본편_수정용.txt">
+          <span class="dl-ico">📝</span>
+          <span class="dl-txt">
+            <strong>.txt · 메모장용</strong>
+            <em>서식 없이 글만 · 63KB</em>
+          </span>
+          <span class="dl-go" aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <div class="dl-note">PC에서는 누르면 바로 내려받아져요. 아이폰은 내려받기 대신 파일이 열리니 <b>PC에서</b> 받으시면 편해요. 이 페이지·파일은 검색에 안 잡히게 막아뒀어요.</div>
     </section>
 
     <!-- 🧵 해외 스레드 5편 (2026.12.09) -->

@@ -3338,6 +3338,8 @@
     window.THREAD_COPY['th' + t.no + '-all'] = t.parts.map((p) => p.text).join('\n\n');
   });
 
+  const THREAD_TOTAL = { '1': 4, '2': 2, '3': 5, '4': 3, '5': 6 };
+
   function threadStatsHtml(t) {
     return t.statsArr.map((s) => `
       <span class="th-stat${s.on ? ' hot' : ''}">${esc(s.k)} <b>${esc(s.v)}</b></span>`).join('');
@@ -3362,9 +3364,9 @@
           <span class="th-no">${t.no}</span>
           <a class="th-handle" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.handle)}</a>
           <span class="th-who">${esc(t.who)}</span>
-          <span class="th-postflag">원문 ${esc(t.postCount)}타래 · 옮긴 것 ${t.parts.length}타래</span>
+          <span class="th-postflag">원문 ${THREAD_TOTAL[t.no] || t.parts.length}타래 중 ${t.parts.length}타래 옮김</span>
         </div>
-        <h3 class="th-title">${esc(t.title)}</h3>
+        <h3 class="th-title">${esc(t.title.replace(/^"|"$/g, ''))}</h3>
         <div class="th-stats">${threadStatsHtml(t)}</div>
 
         <div class="th-actions">
@@ -3376,7 +3378,7 @@
         <div class="th-part">
           <div class="th-part-head">
             <span class="th-part-tag">${t.parts.length > 1 ? p.label + ' 타래' : '본문'}${i === 0 ? ' · 스레드 첫 글' : ' · 답글로 이어 붙이기'}</span>
-            <button class="copy-btn" data-copykey="th${t.no}-${p.label.replace('/', '-')}">이 타래 복사</button>
+            <button class="copy-btn" data-copykey="th${t.no}-${p.label.replace('/', '-')}">${t.parts.length > 1 ? '이 타래 복사' : '본문 복사'}</button>
           </div>
           <div class="th-body">${esc(p.text)}</div>
         </div>`).join('')}

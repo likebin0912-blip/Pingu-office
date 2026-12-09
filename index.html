@@ -93,6 +93,12 @@
 
     .pill strong { color: var(--pink-500); margin-left: 4px; }
     .pill.ok { background: #eefaf2; border-color: #c9eed7; }
+    .pill.jump {
+      cursor: pointer; font-family: inherit; line-height: 1.5;
+      background: linear-gradient(135deg, #e84a76, #fb6f92);
+      border-color: #e84a76; color: #fff; font-weight: 800;
+    }
+    .pill.jump strong { color: #fff; }
     .pill.ok strong { color: #1c7a44; }
 
     /* 바로가기 (셋톡 AI 회의실) */
@@ -1064,7 +1070,8 @@
           <strong>🧵 해외에서 터진 글 5편</strong>은 <a href="#threads" style="color:var(--pink-500);font-weight:800;">🧵 해외 스레드 5편 탭</a>에 넣었어요 — 원문 핸들·링크·실측 조회/좋아요 수치랑 같이, <strong>타래별 원클릭 복사</strong>로 바로 붙여넣게.
         </p>
         <div class="status-pills">
-          <div class="pill">📺 핑티비<strong>8편</strong></div>
+          <button class="pill jump" type="button" onclick="document.getElementById('edit-files').scrollIntoView({behavior:'smooth',block:'start'});">✏️ 전자책 수정용 원고<strong>.docx·.txt ↓</strong></button>
+        <div class="pill">📺 핑티비<strong>8편</strong></div>
           <div class="pill">🎬 핑킥<strong>10편</strong></div>
           <div class="pill ok">🏆 TOP3 랭킹<strong>3편</strong></div>
           <div class="pill ok">⚖️ 비교형<strong>2편</strong></div>

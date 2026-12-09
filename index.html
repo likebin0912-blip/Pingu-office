@@ -3330,6 +3330,9 @@
       </div>`;
   }
 
+  /* 번호 정렬용 (⑩이 ⑨보다 앞서는 collation 문제 회피, 2026.12.10) */
+  const NO_ORDER = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳';
+
   function renderList() {
     if (activeTab === 'threads') {
       $('#listView').style.display = 'none';
@@ -3364,7 +3367,7 @@
     $('#listTitle').textContent = TABS[activeTab].name;
 
     const list = ITEMS.filter(i => i.tab === activeTab)
-      .sort((a, b) => String(b.added || b.date || '').localeCompare(String(a.added || a.date || '')) || String(a.no || '').localeCompare(String(b.no || '')) || ((b.badge ? 1 : 0) - (a.badge ? 1 : 0)));
+      .sort((a, b) => String(b.added || b.date || '').localeCompare(String(a.added || a.date || '')) || (NO_ORDER.indexOf(String(a.no || '')) - NO_ORDER.indexOf(String(b.no || ''))) || ((b.badge ? 1 : 0) - (a.badge ? 1 : 0)));
     const doneInList = list.filter((i) => isDone(i.id)).length;
     $('#listCount').textContent = `${list.length}편 · 완료 ${doneInList}편 · 눌러서 열기`;
 

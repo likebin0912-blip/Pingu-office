@@ -1067,2091 +1067,314 @@
       .tabs { gap: 6px; }
       .tab-btn { font-size: 12.5px; padding: 8px 13px; }
     }
-  </style>
+  
+    /* ===== 2026.12.11 깔끔 개편 ===== */
+    body { padding: 22px 16px 64px; }
+    .container { max-width: 760px; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:0 auto 22px; }
+    .brand { font-size:22px; font-weight:800; letter-spacing:-0.02em; }
+    .topbar-right { display:flex; align-items:center; gap:8px; }
+    .today { font-size:13px; font-weight:700; color:var(--muted); }
+    .mini {
+      font-size:12.5px; font-weight:800; color:var(--pink-500); text-decoration:none;
+      border:1px solid var(--border); border-radius:999px; padding:6px 12px; background:#fff;
+    }
+    .tabs.cat { display:flex; flex-wrap:wrap; gap:8px; background:transparent; border:0; padding:0; margin:0 0 22px; justify-content:flex-start; }
+    .tabs.cat .tab-btn {
+      font-size:14px; font-weight:800; padding:9px 16px; border-radius:999px;
+      border:1.5px solid var(--border); background:#fff; color:var(--muted); box-shadow:none;
+    }
+    .tabs.cat .tab-btn.active { background:linear-gradient(135deg,#e84a76,#fb6f92); border-color:#e84a76; color:#fff; }
+    .subtabs { display:flex; gap:8px; margin:0 0 20px; }
+    .sub-btn {
+      font-family:inherit; font-size:13.5px; font-weight:800; cursor:pointer;
+      padding:8px 14px; border-radius:12px; border:1.5px solid var(--border); background:#fff; color:var(--muted);
+    }
+    .sub-btn.active { background:var(--pink-100); border-color:var(--pink-200); color:var(--pink-500); }
+    .cards { display:flex; flex-direction:column; gap:18px; }
+    .sc {
+      background:#fff; border:1.5px solid var(--border); border-radius:22px;
+      padding:22px 22px 18px; box-shadow:0 8px 22px rgba(251,111,146,.07);
+    }
+    .sc-head { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:12.5px; font-weight:700; color:var(--muted); margin-bottom:14px; }
+    .sc-no {
+      width:23px; height:23px; border-radius:8px; background:var(--pink-100); color:var(--pink-500);
+      display:inline-flex; align-items:center; justify-content:center; font-weight:800;
+    }
+    .sc-hooks { display:flex; flex-direction:column; gap:9px; margin:0 0 14px; }
+    .hook {
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      font-size:16.5px; font-weight:800; line-height:1.5; letter-spacing:-0.01em;
+      background:var(--bg); border:1px solid var(--border); border-radius:14px; padding:12px 14px;
+    }
+    .hook span { flex:1 1 auto; }
+    .hook button {
+      flex:0 0 auto; font-family:inherit; font-size:12px; font-weight:800; cursor:pointer;
+      border:1px solid var(--pink-200); background:#fff; color:var(--pink-500); border-radius:9px; padding:5px 9px;
+    }
+    .sc-point { font-size:14px; line-height:1.7; color:#5c4a51; margin:0 0 15px; }
+    .sc-links { display:flex; flex-wrap:wrap; gap:8px; }
+    .lk {
+      font-size:13px; font-weight:800; text-decoration:none; border-radius:10px; padding:8px 12px;
+      border:1px solid var(--border); color:var(--pink-500); background:#fff; line-height:1.3;
+    }
+    .lk.src { background:linear-gradient(135deg,#e84a76,#fb6f92); border-color:#e84a76; color:#fff; }
+    .sc-foot { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:16px; padding-top:14px; border-top:1px dashed var(--border); }
+    .sc-meta { font-size:12px; color:var(--muted); font-weight:600; }
+    .sc-foot .done-chk { margin:0; }
+    .empty { text-align:center; padding:44px 16px; color:var(--muted); font-size:14px; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-img-wrap">
-        <img src="./office.png" alt="핑구 비서실 일러스트" />
-      </div>
-      <div class="hero-info">
-        <div class="badge">🌸 2026.12.10 (목) · 🍓 산가리아 · 🫘 삼립호빵 블로그 초안 2편 올림 · 새 소재 4편 · 쇼츠 22편 · 스레드 5편</div>
-        <h1>어서 오세요, 핑구 작업실 💕</h1>
-        <p class="hero-desc">
-          <strong>12/10 새로 담은 4편 — 핑티비 「틈만나면 69회 EXO 카이·세훈」·「베스티 13년 만에 다시 부른 노래」, 핑킥 「닉 디지오바니 완벽한 한 조각」·「어벤져스 둠스데이 내한 선물」</strong>이에요. 전부 11/30~12/08에 올라온 원본만 골랐고(MBC 제외), 링크는 하나씩 열어서 살아 있는 것 확인했어요. 맨 앞 3초는 결론 빼고 제일 궁금한 장면부터.<br />
-          <strong>쇼츠 22편 (핑티비 12 · 핑킥 10).</strong> 편마다 <strong>무슨 내용? → 어디 자를까? → 제목 &amp; 자막 → 주의할 점</strong> 4개만 남겼어요.
-          남은 편엔 <strong>🏆 TOP3 랭킹 · ⚖️ 비교형 · 💬 댓글유도 · ⚡ 단일반전</strong> 포맷 배지랑 <strong>⚡ 5분 컷 / 🔥 랭킹·비교 컷</strong> 난이도 배지를 달았고,
-          상세 화면에서 <strong>랭킹 3위→2위→1위 원본 링크</strong>, <strong>⚡ 인트로 전용 컷</strong>, <strong>🔗 한국어 레퍼런스 쇼츠</strong>를 바로 열 수 있어요. 레퍼런스는 <strong>방송사·제작사 공식 채널은 빼고 개인 크리에이터 쇼츠만</strong> 넣었어요. 한 편은 한 흐름 — 다른 영상·다른 장면은 같은 인물·같은 상황일 때만 붙였어요.<br />
-          <strong>🍓 산가리아 마로야카 딸기밀크</strong>랑 <strong>🫘 삼립호빵 발효미종 정통단팥</strong> 블로그 초안 2편을 <a href="#blog" style="color:var(--pink-500);font-weight:800;">📝 블로그 초안 탭</a>에 올려뒀어요 — 사진 7장·9장 + 본문 + 제목 3안 + 해시태그, 사진마다 <strong>복사·저장</strong> 버튼. 탭 맨 위 버튼으로 두 편을 바꿔 볼 수 있어요. (미노라멘은 12/07 발행 완료로 정리했어요.) 올린 쇼츠는 카드의 ☑️ <strong>이 편 올렸어요</strong>를 눌러 두면 다음 정리 때 바로 빠져요.<br />
-          <strong>🧵 해외에서 터진 글 5편</strong>은 <a href="#threads" style="color:var(--pink-500);font-weight:800;">🧵 해외 스레드 5편 탭</a>에 넣었어요 — 원문 핸들·링크·실측 조회/좋아요 수치랑 같이, <strong>타래별 원클릭 복사</strong>로 바로 붙여넣게.
-        </p>
-        <div class="status-pills">
-          <button class="pill jump" type="button" onclick="document.getElementById('edit-files').scrollIntoView({behavior:'smooth',block:'start'});">✏️ 전자책 수정용 원고<strong>.docx·.txt ↓</strong></button>
-        <div class="pill">📺 핑티비<strong>12편</strong></div>
-          <div class="pill">🎬 핑킥<strong>10편</strong></div>
-          <div class="pill ok">🏆 TOP3 랭킹<strong>2편</strong></div>
-          <div class="pill ok">⚖️ 비교형<strong>2편</strong></div>
-          <div class="pill ok">💬 댓글유도<strong>2편</strong></div>
-          <div class="pill ok">⚡ 단일 반전<strong>9편</strong></div>
-          <a class="pill" href="#threads" style="text-decoration:none;color:inherit;">🧵 해외 스레드<strong>5편</strong></a>
-          <a class="pill" href="#blog" style="text-decoration:none;color:inherit;">📝 블로그 초안<strong>딸기우유 7 · 호빵 9장</strong></a>
-          <div class="pill done">✅ 완료 체크<strong id="donePill">불러오는 중…</strong></div>
-          <div class="pill">🎯 감정 1개<strong>전편 적용</strong></div>
+
+<div class="container">
+  <header class="topbar">
+    <div class="brand">핑구 비서실</div>
+    <div class="topbar-right">
+      <span class="today" id="todayLabel">2026.12.11 (금)</span>
+      <a class="mini" href="https://chat.gonipro.app/#k=RyWQFnKpma7DYsE2diioYDcTJuBFhEoywFQQX5uPLSX" target="_blank" rel="noopener noreferrer">셋톡</a>
+    </div>
+  </header>
+
+  <nav class="tabs cat" id="tabs">
+    <button class="tab-btn active" data-tab="shorts">🎬 쇼츠</button>
+    <button class="tab-btn" data-tab="blog">📝 블로그</button>
+    <button class="tab-btn" data-tab="threads">🧵 스레드</button>
+    <button class="tab-btn" data-tab="ebook">📘 전자책</button>
+  </nav>
+
+  <section id="shortsView">
+    <div class="subtabs" id="subTabs">
+      <button class="sub-btn active" data-sub="pingtv">📺 핑티비</button>
+      <button class="sub-btn" data-sub="pingkick">🎬 핑킥</button>
+    </div>
+    <div class="cards" id="shortsRoot"></div>
+  </section>
+
+  <section id="blogView" style="display:none;">
+    <div id="blogRoot"></div>
+  </section>
+
+  <section id="threadsView" style="display:none;">
+    <div id="threadsRoot"></div>
+  </section>
+
+  <section id="ebookView" style="display:none;">
+    <div class="cards">
+      <div class="sc">
+        <div class="sc-head"><span class="sc-no">📘</span> 『스레드 치트키』 본편 · 수정용 원고</div>
+        <p class="sc-point">81쪽 · 프로로그 정리본 · 2026.12.09 업로드</p>
+        <div class="sc-links">
+          <a class="lk src" href="./files/threads-cheatkey-edit.docx" download="스레드_치트키_본편_수정용.docx">⬇️ .docx (워드·한글)</a>
+          <a class="lk" href="./files/threads-cheatkey-edit.txt" download="스레드_치트키_본편_수정용.txt">⬇️ .txt (메모장)</a>
+          <a class="lk" href="./analysis/2026-12-08-ebook-v3.html">📄 123쪽 v2 보기</a>
         </div>
+        <div class="sc-foot"><span class="sc-meta">PC에서 받으면 바로 저장돼요</span></div>
       </div>
-    </section>
-
-    <!-- 📘 전자책 수정용 원고 다운로드 (2026.12.09 12:23) -->
-    <section class="dl-box" id="edit-files">
-      <div class="dl-head">
-        <span class="dl-kicker">✏️ 수정용 원고 · 2026.12.09 18:55 업로드 (프롤로그 5쪽 정리 · 의지·실행 마무리 추가)</span>
-        <h2>📘 『스레드 치트키』 본편 — 직접 고치실 파일</h2>
-        <p>프롤로그 5쪽(‘먼저 오해 하나만 풀고…’ ~ ‘남의 계정을 보면 남의 이야기가 됩니다’)을 들어내고, 4쪽 끝에 의지와 실행에 대한 짧은 마무리를 넣어 <b>81쪽</b>이 됐어요. 프롤로그는 4쪽에서 끝나고 1장이 5쪽부터 시작해요. 1.3절부터 부록까지는 제로 원본의 어휘·문법·문단 호흡 그대로 다시 쓴 원고이고, 프롤로그와 1장 도입부는 하빈 님이 고치신 흐름 그대로 두고 1.1·1.2는 승인해 주신 문장으로 다듬었어요. 회사 PC에서 바로 내려받아 빨간펜 하시면 돼요. 워드·한글은 <b>.docx</b>, 메모장은 <b>.txt</b>로 받으시면 내용은 같아요. 고치신 파일 다시 주시면 그대로 반영할게요.</p>
-      </div>
-      <div class="dl-btns">
-        <a class="dl-btn main" href="./files/threads-cheatkey-edit.docx" download="스레드_치트키_본편_수정용.docx">
-          <span class="dl-ico">📄</span>
-          <span class="dl-txt">
-            <strong>.docx · 워드/한글용</strong>
-            <em>서식·문단 그대로 · 65KB</em>
-          </span>
-          <span class="dl-go" aria-hidden="true">↓</span>
-        </a>
-        <a class="dl-btn" href="./files/threads-cheatkey-edit.txt" download="스레드_치트키_본편_수정용.txt">
-          <span class="dl-ico">📝</span>
-          <span class="dl-txt">
-            <strong>.txt · 메모장용</strong>
-            <em>서식 없이 글만 · 81KB</em>
-          </span>
-          <span class="dl-go" aria-hidden="true">↓</span>
-        </a>
-      </div>
-      <div class="dl-note">PC에서는 누르면 바로 내려받아져요. 아이폰은 내려받기 대신 파일이 열리니 <b>PC에서</b> 받으시면 편해요. 이 페이지·파일은 검색에 안 잡히게 막아뒀어요.</div>
-    </section>
-
-    <!-- 🧵 해외 스레드 5편 (2026.12.09) -->
-    <a href="#threads" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 20px;padding:16px 18px;border:1px solid var(--pink-300);border-left:4px solid var(--pink-400);border-radius:18px;background:linear-gradient(135deg,#ffffff,#fff1f6);text-decoration:none;color:#3a2b31;">
-      <span style="font-size:14.5px;font-weight:800;line-height:1.55;">🧵 해외에서 터진 글 5편 · 타래별 원클릭 복사 <span style="font-size:11.5px;font-weight:800;color:#b3215a;background:#fff;border:1px solid var(--pink-200);border-radius:999px;padding:1px 7px;">오늘 09:55 수치</span><br /><span style="font-weight:600;font-size:12.5px;color:#8a6a75;">@codingmermaid.ai 52만 · @thejustinwelsh 23만 · @dailyprompter 27만·10만 · @babblingsofbrookie 6.5천</span></span>
-      <span style="flex:0 0 auto;font-size:12.5px;font-weight:800;color:#c2416b;">열기 →</span>
-    </a>
-
-    <!-- 📘 새 전자책 v8 검수 (2026.12.08) -->
-    <a href="./analysis/2026-12-08-ebook-v3.html" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 20px;padding:16px 18px;border:1px solid #E4E4E8;border-left:4px solid #DC2626;border-radius:18px;background:#FFFFFF;text-decoration:none;color:#1A1A1D;">
-      <span style="font-size:14.5px;font-weight:800;line-height:1.55;">📘 본편 123쪽 『스레드 치트키』 — 제로 재집필판 v2 <span style="font-size:11.5px;font-weight:800;color:#B91C1C;background:#FFFFFF;border:1px solid #E4E4E8;border-radius:999px;padding:1px 7px;">말투+소재 전면 교체</span><br /><span style="font-weight:600;font-size:12.5px;color:#6E6E76;">제로 말투로 123쪽 전체 재집필 · 제로 소재 9개 이식 · PDF·원고 내려받기</span></span>
-      <span style="flex:0 0 auto;font-size:12.5px;font-weight:800;color:#B91C1C;">열기 →</span>
-    </a>
-
-    <!-- 🔎 경쟁 채널 분석 (2026.12.07) -->
-    <a href="./analysis/2026-12-07-competitor.html" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 20px;padding:16px 18px;border:1px solid #f3d6e0;border-radius:18px;background:linear-gradient(135deg,#ffffff,#fff1f6);text-decoration:none;color:#3a2b31;">
-      <span style="font-size:14.5px;font-weight:800;line-height:1.55;">🔎 예능 쇼츠 경쟁 채널 15곳 분석<br /><span style="font-weight:600;font-size:12.5px;color:#8a6a75;">길이·상단 카피·자막·수익화 실측 + 핑티비 벤치마킹 5가지</span></span>
-      <span style="flex:0 0 auto;font-size:12.5px;font-weight:800;color:#c2416b;">열기 →</span>
-    </a>
-
-    <!-- 📊 스레드 전자책 벤치마킹 (2026.12.08) -->
-    <a href="./analysis/2026-12-08-threads-ebook-50.html" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 20px;padding:16px 18px;border:1px solid #f3d6e0;border-radius:18px;background:linear-gradient(135deg,#ffffff,#fff1f6);text-decoration:none;color:#3a2b31;">
-      <span style="font-size:14.5px;font-weight:800;line-height:1.55;">📊 스레드 전자책 50+ 벤치마킹 리서치<br /><span style="font-weight:600;font-size:12.5px;color:#8a6a75;">판매 계정 66곳 · 제목·가격·구조·퍼널 + 바로 쓰는 첫 줄 12개</span></span>
-      <span style="flex:0 0 auto;font-size:12.5px;font-weight:800;color:#c2416b;">열기 →</span>
-    </a>
-
-    <!-- 💰 현금 루트 조사 (2026.12.08) -->
-    <a href="./analysis/2026-12-08-real-money-routes.html" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 20px;padding:16px 18px;border:1px solid #f3d6e0;border-radius:18px;background:linear-gradient(135deg,#ffffff,#fff1f6);text-decoration:none;color:#3a2b31;">
-      <span style="font-size:14.5px;font-weight:800;line-height:1.55;">💰 이번 달 현금 루트 · 무인증 디지털 상품<br /><span style="font-weight:600;font-size:12.5px;color:#8a6a75;">노션 템플릿·프롬프트 팩 실판매 근거 + 오늘 시작 TOP 3</span></span>
-      <span style="flex:0 0 auto;font-size:12.5px;font-weight:800;color:#c2416b;">열기 →</span>
-    </a>
-
-    <!-- 바로가기 -->
-    <a class="quick-link" href="https://chat.gonipro.app/#k=RyWQFnKpma7DYsE2diioYDcTJuBFhEoywFQQX5uPLSX" target="_blank" rel="noopener noreferrer">
-      <span class="ql-ico">💬</span>
-      <span class="ql-body">
-        <strong>셋톡 AI 회의실 열기</strong>
-        <em>하빈 님 전용 · AI 5인 회의실 (새 탭에서 열려요)</em>
-      </span>
-      <span class="ql-go" aria-hidden="true">→</span>
-    </a>
-
-    <!-- Tabs -->
-    <nav class="tabs" id="tabs">
-      <button class="tab-btn active" data-tab="pingtv">📺 핑티비 12편</button>
-      <button class="tab-btn" data-tab="pingkick">🎬 핑킥 10편</button>
-      <button class="tab-btn" data-tab="blog">📝 블로그 초안</button>
-      <button class="tab-btn" data-tab="threads">🧵 해외 스레드 5편</button>
-      <button class="tab-btn" data-tab="today">⏰ 할 일</button>
-    </nav>
-
-    <!-- 블로그 초안 -->
-    <section id="blogView" style="display:none;">
-      <div id="blogRoot"></div>
-    </section>
-
-    <!-- 🧵 해외 스레드 5편 -->
-    <section id="threadsView" style="display:none;">
-      <div id="threadsRoot"></div>
-    </section>
-
-    <!-- 쇼츠 기본 프레임 예시 -->
-    <section id="listView">
-      <div class="frame-card">
-        <a class="frame-shot" href="assets/pingtv_shorts_frame_v3_preview.png" target="_blank" rel="noopener">
-          <img src="assets/pingtv_shorts_frame_v3_preview.png" alt="핑티비 쇼츠 기본 프레임 v3 미리보기 (위 여백 480px, 가운데 격자 칸이 1140px 영상 자리)" loading="lazy" />
-        </a>
-        <div>
-          <div class="frame-title">🖼️ 쇼츠 기본 프레임 (v3 · 큰 제목 2줄 맞춤)</div>
-          <div class="frame-sub">
-            캡컷에서 영상 <strong>위에 얹는</strong> 1080×1920 투명 PNG예요. 위 검정 여백을 <strong>480px</strong>로 넓혀서 큰 제목을 두 줄로 써도 영상 윗선과 겹치지 않습니다. 격자로 보이는 가운데 칸이 영상이 들어갈 투명 자리(1140px)입니다.
-          </div>
-          <div class="frame-diff">
-            <span>위 여백 480px <b>(큰 2줄 OK)</b></span>
-            <span>영상+댓글 창 <b>1140px</b></span>
-            <span>아래 <b>300px</b> · 댓글 자리 확보</span>
-          </div>
-          <div class="frame-dl-wrap">
-            <a class="frame-dl" href="assets/pingtv_shorts_frame_v3.png" download="pingtv_shorts_frame_v3.png">⬇️ 핑티비 v3 투명 PNG</a>
-            <a class="frame-dl alt" href="assets/pingkick_shorts_frame_v3.png" download="pingkick_shorts_frame_v3.png">⬇️ 핑킥 v3 투명 PNG</a>
-          </div>
-          <div class="frame-note">PC는 누르면 바로 내려받아져요. 아이폰은 열린 이미지를 길게 눌러 「사진에 저장」하면 됩니다.</div>
-        </div>
-      </div>
-
-      <div id="channelGuide"></div>
-
-      <div class="list-head">
-        <h2 id="listTitle">📺 핑티비 · 국내 예능 · 아이돌</h2>
-        <span id="listCount"></span>
-      </div>
-      <div id="listItems"></div>
-    </section>
-
-    <!-- Detail view -->
-    <section id="detailView" style="display:none;">
-      <div class="detail-top">
-        <button class="back-btn" id="backBtn">← 목록으로</button>
-        <span class="detail-crumb" id="crumb"></span>
-      </div>
-      <div id="detailBody"></div>
-    </section>
-
-    <!-- 다음 할 일 -->
-    <section id="todayView" style="display:none;">
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title" style="font-size:16px;">⏰ 할 일 (12/10 목 기준)</div>
-          <div class="card-sub">완료한 소재(신기루·크리스마스 3편)는 지웠어요 — 남은 22편 중 12/10 신규 4편이 맨 위</div>
-          <div class="todo-list" style="margin-top:14px;">
-            <div class="todo-item">
-              <div><strong>📺 낮에 핑티비 1편</strong><br /><span style="font-size:12px; color:var(--muted);">추천: ① 엑소 마지막 멤버(틈만나면 69회 · 12/07 원본) 또는 ② 13년 만에 다시 부른 노래(베스티 · 12/01)</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-10:thu-pingtv" data-title="목요일 핑티비 1편 업로드 (엑소 마지막 멤버)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
-              <span class="tag">낮</span>
-            </div>
-            <div class="todo-item">
-              <div><strong>🎬 밤에 핑킥 1편</strong><br /><span style="font-size:12px; color:var(--muted);">추천: ① 저울이 거짓말을 안 한다(27초 · 원본 12/06 · 381만) — 나레이션 거의 없이 제일 짧고 셈. ② 내한 선물은 40초</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-10:thu-pingkick" data-title="목요일 핑킥 1편 업로드 (저울이 거짓말을 안 한다)" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
-              <span class="tag">밤</span>
-            </div>
-            <div class="todo-item">
-              <div><strong>🗂️ 올린 편 체크 한 번만</strong><br /><span style="font-size:12px; color:var(--muted);">신기루·크리스마스 3편 지우고 22편만 남겼어요 — 올린 카드는 ☑️ 눌러 주면 다음 정리 때 바로 빠져요</span><br /><label class="done-chk mini"><input type="checkbox" data-check="todo:2026-12-10:thu-clean" data-title="올린 편 체크 정리 확인" /><span>완료</span><span class="done-when" data-chk-when></span></label></div>
-              <span class="tag">확인</span>
-            </div>
-            <div class="todo-item">
-              <div><strong>🚫 0뷰 영상은 그대로 두기</strong><br /><span style="font-size:12px; color:var(--muted);">업로드 24시간 안엔 손대지 않기 · 지우면 피드 0.0% 위험</span></div>
-              <span class="tag wait">금지</span>
-            </div>
-          </div>
-
-          <div style="margin-top:16px; padding-top:14px; border-top:1px dashed var(--border);">
-            <div style="font-size:13px; font-weight:800; color:var(--pink-500);">✅ 이미 끝난 일 (12/05~10)</div>
-            <div style="font-size:12.5px; color:var(--muted); line-height:2; margin-top:6px;">
-              ✔️ 12월 네이밍·슬로건 공모전 4건 접수 완료 (단종문화제 슬로건 · 신안 1004섬분재정원 새 이름 · 기프트하다 슬로건 3편 · 제주중앙여중 새 학교명) → 결과는 「쌀먹 현황판」 ✍️ 공모전 탭에서 발표 추적 — 12/10<br />✔️ 산가리아 마로야카 딸기밀크 블로그 초안 + 사진 7장 비서실 업로드 — 12/10<br />✔️ 신기루(tv28)·크리스마스(kk28·kk35) 삭제 · 새 소재 4편 발굴·배포 — 12/10<br />✔️ 동명동 미노라멘 블로그 발행 완료 → 비서실 초안·사진 16장 정리 — 12/08<br />✔️ tv18 이소라 편은 MBC 차단으로 못 올림 → 항목·초안 영상 3종 삭제 — 12/08<br />✔️ 핑티비 경수 폰에 광수 신발만 3장 업로드 완료 → 쇼츠 목록에서 삭제 — 12/08<br />
-              ✔️ 핑킥 12월 신규 10편 전면 교체 — 원본 2026.12.01~12.07만 · 장면 프레임까지 확인 — 12/07<br />✔️ 쇼츠 11월(이전 포함) 원본 22편 삭제 · 12월 소재만 남김 (핑티비 10 · 핑킥 10) — 12/07<br />
-              ✔️ 레퍼런스에서 방송사·제작사·소속사 공식 채널 11건 빼고 개인 크리에이터 쇼츠 12건으로 교체 (죽은 링크 1건도 교체) — 12/07<br />
-              ✔️ 비서실 반영: 핑킥 전면 교체(바디캠 제거) · 핑티비 최신 10편 최상단 · 포맷 배지·인트로 컷·랭킹 3링크 — 12/06<br />
-              ✔️ 쇼츠 20편 난이도 배지 · 길이·초 단위 실측(핑킥 9편 + 핑티비 4편) · 상단 가이드 3줄 — 12/06<br />
-              ✔️ 동명동 미노라멘 블로그 초안 + 사진 16장 비서실 업로드 — 12/06<br />
-              ✔️ 쇼츠 31편 제목·정리 쉽게 개편 (무슨 내용 / 어디 자를까 / 제목·자막 / 주의) — 12/05 저녁
-              <br />✔️ 핑티비·핑킥 전체 전면 개편 (채널 시그니처 · 한 장면 · 감정 1개 · 10자 자막) — 12/05 새벽<br />
-              ✔️ 핑티비 · 아일릿 크리스마스 챌린지 쇼츠 업로드 완료 (12/04)<br />
-              ✔️ 새 핑킥 채널 개설 + 스튜디오 중급 기능(문자) 인증<br />
-              ✔️ 12/04 스레드 회차 임시저장(게시는 직접)
-            </div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-title" style="font-size:16px;">📌 편집 전에 꼭 지킬 것</div>
-          <div class="card-sub">이번 개편에서 전부 다시 박은 규칙</div>
-          <div class="todo-list" style="margin-top:14px;">
-            <div class="todo-item"><div><strong>한 장면 먼저, 나머지는 길목만</strong><br /><span style="font-size:12px; color:var(--muted);">상세 '무슨 내용' 하나만 보고 컷 정리</span></div><span class="tag">한 장면</span></div>
-            <div class="todo-item"><div><strong>첫 2초에 힘의 50%</strong><br /><span style="font-size:12px; color:var(--muted);">표정·소리·충돌만, 결론은 숨기기</span></div><span class="tag">어그로</span></div>
-            <div class="todo-item"><div><strong>감정은 딱 1개</strong><br /><span style="font-size:12px; color:var(--muted);">웃음·통쾌함·놀라움 중 하나로 제목·자막·BGM 통일</span></div><span class="tag">감정 1개</span></div>
-            <div class="todo-item"><div><strong>한 편 = 한 흐름</strong><br /><span style="font-size:12px; color:var(--muted);">인트로는 같은 인물·같은 상황일 때만 · 다른 영상·다른 장면 억지로 붙이지 않기</span></div><span class="tag">흐름</span></div>
-            <div class="todo-item"><div><strong>자막은 친구한테 톡 보내듯</strong><br /><span style="font-size:12px; color:var(--muted);">1줄 10자 안팎 · "~했습니다" 금지</span></div><span class="tag">구어체</span></div>
-            <div class="todo-item"><div><strong>자막 = 실제 들리는 말 그대로</strong><br /><span style="font-size:12px; color:var(--muted);">단어로 줄이지 말고 한 글자도 안 바꾸기</span></div><span class="tag">음성=자막</span></div>
-            <div class="todo-item"><div><strong>상단 두 줄 제목 = 업로드 제목</strong><br /><span style="font-size:12px; color:var(--muted);">앞 10자에 제일 센 단어</span></div><span class="tag">제목</span></div>
-            <div class="todo-item"><div><strong>AI 그림 금지 · 실제 영상/사진만</strong><br /><span style="font-size:12px; color:var(--muted);">AI 생성 이미지는 표시 의무가 생겨서 안 씀</span></div><span class="tag">실사</span></div>
-            <div class="todo-item"><div><strong>설명란은 1줄 + 해시태그만</strong><br /><span style="font-size:12px; color:var(--muted);">장황한 설명 금지</span></div><span class="tag">설명</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <p class="foot">
-      핑구 비서실 · 2026.12.10 (목) 남은 쇼츠 22편 (핑티비 12 · 핑킥 10) · 해외 스레드 5편 (타래 9개) 💕<br />
-      완료된 건 바로 지우고, 새 소스는 2~3일 안에 올라온 것만 담아요.<br />
-      <span style="color:#1f7d47; font-weight:800;">☑️ 완료 체크는 Cloudflare 서버에 저장돼요 — 핑구가 나중에 보고 정리해요.</span>
-    </p>
-  </div>
-
-  <div id="toast" class="toast">복사했어요! 💕</div>
+    </div>
+  </section>
+</div>
+<div id="toast" class="toast">복사했어요! 💕</div>
 
   <script>
+  window.__SHORTS_DATA__ = 1;
+
   /* ---------------- 데이터 ---------------- */
-  const TABS = {
-    blog: { name: '📝 블로그 초안', icon: '📝' },
-    pingtv: { name: '📺 핑티비 · 국내 예능 · 아이돌', icon: '📺' },
-    pingkick: { name: '🎬 핑킥 · 해외 밈 · 해외 이야기', icon: '🎬' },
-    waiting: { name: '⏳ 대기 중 소재', icon: '⏳' },
-    threads: { name: '🧵 해외 스레드 5편', icon: '🧵' }
-  };
-
-  /* 채널별 고정 축 · 시그니처 (전면 개편 2026.12.05) */
-  const CHANNELS = {
-    pingtv: {
-      cls: '', icon: '📺', name: '핑티비', type: '국내 예능 · 토크',
-      axis: '낯선 맥락에서 결국 터진 한마디',
-      emotions: '통쾌함 · 웃음 — 한 편에 딱 하나만',
-      sig: '고정 문구｜결국 이렇게 됐다 · ○○',
-      intro: [
-        '0.0~0.4초 — 프레임 v3 + "톡" (로고·사운드 고정)',
-        '0.4~2.0초 — 표정 제일 센 얼굴 1.2배 줌 (결론은 자름)',
-        '2.0~3.0초 — 한 줄 자막(10자 안팎) + BGM 인'
-      ],
-      tone: '원음 100% · BGM 경쾌한 브라스 100~115BPM · 검정 바탕 흰 자막 · 하단 20~25% 비움 · 베스트 댓글 1개',
-      gate: '이미 100만 뷰 넘은 쇼츠의 0~3초 훅만 참고 · 우리가 한 번도 안 올린 소재만',
-      slot: '주말 오전 10:00~11:30 (주말 오전 피크)'
-    },
-    pingkick: {
-      cls: 'kick', icon: '🎬', name: '핑킥', type: '해외 밈 · 실화',
-      axis: '아무도 예상 못한 결말 · 황당 실화',
-      emotions: '놀라움 · 통쾌함 — 한 편에 딱 하나만',
-      sig: '고정 문구｜아무도 몰랐던 ○○ · ○○한 이유',
-      intro: [
-        '0.0~0.4초 — 프레임 v3 + "쿵" (로고·사운드 고정)',
-        '0.4~2.0초 — 결말 직전 가장 센 한 컷 (수갑·충돌·번쩍)',
-        '2.0~3.0초 — "뭐가 터질지"만 남기는 한 줄 + 긴장 BGM'
-      ],
-      tone: '차분한 남성 TTS 1.1~1.2배속 · 원음 20~40% · 긴장→터짐 BGM · 파랑 계열 · 자막 10자 안팎',
-      gate: '최근 3개월 내 원본 · 원본 좋아요 1만 이상 · 우리가 안 올린 소재만',
-      slot: '주말 밤 22:30~23:00 (미국 오전 피크)'
-    }
-  };
-
   const ITEMS = [
-    {
-      "id": "tv30",
-      "fmt": "flow",
-      "diff": "⚡ 한 흐름 (같은 회차 클립 3개)",
-      "tab": "pingtv",
-      "no": "①",
-      "kind": "tv",
-      "emotion": "웃음 😆",
-      "title": "카이가 형을 못 놓는다 (틈만나면 69회 · EXO)",
-      "mainTitle": {
-        "l1": "엑소 마지막 멤버",
-        "l2": "10년 만에 온다"
+  {
+    "id": "tv1211a",
+    "tab": "pingtv",
+    "no": "①",
+    "date": "2026.12.06",
+    "views": "31.1만",
+    "likes": "8.7천",
+    "len": "54초",
+    "srcLabel": "원본 · SBS 런닝맨 공식 「[몰공개] 수납된 개인기 전체 공개」",
+    "srcUrl": "https://www.youtube.com/shorts/OAl8Dcc71zo",
+    "titles": [
+      "원희가 들고온 개인기 ㅋㅋ #원희 #런닝맨",
+      "원희 \"야아옹\"에 런닝맨 초토화 ㅋㅋ #아일릿 #런닝맨",
+      "고양이 빌려왔냐는 소리 들은 원희 ㅋㅋ #원희 #아일릿"
+    ],
+    "hook": "웃긴 포인트: 고양이 울음소리 개인기에 멤버들 전원 폭소 — 첫 2초에 '야아옹' 소리부터",
+    "refs": [
+      {
+        "label": "울트라나이스 · 1.3만",
+        "url": "https://www.youtube.com/shorts/2Ete2BA4vNQ"
       },
-      "line": "EXO 막내 둘이 '마지막 멤버' 유재석을 데려가려고 계속 구애를 날린다",
-      "summary": "SBS 〈틈만나면〉 69회(12/08 화 방송). 게스트로 나온 EXO 카이·세훈이 유재석·유연석과 하루 미션을 도는데, 유재석은 예전 EXO 무대에 함께 섰던 '마지막 멤버 뚝이'로 불리는 사람이에요. 카이가 그 형을 자기네 쪽으로 데려가려고 끊임없이 구애를 날리고, 세훈과 유연석의 닮은꼴 대면이 이어지고, 현장에서 만난 엑소엘 앞에서 게임이 더 잘 풀리는 장면까지 한 흐름으로 붙습니다. 선공개 4분 51초가 올라온 지 하루 만에 67만 뷰를 찍었어요.",
-      "cuts": [
-        "① 훅 0~2초 — 카이가 유재석 쪽을 힐끔 보는 표정만 1.2배 줌 (결론 자막 없이)",
-        "② 3~10초 — 카이가 유재석에게 계속 구애를 날리는 컷 중 표정 제일 센 하나",
-        "③ 11~20초 — '엑소 마지막 멤버' 소리에 유재석이 웃는 리액션",
-        "④ 21~30초 — 세훈 × 유연석 닮은꼴로 서로 쳐다보는 컷",
-        "⑤ 31~40초 — 엑소엘 앞에서 게임이 더 잘 풀리는 장면 → '결국 이렇게 됐다' 자막으로 끝"
-      ],
-      "titles": [
-        "엑소 마지막 멤버 정체",
-        "카이가 못 놓는 형",
-        "10년 만에 온 막내"
-      ],
-      "titles3": [
-        "엑소 마지막 멤버 정체",
-        "카이가 못 놓는 형",
-        "10년 만에 온 막내"
-      ],
-      "subs": [
-        "엑소 마지막 멤버",
-        "10년 만에 다시",
-        "한 명 더 있어요",
-        "엑소 15주년"
-      ],
-      "hash": "#틈만나면 #EXO #카이 #세훈 #유재석 #유연석 #엑소 #SBS #웃긴영상 #쇼츠 #핑티비",
-      "warn": "유재석이 왜 '엑소 마지막 멤버'인지 처음 보는 사람은 모릅니다 — 3초 안에 '예전 EXO 무대에 같이 섰던 형' 한 줄을 깔아 주세요. 위 자막은 방송 제목·댓글에 나온 말만 옮겨 적은 것이라, 원음 들으면서 한 글자도 다르지 않게 다시 받아 적어 주세요(음성=자막 원칙). SBS 클립은 수익 제한(Content ID)될 수 있어 프레임·직접 자막·컷 편집을 꼭 넣어 주세요.",
-      "srcNote": "SBS 〈틈만나면〉 69회 · 4:51 선공개 · 조회 67.5만 · 2026.12.07 (본방 12/08 화 밤 9시)",
-      "date": "2026.12.07",
-      "added": "2026.12.10",
-      "badge": "NEW 12/10",
-      "views": "67.5만",
-      "len": "4:51",
-      "shortLen": "0:35",
-      "ch": "SBS Entertainment",
-      "refTitle": "🔗 한국어 레퍼런스 (같은 회차 · 방송사 공식 제외)",
-      "refs": [
-        {
-          "kind": "같은 회차 정리",
-          "ch": "연예파파",
-          "title": "'재석이 형은 엑소 마지막 멤버' — 카이·세훈, 15년 만의 첫 유닛",
-          "views": "140회",
-          "dur": "2026.12.07 · 4:39",
-          "url": "https://www.youtube.com/watch?v=NOsZlmFCVjw"
-        },
-        {
-          "kind": "같은 회차 비화",
-          "ch": "K-Star Pulse",
-          "title": "유재석, 엑소 카이·세훈과 10년 만에 재회… 뜻밖의 데뷔 비하인드까지",
-          "views": "108회",
-          "dur": "2026.12.06",
-          "url": "https://www.youtube.com/watch?v=6Xxo83zL-GY"
-        },
-        {
-          "kind": "같은 회차 컷",
-          "ch": "최고의 1분toutle",
-          "title": "카이 \"데뷔할 생각 없었다\"… 게임기 때문에 오디션 갔다",
-          "views": "11회",
-          "dur": "2026.12.08 · 1:02",
-          "url": "https://www.youtube.com/watch?v=Q4biSda142c"
-        }
-      ],
-      "sources": [
-        {
-          "role": "원본",
-          "label": "SBS Entertainment · 69회 선공개 · 4:51 · 조회 67.5만 · 0:00부터",
-          "url": "https://www.youtube.com/watch?v=_RIecqOXlLo",
-          "vid": "_RIecqOXlLo"
-        },
-        {
-          "role": "같은 회차",
-          "label": "SBS · 선공개(닮은꼴 세훈X연석) · 조회 6.8만",
-          "url": "https://www.youtube.com/watch?v=8W-SwRsqG_8",
-          "vid": "8W-SwRsqG_8"
-        },
-        {
-          "role": "같은 회차",
-          "label": "SBS Entertainment · 엑소 막내즈 유닛 · 14:56 · 조회 6.5만",
-          "url": "https://www.youtube.com/watch?v=KrtmwX1YywU",
-          "vid": "KrtmwX1YywU"
-        }
-      ]
-    },
-    {
-      "id": "tv31",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (영상 1개 · 편집본 링크 포함)",
-      "tab": "pingtv",
-      "no": "②",
-      "kind": "tv",
-      "emotion": "통쾌함 · 감동 🥹",
-      "title": "13년 만에 다시 부른 노래 (베스티)",
-      "mainTitle": {
-        "l1": "13년 만에",
-        "l2": "마이크만 들고"
+      {
+        "label": "랭킹형 · 원희 TOP3",
+        "url": "https://www.youtube.com/shorts/1-33FHRUgaM"
       },
-      "line": "해체하고 알바하던 멤버들이 13년 만에 마이크만 들고 다시 불렀다",
-      "summary": "tvN 〈유퀴즈 온 더 블럭〉에 13년 만에 다시 모인 베스티 편. 2013년 '연애의 조건'으로 데뷔한 그룹인데, 해체 뒤 멤버들이 각자 알바를 하며 지내던 중에 그 노래가 뒤늦게 역주행을 타기 시작했어요. 유퀴즈에서 무대도 조명도 없이 마이크만 들고 부른 〈연애의 조건〉 쇼츠가 185만 뷰, 13년 만의 역주행을 다룬 편집본이 184만 뷰를 찍었고, 지금은 멜론 3위·해외 차트까지 올라간 상태예요. 웃음보다 '결국 해냈다' 쪽 감정으로 잡는 편이에요.",
-      "cuts": [
-        "① 훅 0~2초 — 마이크만 든 손과 멤버 표정 클로즈업 (무대·조명 없는 게 포인트)",
-        "② 3~8초 — 첫 소절 들어가기 직전 숨 들이쉬는 컷",
-        "③ 9~25초 — 〈연애의 조건〉 한 소절 원음 그대로 (가사는 자막으로 옮기지 말고 그냥 들려주기)",
-        "④ 26~35초 — 노래 끝나고 서로 얼굴 보는 리액션 → '13년' 한 줄 자막으로 끝"
-      ],
-      "titles": [
-        "13년 만에 다시 불렀다",
-        "해체하고 알바하던 노래",
-        "다시 무대에 선 이유"
-      ],
-      "titles3": [
-        "13년 만에 다시 불렀다",
-        "해체하고 알바하던 노래",
-        "다시 무대에 선 이유"
-      ],
-      "subs": [
-        "13년 만에 다시",
-        "마이크만 들고",
-        "엄마, 나 성공했어",
-        "결국 해냈다"
-      ],
-      "hash": "#베스티 #연애의조건 #유퀴즈온더블럭 #역주행 #해령 #유재석 #감동 #쇼츠 #핑티비",
-      "warn": "가사를 자막으로 옮기면 음원 저작권에 걸립니다 — 노래는 원음 그대로 들려주고 자막은 멤버 말·리액션에만 붙여 주세요. 위 자막 중 '엄마, 나 성공했어'는 방송을 본 시청자 댓글에 남은 말이라 원음으로 꼭 다시 확인해 주세요(음성=자막 원칙). 조회수가 큰 이유는 '역주행' 서사라서, 앞 3초에 결론(3위)을 쓰지 말고 '13년'만 남기는 게 좋아요. tvN 클립은 수익 제한될 수 있어 프레임·자막·컷 편집 필수.",
-      "srcNote": "tvN 〈유퀴즈 온 더 블럭〉 · 0:35 쇼츠 · 조회 185만 · 2026.12.01 (편집본 184만 · 12/02)",
-      "date": "2026.12.01",
-      "added": "2026.12.10",
-      "badge": "NEW 12/10",
-      "views": "185만",
-      "len": "0:35",
-      "shortLen": "0:35",
-      "ch": "유 퀴즈 온 더 튜브",
-      "refTitle": "🔗 한국어 레퍼런스 (베스티 역주행을 다룬 개인 채널)",
-      "refs": [
-        {
-          "kind": "역주행 정리",
-          "ch": "별결기록",
-          "title": "빌보드 3주 베스티, 3월 새 앨범 만드는 회사 이름은 기사 네 곳 어디에도 없었다",
-          "views": "4.4만",
-          "dur": "2026.12.09 · 7:52",
-          "url": "https://www.youtube.com/watch?v=ZmaeG8qziz8"
-        },
-        {
-          "kind": "다음 곡 역주행",
-          "ch": "셀럽들인생",
-          "title": "베스티 '땡큐 베리 머치'도 역주행… 제2의 '연애의 조건' 될까",
-          "views": "5,846회",
-          "dur": "2026.12.08 · 8:45",
-          "url": "https://www.youtube.com/watch?v=18OvNMn2YSg"
-        },
-        {
-          "kind": "해외 반응",
-          "ch": "월드뷰톡",
-          "title": "\"3분짜리 명곡을 돌려주세요\" 13년 전 베스티 노래에 대만 뉴스·일본 공장·미국 거리까지 뒤집힌 이유",
-          "views": "4,621회",
-          "dur": "2026.12.08 · 8:22",
-          "url": "https://www.youtube.com/watch?v=FO52hwD3TdU"
-        }
-      ],
-      "sources": [
-        {
-          "role": "원본",
-          "label": "유 퀴즈 온 더 튜브 · 〈연애의 조건〉 · 0:35 · 조회 185만 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/nM9392cIh6A",
-          "vid": "nM9392cIh6A"
-        },
-        {
-          "role": "편집본",
-          "label": "tvN D ENT · 13년 만의 〈연애의 조건〉 역주행 · 조회 184만",
-          "url": "https://www.youtube.com/watch?v=PXvE0DKRTD4",
-          "vid": "PXvE0DKRTD4"
-        }
-      ]
-    },
-    {
-      "id": "kk37",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개 · 27초 원본 그대로)",
-      "tab": "pingkick",
-      "no": "①",
-      "kind": "kick",
-      "emotion": "놀라움 · 웃음 😆",
-      "title": "저울이 거짓말을 안 한다 (닉 디지오바니 완벽한 한 조각)",
-      "mainTitle": {
-        "l1": "저울이",
-        "l2": "거짓말을 안 한다"
+      {
+        "label": "십초예능 · 9,416",
+        "url": "https://www.youtube.com/shorts/UCczB82oHeo"
+      }
+    ]
+  },
+  {
+    "id": "tv1211b",
+    "tab": "pingtv",
+    "no": "②",
+    "date": "2026.12.09",
+    "views": "27.1만",
+    "likes": "3.5천",
+    "len": "1:57",
+    "srcLabel": "원본 · 채널십오야 「경수는 평생 이 멜론 맛을 모르겠네」",
+    "srcUrl": "https://www.youtube.com/shorts/kLWMmYz60Jo",
+    "titles": [
+      "광수 허풍에 경수 눈 돌아감 ㅋㅋ #이광수 #도경수",
+      "\"이 식당 두 번째야\"에 경수가 ㅋㅋ #우리지금떠Na #도경수",
+      "경수가 광수 입 막은 이유 ㅋㅋ #이광수 #도경수"
+    ],
+    "hook": "웃긴 포인트: 광수 허풍 한마디에 경수가 작게 분노하며 입을 막음 — 첫 2초는 경수 표정 1.2배 줌",
+    "refs": [
+      {
+        "label": "Sortbox · 6.0만",
+        "url": "https://www.youtube.com/shorts/afWMrzjUvbM"
       },
-      "line": "눈대중으로 잘라 무게 맞추기 — 스모 선수와 96% 대 96%로 비긴다",
-      "summary": "닉 디지오바니가 스모 선수와 '완벽한 한 조각' 대결을 하는 27초 영상이에요. 자 없이 눈대중으로만 같은 음식(치즈)을 잘라 목표 무게에 가장 가깝게 맞추는 게임인데, 두 사람 조각이 저울에서 96%·96%로 똑같이 나와 버립니다. 대사가 거의 없어서 영어를 몰라도 3초 안에 규칙이 보이고, 마지막 저울 숫자에서 웃음이 터져요. 올라온 지 4일 만에 381만 뷰를 찍었습니다.",
-      "cuts": [
-        "① 훅 0~2초 — 칼이 치즈에 닿는 순간 클로즈업 (저울 화면은 아직 안 보여주기)",
-        "② 3~10초 — 스모 선수가 눈대중으로 견주는 표정, 닉이 뒤에서 지켜보는 컷",
-        "③ 11~20초 — 두 조각을 저울에 올리는 손",
-        "④ 21~27초 — 96% / 96% 숫자가 뜨는 순간에서 그대로 끝 (원본 27초 컷)"
-      ],
-      "titles": [
-        "저울이 거짓말을 안 한다",
-        "96% 대 96%",
-        "썸도 선수가 칼 들면"
-      ],
-      "titles3": [
-        "저울이 거짓말을 안 한다",
-        "96% 대 96%",
-        "썸도 선수가 칼 들면"
-      ],
-      "subs": [
-        "칼로 정확히 잘라야 한다",
-        "눈대중으로, 한 번에",
-        "저울에 올린다",
-        "96% 대 96%",
-        "비겼다"
-      ],
-      "hash": "#해외밈 #닉디지오바니 #스모 #완벽한한조각 #요리 #반전 #쇼츠 #핑킥",
-      "warn": "영어 대사는 20%만 남기고 나머지는 지워 주세요 — 규칙은 화면만으로 다 보여서 나레이션이 거의 필요 없어요. 위 자막은 한국어 TTS 내레이션이라 TTS 음성과 100% 똑같이 맞춰 주세요(음성=자막 원칙). 원본에 영어 자막이 깔리는 구간은 위쪽 여백에 한국어 자막을 올려 가려 주세요. 숫자(96%)는 원본 화면이 그대로 보이니 자막으로 덮지 마세요.",
-      "srcNote": "Nick DiGiovanni · 0:27 · 조회 381.6만 · 2026.12.06",
-      "date": "2026.12.06",
-      "added": "2026.12.10",
-      "badge": "NEW 12/10",
-      "views": "381.6만",
-      "len": "27초",
-      "shortLen": "27초",
-      "ch": "Nick DiGiovanni",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (해외 웃긴 밈이 한국에서 터진 증거)",
-      "refs": [
-        {
-          "kind": "해외 밈 모음",
-          "ch": "냅북밈",
-          "title": "외국 웃긴 밈 모음 V35",
-          "views": "57.3만",
-          "dur": "2026.08.24 · 15:53",
-          "url": "https://www.youtube.com/watch?v=Jb6C5daHokA"
-        },
-        {
-          "kind": "해외 밈 모음",
-          "ch": "밈모으는고양이",
-          "title": "해외 개웃긴 밈 모음 V1",
-          "views": "4.3만",
-          "dur": "2026.09.04 · 8:27",
-          "url": "https://www.youtube.com/watch?v=sQn7Z8r8pXQ"
-        },
-        {
-          "kind": "해외 밈 레전드",
-          "ch": "밈아카이브",
-          "title": "개웃긴 해외밈 레전드 Xavier 팩폭 모음집 2탄ㅋㅋㅋ",
-          "views": "9.2만",
-          "dur": "2026.05.08 · ?",
-          "url": "https://www.youtube.com/watch?v=W88bxxEY5LQ"
-        }
-      ],
-      "sources": [
-        {
-          "role": "원본",
-          "label": "Nick DiGiovanni · Perfect Slice Challenge (ft. Sumo Wrestler) · 0:27 · 조회 381.6만 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/8nlWfe0Ja7k",
-          "vid": "8nlWfe0Ja7k"
-        }
-      ]
-    },
-    {
-      "id": "kk38",
-      "fmt": "flow",
-      "diff": "⚡ 한 흐름 (클립 2개 · 같은 현장)",
-      "tab": "pingkick",
-      "no": "②",
-      "kind": "kick",
-      "emotion": "놀라움 · 웃음 😮",
-      "title": "토르가 둘 다 안 놓는다 (둠스데이 내한 선물)",
-      "mainTitle": {
-        "l1": "선물을 두 개",
-        "l2": "다 들고 간다"
+      {
+        "label": "빛나는star · 2.6만",
+        "url": "https://www.youtube.com/shorts/WGLrb3nuRqM"
       },
-      "line": "한국 단청 입힌 묠니르·스톰브레이커 — 헴스워스가 둘 다 자기 거라 우긴다",
-      "summary": "2026년 12월 서울에서 열린 〈어벤져스: 둠스데이〉 내한 기자간담회. 크리스 헴스워스·크리스 에반스·케빈 파이기에게 한국 단청 무늬를 입힌 묠니르와 스톰브레이커 실물이 선물로 나왔는데, 헴스워스가 둘 다 쥐고 안 놓으려고 합니다. 옆에서 에반스가 웃고, 현장은 '잇츠 뷰티풀' 한마디로 터져요. 영어를 몰라도 표정만으로 무슨 일인지 보이는 40초라 해외 밈 결로 쓰기 좋습니다.",
-      "cuts": [
-        "① 훅 0~2초 — 두 무기를 다 쥔 손 클로즈업 (누가 가져가는지는 안 보이게)",
-        "② 3~12초 — 헴스워스가 묠니르를 에반스 쪽으로 밀었다가 다시 당기는 컷",
-        "③ 13~25초 — '잇츠 뷰티풀' 리액션과 세 사람 웃음",
-        "④ 26~40초 — 단청 무늬 클로즈업 → 두 사람이 같이 든 사진 컷으로 끝"
-      ],
-      "titles": [
-        "선물을 두 개 다 들고 간다",
-        "토르가 안 놓는다",
-        "한국에서 만든 그거"
-      ],
-      "titles3": [
-        "선물을 두 개 다 들고 간다",
-        "토르가 안 놓는다",
-        "한국에서 만든 그거"
-      ],
-      "subs": [
-        "한국에서 만든 선물",
-        "묠니르랑 스톰브레이커",
-        "둘 다 내 거",
-        "잇츠 뷰티풀"
-      ],
-      "hash": "#어벤져스둠스데이 #크리스헴스워스 #크리스에반스 #토르 #내한 #단청 #해외밈 #쇼츠 #핑킥",
-      "warn": "차분한 남성 TTS를 1.1~1.2배속으로 깔고 원음은 20~30%만 — '잇츠 뷰티풀' 한마디만 살려 주세요. 위 자막은 내레이션이라 TTS 음성과 100% 똑같이 맞춰 주세요(음성=자막 원칙). 선물이 '한국 단청 무늬'라는 설명을 3초 안에 한 줄로 깔아야 이해됩니다. 기자간담회 영상은 언론사 저작권이 있어 프레임·직접 자막·컷 편집을 꼭 넣어 주세요.",
-      "srcNote": "씨네플레이 CINEPLAY 4K 하이라이트 · 4:35 · 조회 4.3만 · 2026.12.07 내한 기자간담회",
-      "date": "2026.12.07",
-      "added": "2026.12.10",
-      "badge": "NEW 12/10",
-      "views": "4.3만",
-      "len": "4:35",
-      "shortLen": "0:40",
-      "ch": "씨네플레이 CINEPLAY",
-      "refTitle": "🔗 한국어 레퍼런스 (같은 내한 현장을 다룬 개인·매체 채널)",
-      "refs": [
-        {
-          "kind": "내한 마무리",
-          "ch": "MTN STAR",
-          "title": "크리스 에반스·크리스 헴스워스·케빈 파이기, 출국길까지 팬서비스 가득! '어벤져스: 둠스데이' 내한 일정 마무리",
-          "views": "2.5만",
-          "dur": "2026.12.08 · 4:35",
-          "url": "https://www.youtube.com/watch?v=Ub3Uyw10H4o"
-        },
-        {
-          "kind": "현장 리액션",
-          "ch": "왓더",
-          "title": "Thor Reported the Weather on the 9 O'Clock News… Japanese Fans F...",
-          "views": "2.1만",
-          "dur": "2026.12.08",
-          "url": "https://www.youtube.com/watch?v=zmGOBxUyRJw"
-        },
-        {
-          "kind": "현장 인터뷰",
-          "ch": "비하인드 BEHIND",
-          "title": "크리스 에반스·크리스 헴스워스, 캡틴·토르 내한 소감? \"현장 열기와 환영 놀라워!\"",
-          "views": "1만",
-          "dur": "2026.12.06",
-          "url": "https://www.youtube.com/watch?v=1gucqS1T6sk"
-        }
-      ],
-      "sources": [
-        {
-          "role": "원본",
-          "label": "씨네플레이 CINEPLAY · 4K 내한 하이라이트 · 4:35 · 조회 4.3만 · 0:00부터",
-          "url": "https://www.youtube.com/watch?v=FKRJNWdFkpw",
-          "vid": "FKRJNWdFkpw"
-        },
-        {
-          "role": "풀영상",
-          "label": "K-Culture NOW by 연합뉴스 · 한글자막 풀영상 · 조회 14.6만",
-          "url": "https://www.youtube.com/watch?v=k_MHxsW-wRo",
-          "vid": "k_MHxsW-wRo"
-        }
-      ]
-    },
-    {
-      "id": "tv27",
-      "fmt": "flow",
-      "diff": "⚡ 한 흐름 (클립 1개 · 대체 클립 링크 포함)",
-      "tab": "pingtv",
-      "no": "③",
-      "kind": "tv",
-      "emotion": "통쾌함 · 웃음 😆",
-      "title": "아빠 친구 등에 올라탔다 (원희 튜브 쟁탈)",
-      "mainTitle": {
-        "l1": "19살이 아빠 친구",
-        "l2": "등에 올라탔다"
+      {
+        "label": "연예정거장 · 12/10",
+        "url": "https://www.youtube.com/shorts/VN5A_mgRE6M"
+      }
+    ]
+  },
+  {
+    "id": "tv1211c",
+    "tab": "pingtv",
+    "no": "③",
+    "date": "2026.12.07",
+    "views": "78만",
+    "likes": "3.8천",
+    "len": "4:51",
+    "srcLabel": "원본 · SBS Entertainment 「69회 선공개 · 카이의 끊임없는 구애」",
+    "srcUrl": "https://www.youtube.com/watch?v=_RIecqOXlLo",
+    "titles": [
+      "카이가 유재석 데려가려고 ㅋㅋ #EXO #카이",
+      "\"엑소 마지막 멤버\" 유재석 ㅋㅋ #유재석 #카이",
+      "세훈이 본 유연석 ㅋㅋ #EXO #틈만나면"
+    ],
+    "hook": "웃긴 포인트: 카이가 '엑소 마지막 멤버' 유재석을 계속 자기네로 데려가려는 구애 — 첫 2초는 카이가 힐끔 보는 표정",
+    "refs": [
+      {
+        "label": "연예파파 · 140",
+        "url": "https://www.youtube.com/watch?v=NOsZlmFCVjw"
       },
-      "line": "튜브 하나 때문에 김종국 등에 올라탄 원희, 그대로 뺏어온다",
-      "summary": "SBS 〈런닝맨〉 830회 '정답! 체포하겠어'에서 아일릿 원희가 김종국·지예은이 잡고 있던 정답 튜브를 빼앗으려고 그대로 등에 올라타요. 지석진이 \"원희야 종국이 거 뺏어!\"라고 외치자 망설임 없이 달려들었고, 멤버들은 \"원희 키즈카페 갔네\", \"악바리 뭐야\"로 폭소했어요. 버스에서 유재석이 \"아빠 친구랑 노는 것 같다\"로 한 번 더 터뜨립니다.",
-      "cuts": [
-        "① 훅 0~2초 — 김종국 등에 올라탄 원희 다리 잡는 손 + \"야 이거 공 안다\" (표정 센 컷만)",
-        "② 3~8초 — 지석진 \"원희야 종국이 거 뺏어!\"",
-        "③ 9~18초 — 등에 업힌 채 튜브로 손 뻗기, \"발을 잡아, 발\"",
-        "④ 19~30초 — 튜브 빼앗는 순간 → \"뺏었다\" \"대박이다\"",
-        "⑤ 31~40초 — \"아빠를 이겼다\" \"아빠 친구가 지네\" 리액션으로 끝"
-      ],
-      "titles": [
-        "아빠 친구 등에 올라탔다",
-        "19살이 이걸 뺏어요",
-        "내려온 표정 좀 보세요"
-      ],
-      "subs": [
-        "야 이거 공 안다.",
-        "원희야 종국이 빼앗아 종국이 거.",
-        "야 근데 진짜 아빠 친구랑 아빠 놀아줘요.",
-        "야 진짜 아빠랑 놀았네.",
-        "야 아빠 친구가 재밌게 놀아준다.",
-        "와 놀이기구다 놀이기구.",
-        "발을 잡아, 발.",
-        "뺏었다.",
-        "아빠를 이겼다.",
-        "아빠 친구가 재밌게 놀아주다가 아빠 친구가 지네."
-      ],
-      "hash": "#런닝맨 #원희 #아일릿 #김종국 #유재석 #한국예능 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "원희의 '아 미친' 발언 장면은 이 편에서 빼기(논란 소지) — 몸싸움·리액션만 씁니다. 김종국 결혼·가족 이야기로 자막 만들지 않기. SBS 클립은 수익 제한(Content ID)될 수 있어 프레임·직접 자막·컷 편집 필수.",
-      "srcNote": "SBS 〈런닝맨〉 830회 · 3:00 · 조회 33.5만 · 2026.12.06 (본방 12/06 일요일)",
-      "date": "2026.12.06",
-      "added": "2026.12.09",
-      "badge": "NEW 12/09",
-      "views": "33.5만 회",
-      "len": "3:00",
-      "shortLen": "0:35",
-      "ch": "런닝맨 - 스브스 공식 채널",
-      "refs": [
-        {
-          "kind": "같은 회차(개인 편집)",
-          "ch": "아이돌캐치",
-          "title": "런닝맨 나오더니 텐션 폭발한 원희",
-          "views": "445만",
-          "dur": "2026.12.06 · 0:26",
-          "url": "https://www.youtube.com/shorts/rVJsrOA9Cms"
-        },
-        {
-          "kind": "같은 회차(반응 컷)",
-          "ch": "재석툰",
-          "title": "원희의 텐션에 감탄한 유재석",
-          "views": "356만",
-          "dur": "2026.12.07",
-          "url": "https://www.youtube.com/shorts/qiNtWpdenzA"
-        },
-        {
-          "kind": "같은 회차(개인기 컷)",
-          "ch": "아이돌 에디션",
-          "title": "런닝맨 나온다고 준비한 원희 개인기ㅋㅋㅋㅋ",
-          "views": "24.5만",
-          "dur": "2026.12.06 · 0:16",
-          "url": "https://www.youtube.com/shorts/t_NEyBEP1_Q"
-        }
-      ],
-      "sources": [
-        {
-          "label": "원본 (런닝맨 공식 · 원희 튜브 쟁탈 · 3:00 · 조회 33.5만)",
-          "url": "https://www.youtube.com/watch?v=OhXhnc0NoaQ",
-          "vid": "OhXhnc0NoaQ"
-        },
-        {
-          "label": "SBS 편집본 (같은 장면 · 3:00 · 조회 47만)",
-          "url": "https://www.youtube.com/watch?v=4pp6zEvLJNE",
-          "vid": "4pp6zEvLJNE"
-        }
-      ]
-    },
-    {
-      "id": "tv29",
-      "fmt": "flow",
-      "diff": "⚡ 한 흐름 (클립 1개 · 대체 클립 링크 포함)",
-      "tab": "pingtv",
-      "no": "④",
-      "kind": "tv",
-      "emotion": "웃음 · 민망 😅",
-      "title": "네 번째로 예쁜 옷 입고 가래 (이서진 플러팅 과외)",
-      "mainTitle": {
-        "l1": "제일 예쁜 옷 말고",
-        "l2": "네 번째로"
+      {
+        "label": "토파리뷰 · 1.8만",
+        "url": "https://www.youtube.com/shorts/JgBDvZr_2V8"
       },
-      "line": "화사한테 플러팅 과외하는 이서진 — '머리 감고 가, 네 번째로 예쁜 옷'",
-      "summary": "SBS 〈무엇이든 해줄지니 – 비서진〉 13회 화사 편. 화사가 '플러팅을 못 한다'고 하자 이서진이 자기 방식을 공개해요. '머리 감고 가', '제일 예쁜 옷 말고 네 번째로 예쁜 옷', '티 나면 안 되니까', '눈빛으로 사랑해'까지 이어지고, 듣던 화사와 스태프가 웃음을 참지 못합니다. 화사는 \"이서진 삼촌이 처음 본다\"며 당황하고, 이 장면이 개인 채널 쇼츠로 246만·296만 뷰까지 돌았어요.",
-      "cuts": [
-        "① 훅 0~2초 — \"제일 예쁜 옷은 입지 마세요\" (이서진 진지한 얼굴)",
-        "② 3~10초 — 화사 \"왜요?\" → \"티 나면 안 되니까\"",
-        "③ 11~22초 — \"머리 감고 가\" (화사 어리둥절)",
-        "④ 23~34초 — \"네 번째로 예쁜 옷\" → \"천천히 보여주고 싶어서\"",
-        "⑤ 35~45초 — \"눈빛으로 사랑해\" → 화사·스태프 폭소로 끝"
-      ],
-      "titles": [
-        "네 번째로 예쁜 옷 입고 가",
-        "제일 예쁜 옷은 입지 마",
-        "눈빛으로 사랑하래"
-      ],
-      "subs": [
-        "제일 예쁜 옷은 입지 마세요.",
-        "네 번째로 예쁜 옷.",
-        "티 나면 안 되니까.",
-        "머리 감고 가.",
-        "눈빛으로 사랑해.",
-        "이서진 삼촌이 처음 본다."
-      ],
-      "hash": "#비서진 #화사 #이서진 #김광규 #SBS예능 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "이서진·화사 관계로 오해할 자막 금지(프로그램 콘셉트). GD·커플 네일 장면은 이 편에서 빼기. 자막은 캡컷 자동 자막으로 원음 한 번 확인하고 그대로 쓰기(음성=자막).",
-      "srcNote": "SBS 〈무엇이든 해줄지니 – 비서진〉 13회 · 8:41 · 조회 45.7만 · 2026.12.06 (본방 12/04)",
-      "date": "2026.12.04",
-      "added": "2026.12.09",
-      "badge": "NEW 12/09",
-      "views": "45.7만 회",
-      "len": "8:41",
-      "shortLen": "0:45",
-      "ch": "SBS Entertainment",
-      "refs": [
-        {
-          "kind": "같은 회차(개인 편집)",
-          "ch": "JAM뷰JAM",
-          "title": "화사에게 합격? 여자들이 줄서는 이서진",
-          "views": "246만",
-          "dur": "2026.12.05 · 0:35",
-          "url": "https://www.youtube.com/shorts/X3ajRLWTiaY"
-        },
-        {
-          "kind": "같은 회차(무대 컷)",
-          "ch": "JAM뷰JAM",
-          "title": "화사 무대에? 최선을 다해 춤을춘 이서진",
-          "views": "296만",
-          "dur": "2026.12.04 · 0:34",
-          "url": "https://www.youtube.com/shorts/AgBBcd-qPAM"
-        },
-        {
-          "kind": "같은 회차(맛집 컷)",
-          "ch": "예능도둑들",
-          "title": "이서진을 놀라게 한 화사의 추천맛집",
-          "views": "229만",
-          "dur": "2026.12.06",
-          "url": "https://www.youtube.com/shorts/PJ7olgRFPqw"
-        }
-      ],
-      "sources": [
-        {
-          "label": "원본 (SBS Entertainment · 화사 편 플러팅 컷 · 8:41 · 조회 45.7만)",
-          "url": "https://www.youtube.com/watch?v=J-NdqNaj6Pc",
-          "vid": "J-NdqNaj6Pc"
-        },
-        {
-          "label": "짧은 버전 (SBS · T서진 컨설팅 · 2:40 · 조회 63만)",
-          "url": "https://www.youtube.com/watch?v=HQVlHq46GBY",
-          "vid": "HQVlHq46GBY"
-        }
-      ]
-    },
-    {
-      "id": "tv21",
-      "tab": "pingtv",
-      "no": "⑤",
-      "kind": "tv",
-      "fmt": "compare",
-      "diff": "🔥 비교 컷 (2개 + 인트로)",
-      "sfx": "화면 3개 바뀔 때 '컷' 소리 · 후렴 비트에 맞춰 컷 · 가사 자막 없이 동작만",
-      "emotion": "신기함 😮",
-      "title": "한국말 몰라도 따라함 (아일릿 3국 반응)",
-      "mainTitle": {
-        "l1": "이 노래 하나로",
-        "l2": "세 나라 반응"
+      {
+        "label": "K-Star Pulse · 108",
+        "url": "https://www.youtube.com/watch?v=6Xxo83zL-GY"
+      }
+    ]
+  },
+  {
+    "id": "kk1211a",
+    "tab": "pingkick",
+    "no": "①",
+    "date": "2026.12.07",
+    "views": "2,816.8만",
+    "likes": "13.7만",
+    "len": "16초",
+    "srcLabel": "원본 · Zach King 「Construction site fail」",
+    "srcUrl": "https://www.youtube.com/shorts/SQTddosKEa8",
+    "titles": [
+      "100년 된 장난 그대로 해봄 ㅋㅋ #잭킹 #해외밈",
+      "건설현장 사고인 줄 알았는데 ㅋㅋ #ZachKing #밈",
+      "쇠파이프 소리에 다들 뒤돌아봄 ㅋㅋ #잭킹 #웃긴영상"
+    ],
+    "hook": "웃긴 포인트: 100년 된 스턴트를 그대로 재현 — 쇠파이프 떨어지는 소리로 웃음 터짐. 첫 2초는 파이프 떨어지는 장면",
+    "refs": [
+      {
+        "label": "현실 버그 · 12/10",
+        "url": "https://www.youtube.com/shorts/mbk9nNTnsXY"
       },
-      "line": "한국 음방 → 일본 콜라보 → 유럽 교실, 똑같이 따라 부름",
-      "summary": "아일릿의 같은 곡이 이번 주에도 음악방송 5관왕을 하면서, 한국 음방·일본 AKB48 콜라보·유럽 초등학교 교실에서 똑같이 따라 불리는 장면을 3단으로 붙여요. 유럽 교실 영상은 \"유럽 초딩 수백 명 홀린 한국 노래\" 쇼츠로 363만 뷰가 났어요.",
-      "cuts": [
-        "① 훅 0~2초 — 유럽 교실 함성만 먼저 (아래 인트로 전용 컷)",
-        "② 한국 음악중심 후렴 0:00~0:10 (3:16 클립 기준)",
-        "③ AKB48 콜라보 쇼츠 후렴 10초",
-        "④ 유럽 교실 2~9초 — 훅에 쓴 0~2초는 다시 쓰지 않기",
-        "마지막 2초: 세 화면 동시 분할 · 쇼츠 0:35"
-      ],
-      "titles": [
-        "한국말 몰라도 따라함",
-        "유럽 애들이 부른 노래"
-      ],
-      "subs": [
-        "한국에서 먼저",
-        "일본에서도",
-        "유럽 교실에서도",
-        "같은 동작",
-        "같은 후렴",
-        "한국말 모르는데",
-        "다 따라함"
-      ],
-      "hash": "#아일릿 #ILLIT #음악중심 #AKB48 #케이팝 #릴레이댄스 #쇼츠 #핑티비",
-      "warn": "음악·안무 저작권은 수익 제한 처리, 가사 자막 금지 — 동작·표정만. 팬덤이 민감하니 \"표절·논란\" 뉘앙스 금지(사실 근거 없음). 제목에 곡명은 넣지 않기.",
-      "srcNote": "MBCkpop 음악중심 261205 3:16 (조회 711,329) + AKB48 쇼츠 292만 + 인트로 유럽 교실 · 쇼츠 0:35",
-      "date": "2026.12.05",
-      "views": "71.1만 / 292만",
-      "len": "3:16 / 0:10",
-      "ch": "MBCkpop / AKB48",
-      "sources": [
-        {
-          "role": "원본 A",
-          "label": "MBCkpop 〈쇼! 음악중심〉261205 · 3:16 · 조회 711,329 · 19시간 전",
-          "url": "https://www.youtube.com/watch?v=Kjw8Mggqyoc",
-          "start": 0,
-          "vid": "Kjw8Mggqyoc"
-        },
-        {
-          "role": "원본 C",
-          "label": "AKB48 콜라보 버전 쇼츠 · 292만 · 2일 전",
-          "url": "https://www.youtube.com/shorts/T8XWIN70irE"
-        }
-      ],
-      "introSource": {
-        "label": "유럽 초딩 수백명 홀린 한국 노래 · 363만 · 6일 전 · 0~2초 교실 함성",
-        "url": "https://www.youtube.com/shorts/k8IwxhnpXKg"
+      {
+        "label": "밈아카이브 · 8.2만",
+        "url": "https://www.youtube.com/shorts/QPFtqqNeYRI"
       },
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
-      "refs": [
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "올댓뮤직",
-          "title": "유럽 초딩 수 백명 홀린 한국 노래.",
-          "views": "388.7만",
-          "dur": "2026.11.29",
-          "url": "https://www.youtube.com/shorts/k8IwxhnpXKg"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "죄와돌",
-          "title": "아일릿 체포하겠어 추는 칸예 딸 #아일릿 #illit #칸예웨스트 #체포하겠어",
-          "views": "293.8만",
-          "dur": "2026.11.27",
-          "url": "https://www.youtube.com/shorts/ny4TdSy9wac"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "원초적개그",
-          "title": "해외서 터진 체포하겠어 춤",
-          "views": "13.7만",
-          "dur": "2026.12.01",
-          "url": "https://www.youtube.com/shorts/PixVIkQYf74"
-        }
-      ]
-    },
-    {
-      "id": "tv23",
-      "tab": "pingtv",
-      "no": "⑥",
-      "kind": "tv",
-      "fmt": "comment",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "sfx": "21:00 유재석 표정부터 바로 시작 · 발언 시작 전 0.5초 멈춤 · 원음 그대로, BGM은 깔지 않기",
-      "emotion": "통쾌함 😎",
-      "title": "유재석이 참다가 함 (깡촌캉스2 EP.3)",
-      "mainTitle": {
-        "l1": "학부모 민원 얘기에",
-        "l2": "유느님이 한마디"
+      {
+        "label": "숏랭커 · 4.9만",
+        "url": "https://www.youtube.com/shorts/3iU-9BA2ybk"
+      }
+    ]
+  },
+  {
+    "id": "kk1211b",
+    "tab": "pingkick",
+    "no": "②",
+    "date": "2026.12.06",
+    "views": "401.4만",
+    "likes": "5.6만",
+    "len": "27초",
+    "srcLabel": "원본 · Nick DiGiovanni 「Perfect Slice Challenge (ft. Sumo Wrestler)」",
+    "srcUrl": "https://www.youtube.com/shorts/8nlWfe0Ja7k",
+    "titles": [
+      "스모 선수랑 케이크 반 가르기 ㅋㅋ #닉디지오바니 #해외밈",
+      "저울이 거짓말 안 함 ㅋㅋ #완벽한한조각 #해외밈",
+      "50:50 나온 순간 ㅋㅋ #해외밈 #신기한영상"
+    ],
+    "hook": "웃긴 포인트: 스모 선수와 케이크 반 가르기 대결, 5번째에 정확히 반 — 첫 2초는 칼 들고 겨누는 장면",
+    "refs": [
+      {
+        "label": "심픽스 · 1.8만",
+        "url": "https://www.youtube.com/shorts/GS-AML8sYAQ"
       },
-      "line": "운동회 소음 민원에 유재석이 처음 꺼낸 소신발언",
-      "summary": "보령 시골집 둘째 날, 중간에 운동회 소음 민원 이야기가 나오고 유재석이 \"안 하던 소신발언\"을 해요. 댓글 최상위에 \"유느 소신발언 처음 들어봄\"(1.2천), \"운동회 시끄럽다고 민원 넣었다는 말에 유느님의 개념있는 한마디\"(2.2천)가 붙었어요.",
-      "cuts": [
-        "21:00~21:19 — 어르신이 '운동회 뛰어놓고 민원 넣었다'는 얘기에 유재석 \"막 민원을 넣으시고… 나 진짜 정이 없어진 거 같아요. 우리나라에\" (자막 패널 실측)",
-        "발언 끝난 21:19 뒤 10초에 '여러분 생각은?' 질문 자막",
-        "쇼츠 0:35 = 발언 20초 + 질문 자막 10초 + 엔딩"
-      ],
-      "titles": [
-        "유재석이 참다가 함",
-        "운동회 민원에 한마디"
-      ],
-      "subs": [
-        "운동회 뛰어놓고",
-        "민원을 넣으시고",
-        "정이 없어진 거 같아요",
-        "우리나라에",
-        "여러분 생각은?"
-      ],
-      "hash": "#깡촌캉스 #유재석 #이동욱 #이상이 #뜬뜬 #한국예능 #소신발언 #쇼츠 #핑티비",
-      "warn": "학부모·교사·주민 누구도 편들어 비난하는 톤 금지. 유재석 발언은 원문 그대로만 쓰고 요약·각색하지 않기(이 채널은 원문 규칙).",
-      "srcNote": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · 조회 3,017,087 · 쇼츠 0:35",
-      "date": "2026.12.05",
-      "views": "302만 회",
-      "len": "1:51:18",
-      "ch": "뜬뜬",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · 조회 3,017,087 · 좋아요 29,021 · 댓글 2,527",
-          "url": "https://www.youtube.com/watch?v=2Lk0ACQBQ1U",
-          "start": 1260,
-          "vid": "2Lk0ACQBQ1U"
-        }
-      ],
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
-      "refs": [
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "미디어온",
-          "title": "식당에 10분 늦는다 하자 돌아온 충청도식 시간 계산법 #유재석 #이상이 #남창희 #깡촌캉스",
-          "views": "36만",
-          "dur": "2026.12.04",
-          "url": "https://www.youtube.com/shorts/GzC7NuqWRRM"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "잘생긴 유재석",
-          "title": "웃길 의도가 없는데 웃긴 이상이 ㅋㅋㅋ #깡촌캉스2",
-          "views": "55만",
-          "dur": "2026.11.21",
-          "url": "https://www.youtube.com/shorts/HqhW8IzxgRs"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "유느님",
-          "title": "깡촌캉스2 이동욱 하이라이트",
-          "views": "75만",
-          "dur": "2026.11.21",
-          "url": "https://www.youtube.com/shorts/FXZb0R7BGfo"
-        }
-      ]
-    },
-    {
-      "id": "tv25",
-      "tab": "pingtv",
-      "no": "⑦",
-      "kind": "tv",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개 + 인트로)",
-      "sfx": "전화 거는 장면에 '뚜루루' · 대답 뒤 0.5초 멈췄다가 '계산이 안 됨' 자막",
-      "emotion": "웃음 😆",
-      "title": "10분 늦는다니까 (충청도식 계산법)",
-      "mainTitle": {
-        "l1": "10분 늦는다 하니",
-        "l2": "돌아온 대답이"
+      {
+        "label": "LaughTori · 50:50",
+        "url": "https://www.youtube.com/shorts/r8sBfkVmfGw"
       },
-      "line": "\"식당에 10분 늦는다\"고 했더니 돌아온 계산법",
-      "summary": "\"식당에 10분 늦는다\"고 했더니 충청도식 시간 계산법으로 돌아오는 대답이에요. 이상이 특유의 무표정·느린 말투로 계산이 굴러가서 웃음이 터지는 장면이고, 같은 회차에서 이상이 관련 쇼츠가 54만·20만 뷰로 따로 돌았어요.",
-      "cuts": [
-        "1:29:29~1:30:23 — 예약 전화 \"2시 20분에 예약했는데 10분 정도 늦을 거 같아서\" → \"그러면 40분쯤 오시는구나\" (자막 패널 실측)",
-        "참고: 46:50 \"이상이 왤케 귀여움\" 댓글이 붙은 장면은 같은 인물 후반 컷으로 활용",
-        "쇼츠 0:30"
-      ],
-      "titles": [
-        "10분 늦는다니까",
-        "충청도식 계산법"
-      ],
-      "subs": [
-        "2시 20분에 예약했는데",
-        "10분 정도 늦어요",
-        "그러면 40분쯤",
-        "오시는구나",
-        "계산이 안 됨"
-      ],
-      "hash": "#깡촌캉스 #이상이 #유재석 #충청도 #뜬뜬 #한국예능 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "사투리를 희화화하는 톤 금지 — '지역'이 아니라 '이 사람의 계산법'으로 웃기기. 19만 쇼츠와 컷이 겹치지 않게 뒤에 리액션 5초 더 붙이기.",
-      "srcNote": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · 조회 3,017,087 · 쇼츠 0:30",
-      "date": "2026.12.05",
-      "views": "302만 회",
-      "len": "1:51:18",
-      "ch": "뜬뜬",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "뜬뜬 깡촌캉스2 EP.3 · 1:51:18 · \"10분 늦는다\" 구간",
-          "url": "https://www.youtube.com/watch?v=2Lk0ACQBQ1U"
-        }
-      ],
-      "introSource": {
-        "label": "아무것도 모르는 이상이 때문에 폭발한 이동욱 · 7.9만 · 0~2초 이상이 무표정",
-        "url": "https://www.youtube.com/shorts/VrQi6ZZlbak"
+      {
+        "label": "청포도에이드한잔",
+        "url": "https://www.youtube.com/shorts/EPd5IvdlWDs"
+      }
+    ]
+  },
+  {
+    "id": "kk1211c",
+    "tab": "pingkick",
+    "no": "③",
+    "date": "2026.12.09",
+    "views": "295.6만",
+    "likes": "4.3만",
+    "len": "33초",
+    "srcLabel": "원본 · Nick DiGiovanni 「More $1 Kitchen Gadgets」",
+    "srcUrl": "https://www.youtube.com/shorts/BK2vRTanzY4",
+    "titles": [
+      "1달러 주방도구 다 써봄 ㅋㅋ #닉디지오바니 #해외밈",
+      "이게 1달러라고? ㅋㅋ #주방용품 #해외밈",
+      "1달러짜리 쓰는 순간 ㅋㅋ #해외밈 #신기한영상"
+    ],
+    "hook": "웃긴 포인트: 1달러짜리 주방도구를 하나씩 써보는 구성 — 첫 2초는 제일 황당한 도구부터",
+    "refs": [
+      {
+        "label": "다있소 · 7.4천",
+        "url": "https://www.youtube.com/shorts/Lkml8qrXD6Q"
       },
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
-      "refs": [
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "미디어온",
-          "title": "식당에 10분 늦는다 하자 돌아온 충청도식 시간 계산법 #유재석 #이상이 #남창희 #깡촌캉스 #shorts",
-          "views": "36만",
-          "dur": "2026.12.04",
-          "url": "https://www.youtube.com/shorts/GzC7NuqWRRM"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "잘생긴 유재석",
-          "title": "웃길 의도가 없는데 웃긴 이상이 ㅋㅋㅋ #깡촌캉스2",
-          "views": "55만",
-          "dur": "2026.11.21",
-          "url": "https://www.youtube.com/shorts/HqhW8IzxgRs"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "방구석방송반",
-          "title": "10분 늦는다고 전화했더니 충청도식 10분 추가 증정",
-          "views": "1.3만",
-          "dur": "2026.12.06",
-          "url": "https://www.youtube.com/shorts/K8iPENpm3cw"
-        }
-      ]
-    },
-    {
-      "id": "tv5",
-      "tab": "pingtv",
-      "no": "⑧",
-      "kind": "tv",
-      "emotion": "놀라움 😮",
-      "title": "만 3세 멘사가 열 살에 대학 강의 ㄷㄷ",
-      "mainTitle": {
-        "l1": "만 3세 멘사",
-        "l2": "열 살에 대학 강의"
+      {
+        "label": "왜그럴까 · 1달러 도구",
+        "url": "https://www.youtube.com/shorts/wnn9-wSqxHs"
       },
-      "line": "세 살 멘사가 열 살에 대학 강의 들으러 갔어요",
-      "summary": "세 살에 최연소 멘사 회원이 된 아이가 열 살에 대학 강의실에 갔어요. 설명을 듣던 전문가가 \"이 친구의 설명 방식도 인상 깊다\"고 했어요.",
-      "trims": [
-        {
-          "at": "02:55~03:05",
-          "what": "대학 강의실에 열 살",
-          "hot": false
-        },
-        {
-          "at": "05:33~05:38",
-          "what": "로켓 화면 보는 아이 얼굴 (첫 2초)",
-          "hot": true
-        },
-        {
-          "at": "07:26~07:38",
-          "what": "전문가 \"설명도 잘하네\"",
-          "hot": false
-        },
-        {
-          "at": "09:28~09:36",
-          "what": "\"아, 선생님이시구나\"",
-          "hot": false
-        },
-        {
-          "at": "09:36~09:42",
-          "what": "공책에 문제 푸는 손",
-          "hot": false
-        }
-      ],
-      "titles": [
-        "만 3세 멘사가 열 살에 대학 강의 ㄷㄷ",
-        "교수가 \"설명도 잘하네\" 한 그 강의실"
-      ],
-      "subs": [
-        "대학교에 만 열 살이",
-        "만 3세 최연소 멘사",
-        "설명도 잘하네",
-        "설명한 방식도 인상 깊어요",
-        "아 선생님이시구나"
-      ],
-      "hash": "#영재발굴단 #천문학영재 #영재 #멘사 #SBS #우와한비디오 #한국예능 #쇼츠 #핑티비",
-      "warn": "아이 실명·학교는 쓰지 않기",
-      "srcNote": "SBS 〈영재발굴단 더 사이언티스트〉· 14:57 · 좋아요 657 · 쇼츠 0:38",
-      "date": "2026.12.03",
-      "views": "24만 회",
-      "len": "14:57",
-      "shortLen": "0:38",
-      "ch": "우와한 비디오 (SBS)",
-      "refs": [
-        {
-          "kind": "같은 포맷(영재 쇼츠)",
-          "ch": "우주대빅잼",
-          "title": "3살에 멘사 들어간 영재가 나오는 미친 프로그램 ㄷㄷ",
-          "views": "7,359",
-          "dur": "2026.11.28",
-          "url": "https://www.youtube.com/shorts/8CZZ42gMwl4"
-        },
-        {
-          "kind": "같은 회차(크리에이터 편집)",
-          "ch": "왜그랬을까",
-          "title": "교수에게 질문한 10살 천문학 영재 은우 #영재발굴단 #SBS",
-          "views": "15.3만",
-          "dur": "2026.12.04",
-          "url": "https://www.youtube.com/shorts/UpiYF_USWW8"
-        },
-        {
-          "kind": "같은 회차(크리에이터 편집)",
-          "ch": "드라마봤니? | 드봤📺",
-          "title": "10살이 수능 문제를 푼다? 풀다가 멈칫한 진짜 이유 #영재발굴단 #SBS",
-          "views": "36.9만",
-          "dur": "2026.12.04",
-          "url": "https://www.youtube.com/shorts/9pNKCQjTZZg"
-        }
-      ],
-      "sources": [
-        {
-          "label": "원본 (우와한 비디오 · 14:57)",
-          "url": "https://www.youtube.com/watch?v=KgFma2VGWY8",
-          "start": 333,
-          "vid": "KgFma2VGWY8"
-        }
-      ]
-    },
-    {
-      "id": "tv8",
-      "tab": "pingtv",
-      "no": "⑨",
-      "kind": "tv",
-      "emotion": "웃음 😆",
-      "title": "박정수 \"그 건물 제 거예요\" ㅋㅋ",
-      "mainTitle": {
-        "l1": "그 건물 제 거예요",
-        "l2": "박정수 담담한 정정"
-      },
-      "line": "유재석이 \"지어줬다며요?\" 묻자 박정수가 정정했어요",
-      "summary": "유재석이 \"감독님한테 건물 지어 주셨다며요?\"라고 묻자, 박정수가 \"아뇨, 그 건물 제 거예요\"라고 담담하게 바로잡았어요. 이어서 \"등기를 빨리 하라고 하더라\"는 말에 스튜디오가 터졌어요.",
-      "trims": [
-        {
-          "at": "08:04~08:12",
-          "what": "박정수 \"작업실을 만들어 주셨어\"",
-          "hot": false
-        },
-        {
-          "at": "08:12~08:16",
-          "what": "유재석 \"감독님한테 지어 주셨다며요?\" (첫 2초)",
-          "hot": true
-        },
-        {
-          "at": "08:20~08:24",
-          "what": "\"그 건물 제 거예요\"",
-          "hot": false
-        },
-        {
-          "at": "08:42~08:56",
-          "what": "\"등기를 빨리 하라고\" → 웃음",
-          "hot": false
-        },
-        {
-          "at": "09:13~09:20",
-          "what": "\"돈만 갖고 와\" 마무리",
-          "hot": false
-        }
-      ],
-      "titles": [
-        "박정수 \"그 건물 제 거예요\" ㅋㅋ",
-        "\"감독님한테 건물 지어줬다며요?\" 박정수 반응"
-      ],
-      "subs": [
-        "감독님한테 건물을 지어 주셨다며요?",
-        "작업실을 만들어 주셨어",
-        "그 건물 제 거예요",
-        "등기를 빨리 하라고",
-        "돈만 갖고 와"
-      ],
-      "hash": "#유퀴즈온더블럭 #박정수 #정을영 #유재석 #FLEX #한국예능 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "정을영 감독 부부 얘기로 번지지 말기",
-      "srcNote": "디글 〈유 퀴즈 온 더 블럭〉· 19:30 · 조회 129만 · 쇼츠 0:40",
-      "date": "2026.12.03",
-      "views": "129만 회",
-      "len": "19:30",
-      "shortLen": "0:40",
-      "ch": "디글 :Diggle",
-      "sources": [
-        {
-          "label": "원본 (디글 · 19:30 · 조회 1,297,784)",
-          "url": "https://www.youtube.com/watch?v=cQEY8LrQyCA",
-          "start": 476,
-          "vid": "cQEY8LrQyCA"
-        }
-      ]
-    },
-    {
-      "id": "tv19",
-      "tab": "pingtv",
-      "no": "⑩",
-      "kind": "tv",
-      "fmt": "rank3",
-      "diff": "🔥 랭킹 컷 (3개 + 인트로)",
-      "sfx": "순위 바뀔 때 '띠링' · 15:20 뒤 웃음소리는 줄이지 않기",
-      "emotion": "웃픈 웃음 😆",
-      "title": "밥 먹다가 우는 남자 (침착맨 미생물 밥)",
-      "mainTitle": {
-        "l1": "미생물한테",
-        "l2": "밥 줬더니"
-      },
-      "line": "마녀스프 먹고 표정 무너지다 결국 우는 18분",
-      "summary": "침착맨이 '미생물'(유산균) 밥이라고 부르는 마녀스프를 직접 만들어 먹으면서 표정이 점점 어두워지고 결국 밥 먹다가 우는 18분이에요. 채널이 날짜별 먹방을 모아 만든 편이라 댓글에 \"돌아온 식욕감퇴 먹방\"이 달렸어요.",
-      "cuts": [
-        "#3 2:08 — 미생물 그래프가 냥이 모양이라는 댓글 (화면 자막 그래프 구간)",
-        "#2 4:59 — \"말투 왤케 미생물 같음\" (먹는 말투)",
-        "#1 15:20~15:27 — \"지금 미생물은 신났어요\" (자막 패널에서 실제 시작 초 확인)",
-        "쇼츠 0:42"
-      ],
-      "titles": [
-        "밥 먹다가 우는 남자",
-        "미생물 밥 먹고 울음"
-      ],
-      "subs": [
-        "미생물 밥",
-        "오늘은 좀 낫겠지",
-        "한 입",
-        "표정이 왜 그래",
-        "그래프도 냥이야",
-        "말투까지 미생물",
-        "다른 미생물들은",
-        "신났어유",
-        "얼굴 감싸쥐고"
-      ],
-      "hash": "#침착맨 #미생물밥 #마녀스프 #먹방 #웃픈영상 #한국예능 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "건강·식단 조언으로 읽히지 않게 — 자기 몸·자기 밥 얘기로만. 15:20 대사 뒤 표정은 프레임으로 한 번 확인하고, 앞뒤 5초는 자막 최소화(웃음소리 살리기).",
-      "srcNote": "침착맨 · 18:07 · 조회 1,115,873 · 쇼츠 0:42",
-      "date": "2026.12.01",
-      "views": "111만 회",
-      "len": "18:07",
-      "ch": "침착맨",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "침착맨 · 18:07 · 조회 1,115,873 · 좋아요 4,854",
-          "url": "https://www.youtube.com/watch?v=0rAM6avf2lA",
-          "start": 128,
-          "vid": "0rAM6avf2lA"
-        }
-      ],
-      "introSource": {
-        "label": "수프 매너 · 1,413만 · 1개월 전 · 0~2초 수저 떠는 손만",
-        "url": "https://www.youtube.com/shorts/tCt6lY8KHhE"
-      },
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠",
-      "refs": [
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "침착맨",
-          "title": "수프 매너",
-          "views": "1,413만",
-          "dur": "1개월 전",
-          "url": "https://www.youtube.com/shorts/tCt6lY8KHhE"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "유지만 yuziman",
-          "title": "마녀스프는 이 영상으로 종결합니다",
-          "views": "431만",
-          "dur": "2023.11.27",
-          "url": "https://www.youtube.com/shorts/A56DNtPNvjk"
-        },
-        {
-          "kind": "한국어 레퍼런스",
-          "ch": "침착맨",
-          "title": "맛있었다 오늘 밥은…",
-          "views": "68만",
-          "dur": "2026.11.30",
-          "url": "https://www.youtube.com/shorts/rRNZCUiHf4E"
-        }
-      ]
-    },
-    {
-      "id": "tv3",
-      "tab": "pingtv",
-      "no": "⑪",
-      "kind": "tv",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "title": "아이브가 10억인 줄 알고 뜯은 상자",
-      "mainTitle": {
-        "l1": "\"10억?!\" 아이브",
-        "l2": "상장 보고 빵 터짐"
-      },
-      "line": "선물 상자 열자마자 \"10억?!\" 외친 아이브",
-      "summary": "5주년 선물 상자를 열자 아이브가 숫자를 세다가 \"10억?!\"이라고 외쳤어요. 그런데 상장엔 \"5억 원 상당의 우정\"이라고 적혀 있었고, \"현금으로는 환급 안 된다\"는 줄까지 읽고 다 같이 빵 터졌어요.",
-      "trims": [
-        {
-          "at": "32:50~32:57",
-          "what": "상자 열자마자 \"허억?! 10억?!\"",
-          "hot": true
-        },
-        {
-          "at": "32:57~33:07",
-          "what": "\"5억 원 상당의 우정\" 상장 클로즈업",
-          "hot": false
-        },
-        {
-          "at": "33:07~33:15",
-          "what": "상장 읽다 다 같이 빵 터짐",
-          "hot": false
-        }
-      ],
-      "titles": [
-        "아이브가 10억인 줄 알고 뜯은 상자",
-        "5억인 줄 알았던 아이브 상장 반전"
-      ],
-      "subs": [
-        "허억?! 뭐야?",
-        "일 십 백 천 만 억?! 10억?!",
-        "5억 원 상당의 우정",
-        "현금으로 환급되지 않으며",
-        "우정으로만 교환이 가능합니다"
-      ],
-      "hash": "#IVE #아이브 #5주년 #HappyIVEday #데뷔5주년 #회식 #아이돌 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "5억은 진짜 돈이 아니라 우정 상장!",
-      "srcNote": "IVE 공식 〈HAPPY IVE DAY〉· 36:16 · 조회 26만 · 쇼츠 0:28",
-      "date": "2026.12.01",
-      "views": "26만 회",
-      "len": "36:16",
-      "shortLen": "0:28",
-      "ch": "IVE (스타쉽)",
-      "refs": [
-        {
-          "kind": "같은 장면(5억 상장) · 아직 안 터짐",
-          "ch": "덕ing",
-          "title": "데뷔 5주년 기념으로 5억 받은 아이브? #아이브",
-          "views": "2.6만",
-          "dur": "2026.12.03",
-          "url": "https://www.youtube.com/shorts/Twt9Y_IGPFA"
-        },
-        {
-          "kind": "같은 주·같은 그룹",
-          "ch": "아이브아카이브",
-          "title": "아이브 리즈 익명 편지도 못 숨긴 말투",
-          "views": "13.7만",
-          "dur": "2026.12.02",
-          "url": "https://www.youtube.com/shorts/uQZOBGykUvU"
-        },
-        {
-          "kind": "같은 소재(5주년 라이브)",
-          "ch": "아이브모음",
-          "title": "[아이브] 5주년 라이브에서 해명할 게 있는 레이",
-          "views": "4.2만",
-          "dur": "2026.12.05",
-          "url": "https://www.youtube.com/shorts/AL5aGX89Sps"
-        }
-      ],
-      "sources": [
-        {
-          "label": "원본 롱폼 (IVE 공식 · 36:16 · 조회 26만 · 좋아요 9.1천 · 댓글 551)",
-          "url": "https://www.youtube.com/watch?v=w364KYdm2bg",
-          "start": 0,
-          "vid": "w364KYdm2bg"
-        },
-        {
-          "role": "같은 장면 쇼츠",
-          "label": "5주년 당일 공식 쇼츠 (0:33 · 좋아요 2.7만 · 댓글 649)",
-          "url": "https://www.youtube.com/shorts/WlR6Huc4pVM",
-          "start": 0,
-          "vid": "WlR6Huc4pVM"
-        }
-      ]
-    },
-    {
-      "id": "tv6",
-      "tab": "pingtv",
-      "no": "⑫",
-      "kind": "tv",
-      "emotion": "웃음 😆",
-      "title": "김우빈 17년 전 최악의 모자 썰 ㅋㅋ",
-      "mainTitle": {
-        "l1": "17년 전 그 모자",
-        "l2": "김우빈이 꺼냈다 ㅋㅋ"
-      },
-      "line": "17년 전 쓴 모자가 옆 사람 이마를 계속 때렸대요",
-      "summary": "17년 전 술자리에서 김우빈이 쓴 넓은 챙 모자가 옆 사람을 계속 때려서 이마에 빨간 자국이 남았대요. 장도연이 그 자리를 기억 못 하자 김우빈이 직접 꺼냈어요.",
-      "trims": [
-        {
-          "at": "07:20~07:22",
-          "what": "장도연 쳐다보며 \"누나 저 기억 안 나세요?\"",
-          "hot": true
-        },
-        {
-          "at": "08:34~08:40",
-          "what": "\"17년 전이에요\"",
-          "hot": false
-        },
-        {
-          "at": "09:37~09:50",
-          "what": "\"그때 평생 솔로라고 하셨는데\"",
-          "hot": false
-        },
-        {
-          "at": "10:57~11:10",
-          "what": "손으로 모자 챙 넓이 그리기",
-          "hot": false
-        },
-        {
-          "at": "11:35~11:47",
-          "what": "모자 챙이 옆 사람을 계속 때린 썰",
-          "hot": false
-        }
-      ],
-      "titles": [
-        "김우빈 17년 전 최악의 모자 썰 ㅋㅋ",
-        "김우빈이 장도연한테 17년 만에 꺼낸 말"
-      ],
-      "subs": [
-        "누나 저 기억 안 나세요?",
-        "17년 전이에요",
-        "그때 평생 솔로라고 하셨는데",
-        "챙이 넓은 모자를 쓰고 오셨어요",
-        "옆 사람을 계속 때렸어요",
-        "빨간 자국이 남았어요"
-      ],
-      "hash": "#살롱드립 #김우빈 #장도연 #TEO테오 #한국예능 #토크쇼 #웃긴영상 #쇼츠 #핑티비",
-      "warn": "김우빈·신민아 사생활 얘기는 빼기",
-      "srcNote": "TEO 테오 〈살롱드립〉EP.166 · 39:37 · 조회 185만 · 쇼츠 0:45",
-      "date": "2026.12.01",
-      "views": "185만 회",
-      "len": "39:37",
-      "shortLen": "0:45",
-      "ch": "TEO 테오",
-      "refs": [
-        {
-          "kind": "같은 회차(크리에이터 편집)",
-          "ch": "예능이지",
-          "title": "「누나 저 기억 안 나세요?」 김우빈만 아는 장도연 17년 전 한마디ㅋㅋ",
-          "views": "3.8만",
-          "dur": "2026.12.01",
-          "url": "https://www.youtube.com/shorts/RIoUKFNl45Q"
-        },
-        {
-          "kind": "같은 회차(크리에이터 편집)",
-          "ch": "1분순삭",
-          "title": "줴줴이야 쓰는 김우빈에게 기겁하는 장도연",
-          "views": "8.6만",
-          "dur": "2026.12.01",
-          "url": "https://www.youtube.com/shorts/TGqaCgGMUQ0"
-        }
-      ],
-      "sources": [
-        {
-          "label": "원본 (TEO 테오 · 39:37 · 조회 1,853,626 · 좋아요 11,882)",
-          "url": "https://www.youtube.com/watch?v=djML5JW7a6o",
-          "start": 440,
-          "vid": "djML5JW7a6o"
-        }
-      ]
-    },
-    {
-      "id": "kk27",
-      "no": "⑨",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "emotion": "웃음 😆",
-      "title": "집주인이 돌아왔다 (잭 킹 · 홈얼론 편)",
-      "mainTitle": {
-        "l1": "감자튀김 위에",
-        "l2": "사람이 있다"
-      },
-      "line": "거대 감자튀김 세트 위로 몰래 기어오르는데 — 문이 열린다",
-      "summary": "잭 킹이 '홈얼론' 주인공 맥컬리 컬킨과 함께 만든 실사 세트 영상이에요. 사람 키보다 큰 감자튀김 세트 조형물 위로 줄무늬 죄수복을 입은 남자가 몰래 기어오르고, 그 순간 집 문이 열리면서 맥컬리가 큰 음료를 들고 나옵니다. 문 앞에서 사람이 굳어버리는 장면까지 25초 안에 끝나서, 영어를 한 글자도 못 읽어도 무슨 일인지 바로 보여요.",
-      "cuts": [
-        "0:00~0:06 감자튀김 위로 기어오르는 컷 (도둑 다리·손 클로즈업)",
-        "0:06~0:12 문이 열리고 맥컬리가 나오는 순간",
-        "마지막 2초 문 열린 화면만 맨 앞 인트로로 한 번 더 (누가 나오는지는 안 보이게)"
-      ],
-      "titles": [
-        "집주인이 돌아옴",
-        "감자튀김 위의 남자"
-      ],
-      "titles3": [
-        "집주인이 돌아옴",
-        "감자튀김 위의 남자",
-        "저 문 뒤에 누가 있게"
-      ],
-      "subs": [
-        "감자튀김 위로 몰래",
-        "문이 열렸다",
-        "집주인이 왔다",
-        "도둑이 굳었다"
-      ],
-      "hash": "#해외밈 #잭킹 #ZachKing #홈얼론 #반전 #영화패러디 #쇼츠 #핑킥",
-      "warn": "잭 킹 영상은 세트 연출이 전부라 중간에 다른 각도 컷이 섞여 있어요. 문 열리는 순간을 기준으로 앞뒤만 붙이고, 원본에 영어 자막이 뜨는 구간은 위쪽 여백에 한글 자막을 올려 가려 주세요. (원본 25초 그대로 써도 됨)",
-      "srcNote": "Zach King · 조회 1,166.6만 · 2026.12.01 · 25초",
-      "date": "2026.12.01",
-      "views": "1,166.6만",
-      "len": "25초",
-      "ch": "Zach King",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "Zach King · 조회 1,166.6만 · 2026.12.01 · 25초 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/kc2J5-898aA"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "숏랭커",
-          "title": "역대급 짜릿한 버저비터",
-          "views": "80.3만",
-          "dur": "2026.11.26 · 47초",
-          "url": "https://www.youtube.com/shorts/G2YEWSwFvnI"
-        },
-        {
-          "ch": "예능압축zip",
-          "title": "24초 내내 배꼽 빠지는 조영빈 몸개그 레전드",
-          "views": "35.9만",
-          "dur": "2026.12.01 · 25초",
-          "url": "https://www.youtube.com/shorts/dacFRMQ_Ymw"
-        },
-        {
-          "ch": "숏랭킹",
-          "title": "역대급 반전있는 사람들 TOP4",
-          "views": "4.9만",
-          "dur": "2026.11.11 · 40초",
-          "url": "https://www.youtube.com/shorts/3iU-9BA2ybk"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk29",
-      "no": "⑧",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "emotion": "웃음 😆",
-      "title": "웃으면서 밀었는데 침대 밖으로",
-      "mainTitle": {
-        "l1": "장난이",
-        "l2": "조금 과했다"
-      },
-      "line": "둘이 웃고 있는데 한 명이 침대 밖으로 날아가 버림",
-      "summary": "침대 위에서 장난치던 두 사람이에요. 한 명이 발로 툭 밀었는데 상대가 그대로 침대 밖으로 날아가 인형의 집 옆에 처박히고, 옆에 있던 사람이 놀라서 달려갑니다. 미는 순간의 표정과 떨어지는 소리만으로 웃음이 나는 20초짜리 홈비디오입니다.",
-      "cuts": [
-        "0:00~0:04 둘이 웃는 장면 (긴장 풀기)",
-        "0:04~0:12 미는 순간 + 날아가는 장면을 한 번에",
-        "마지막 2초 놀란 표정을 인트로로"
-      ],
-      "titles": [
-        "장난이 과했다",
-        "침대 밖으로 날아감"
-      ],
-      "titles3": [
-        "장난이 과했다",
-        "침대 밖으로 날아감",
-        "이게 웃을 일이야?"
-      ],
-      "subs": [
-        "둘이 침대에서 장난",
-        "발로 툭 밀었다",
-        "그대로 날아갔다",
-        "다들 얼음"
-      ],
-      "hash": "#해외밈 #홈비디오 #몸개그 #침대 #반전 #웃긴영상 #쇼츠 #핑킥",
-      "warn": "원본 아래쪽에 영어 자막 바가 깔려 있어요. 밀리는 순간은 화면 가운데라 잘리지 않지만, 아래 20%는 유튜브 UI와 겹치니 자막 바는 위로 올려 주세요.",
-      "srcNote": "AFV · 조회 147.4만 · 2026.12.02 · 20초",
-      "date": "2026.12.02",
-      "views": "147.4만",
-      "len": "20초",
-      "ch": "AFV",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "AFV · 조회 147.4만 · 2026.12.02 · 20초 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/HDpEGZ8r6Do"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "예능압축zip",
-          "title": "24초 내내 배꼽 빠지는 조영빈 몸개그 레전드",
-          "views": "35.9만",
-          "dur": "2026.12.01 · 25초",
-          "url": "https://www.youtube.com/shorts/dacFRMQ_Ymw"
-        },
-        {
-          "ch": "흥나는하루",
-          "title": "CG 없이 이게 된다고? 김두영 레전드 몸개그 TOP5",
-          "views": "8.0만",
-          "dur": "2026.12.03 · 54초",
-          "url": "https://www.youtube.com/shorts/mKzJnQMJLz8"
-        },
-        {
-          "ch": "숏랭커",
-          "title": "역대급 자연스러운 실패",
-          "views": "13.8만",
-          "dur": "2026.11.26 · 29초",
-          "url": "https://www.youtube.com/shorts/ie1nkb4-pu0"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk30",
-      "no": "⑥",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "emotion": "황당 😳",
-      "title": "집 보러 왔다가 핫탑에 그대로",
-      "mainTitle": {
-        "l1": "집 구경하다가",
-        "l2": "물에 빠졌다"
-      },
-      "line": "마당 핫탑을 보여주려던 순간 — 발이 미끄러졌다",
-      "summary": "집을 보러 온 사람에게 마당 핫탑을 보여주던 중, 한 사람이 발을 헛디뎌 옷을 입은 채로 그대로 물에 들어가 버려요. 옆에 있던 사람들이 손을 잡아 끌어내는 장면까지 이어져서, 웃기면서도 다들 한 번씩 겪을 것 같은 22초입니다.",
-      "cuts": [
-        "0:00~0:06 핫탑 쪽으로 걸어가는 장면",
-        "0:06~0:14 빠지는 순간 그대로 (물 튀는 소리 살리기)",
-        "0:14~ 끝 끌어올리는 장면"
-      ],
-      "titles": [
-        "발이 미끄러졌다",
-        "옷 입고 그대로"
-      ],
-      "titles3": [
-        "발이 미끄러졌다",
-        "옷 입고 그대로",
-        "집 보러 왔는데 왜"
-      ],
-      "subs": [
-        "마당에 핫탑이 있다",
-        "보여주려고 걸었다",
-        "발이 미끄러졌다",
-        "옷 입고 그대로"
-      ],
-      "hash": "#해외밈 #홈비디오 #핫탑 #실수 #반전 #웃긴영상 #쇼츠 #핑킥",
-      "warn": "물이 튀는 소리가 포인트라 원음을 살리고 BGM은 깔지 마세요. 아래쪽 자막 박스는 프레임으로 가려 주세요.",
-      "srcNote": "AFV · 조회 73.3만 · 2026.12.04 · 22초",
-      "date": "2026.12.04",
-      "views": "73.3만",
-      "len": "22초",
-      "ch": "AFV",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "AFV · 조회 73.3만 · 2026.12.04 · 22초 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/SALETmmhaII"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "숏랭커",
-          "title": "역대급 자연스러운 실패",
-          "views": "13.8만",
-          "dur": "2026.11.26 · 29초",
-          "url": "https://www.youtube.com/shorts/ie1nkb4-pu0"
-        },
-        {
-          "ch": "흥나는하루",
-          "title": "CG 없이 이게 된다고? 김두영 레전드 몸개그 TOP5",
-          "views": "8.0만",
-          "dur": "2026.12.03 · 54초",
-          "url": "https://www.youtube.com/shorts/mKzJnQMJLz8"
-        },
-        {
-          "ch": "숏랭킹",
-          "title": "역대급 반전있는 사람들 TOP4",
-          "views": "4.9만",
-          "dur": "2026.11.11 · 40초",
-          "url": "https://www.youtube.com/shorts/3iU-9BA2ybk"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk31",
-      "no": "⑩",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "emotion": "놀라움 😮",
-      "title": "눈썰매 타고 내려갔더니 사슴이",
-      "mainTitle": {
-        "l1": "썰매 타고",
-        "l2": "내려갔더니"
-      },
-      "line": "눈밭 아래에 사슴이 서 있는 걸 아무도 못 봤다",
-      "summary": "아이들이 눈밭에서 썰매를 타고 내려오는 영상이에요. 슬로프 중간에 사슴이 서 있는데 썰매는 그대로 내려가고, 마지막엔 사슴과 썰매가 한 화면에 잡힙니다. 화면만 봐도 '아 이건 좀 위험한데' 싶은 긴장이 13초 안에 끝나요.",
-      "cuts": [
-        "0:00~0:04 위에서 출발하는 장면",
-        "0:04~0:10 사슴이 보이는 구간 (여기서 긴장 최고조)",
-        "마지막 2초 결과만 인트로로 (사슴 얼굴 클로즈업)"
-      ],
-      "titles": [
-        "사슴이 먼저 갔다",
-        "아무도 못 봤다"
-      ],
-      "titles3": [
-        "사슴이 먼저 갔다",
-        "아무도 못 봤다",
-        "내려가면 안 됐는데"
-      ],
-      "subs": [
-        "눈밭 위에서 출발",
-        "아래에 뭔가 있다",
-        "사슴이 서 있다",
-        "썰매는 그대로"
-      ],
-      "hash": "#해외밈 #겨울 #눈썰매 #사슴 #반전 #동물 #쇼츠 #핑킥",
-      "warn": "눈밭이라 화면이 하얘서 자막이 묻혀요. 자막은 반드시 검은 반투명 박스를 깔고 얹어 주세요. 원본 13초 전체를 써도 됩니다.",
-      "srcNote": "AFV · 조회 112.7만 · 2026.12.01 · 13초",
-      "date": "2026.12.01",
-      "views": "112.7만",
-      "len": "13초",
-      "ch": "AFV",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "AFV · 조회 112.7만 · 2026.12.01 · 13초 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/ditLraYvlV4"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "애니멀숏츠",
-          "title": "댕댕이 주인이 홈캠을 보고 배신감을 느낀 이유",
-          "views": "115.9만",
-          "dur": "2026.10.07 · 18초",
-          "url": "https://www.youtube.com/shorts/JmCha3fgEO4"
-        },
-        {
-          "ch": "요즘밈",
-          "title": "의외로 헷갈린다는 '강아지 바디랭귀지'",
-          "views": "18.4만",
-          "dur": "2026.11.30 · 7초",
-          "url": "https://www.youtube.com/shorts/ny2eWXhJHZQ"
-        },
-        {
-          "ch": "숏랭커",
-          "title": "역대급 자연스러운 실패",
-          "views": "13.8만",
-          "dur": "2026.11.26 · 29초",
-          "url": "https://www.youtube.com/shorts/ie1nkb4-pu0"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk32",
-      "no": "⑦",
-      "fmt": "compare",
-      "diff": "🔥 비교 컷 (2개)",
-      "emotion": "귀여움 🥹",
-      "title": "아이스크림 앞에 앉은 아기 둘 (비교)",
-      "mainTitle": {
-        "l1": "똑같이 한 입",
-        "l2": "반응이 다름"
-      },
-      "line": "한 아기는 아빠랑 나눠 먹고, 한 아기는 숟가락 앞에서 표정이 바뀜",
-      "summary": "아이스크림을 먹는 아기 두 명을 나란히 붙이는 비교형이에요. 첫 번째 영상은 아빠와 아기가 아이스크림을 한 입씩 나눠 먹으며 웃고, 두 번째 영상은 숟가락이 눈앞에 오자 아기 표정이 확 바뀝니다. 같은 상황인데 반응이 정반대라, 마지막에 한 줄만 던져도 '우리 애는 어느 쪽' 댓글이 붙어요.",
-      "cuts": [
-        "아기 1 파트: 0:00~0:06 (아빠와 나눠 먹는 컷)",
-        "0.3초 검정 + '첫 번째 아기' / '두 번째 아기' 자막",
-        "아기 2 파트: 0:00~0:06 (숟가락 보고 입 벌리는 컷)"
-      ],
-      "titles": [
-        "반응이 정반대",
-        "표정이 확 바뀐다"
-      ],
-      "titles3": [
-        "반응이 정반대",
-        "표정이 확 바뀐다",
-        "한 입 앞에서 갈렸다"
-      ],
-      "subs": [
-        "첫 번째 아기",
-        "아빠랑 나눠 먹는다",
-        "두 번째 아기",
-        "입부터 벌린다"
-      ],
-      "hash": "#해외밈 #아기 #리액션 #비교 #아이스크림 #귀여움 #쇼츠 #핑킥",
-      "warn": "두 원본 모두 위에 영어 문구가 떠 있어요. 비교형은 위에 '첫 번째 / 두 번째'만 크게 쓰고 원문구는 프레임 위쪽으로 가려 주세요. 두 영상 비율이 달라도 9:16으로 늘리지 말고 여백에 제목만 올리세요.",
-      "srcNote": "narucomedian · 2026.12.03 · 12초 / The Dimple Baby · 2026.12.02 · 10초",
-      "date": "2026.12.03",
-      "views": "81.3만 / 23.9만",
-      "len": "12초 / 10초",
-      "ch": "narucomedian · The Dimple Baby",
-      "sources": [
-        {
-          "role": "아기 1",
-          "label": "narucomedian · 조회 81.3만 · 2026.12.03 · 12초",
-          "url": "https://www.youtube.com/shorts/5jAUz9jxFEs"
-        },
-        {
-          "role": "아기 2",
-          "label": "The Dimple Baby · 조회 23.9만 · 2026.12.02 · 10초",
-          "url": "https://www.youtube.com/shorts/XMLQH_5AOdo"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "굿또또",
-          "title": "아빠가 전수한 수상한 기술에 아기가 보인 반응",
-          "views": "52.9만",
-          "dur": "2026.12.05 · 32초",
-          "url": "https://www.youtube.com/shorts/rKSSG36msk0"
-        },
-        {
-          "ch": "불쑥컷",
-          "title": "아기한테 누명 씌웠다가 엄마한테 걸린 아빠",
-          "views": "20.6만",
-          "dur": "2026.12.06 · 15초",
-          "url": "https://www.youtube.com/shorts/MctAMB1eads"
-        },
-        {
-          "ch": "헉한컷",
-          "title": "문 닫는 척한 아빠, 아기들 반응 TOP4",
-          "views": "1.3만",
-          "dur": "2026.12.06 · 30초",
-          "url": "https://www.youtube.com/shorts/gieFjIzOQHo"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk33",
-      "no": "③",
-      "fmt": "single",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "emotion": "귀여움 🥹",
-      "title": "반지 들고 나온 아기가 결국",
-      "mainTitle": {
-        "l1": "반지 들고",
-        "l2": "나왔는데"
-      },
-      "line": "정장 입은 아기가 반지를 들고 걷다가 잔디에 손을 짚는다",
-      "summary": "결혼식 반지 전달자로 나온 아기가 흰 정장에 밀짚모자를 쓰고 반지 쿠션을 들고 걷는 영상이에요. 걷다가 잠깐 멈추고 잔디에 네 발로 기어가듯 손을 짚는데, 그 동작이 너무 진지해서 웃깁니다. 마지막엔 신부 쪽으로 무사히 걸어가요.",
-      "cuts": [
-        "0:00~0:06 정장 입고 걷는 장면 (인트로로도 좋음)",
-        "0:06~0:11 잔디에 손 짚는 장면",
-        "0:11~ 끝 신부에게 전달하는 장면"
-      ],
-      "titles": [
-        "반지가 무거웠나",
-        "결국 기어갔다"
-      ],
-      "titles3": [
-        "반지가 무거웠나",
-        "결국 기어갔다",
-        "이 아기 뭐 하는 거야"
-      ],
-      "subs": [
-        "반지 들고 나왔다",
-        "정장이 딱 맞는다",
-        "갑자기 손을 짚는다",
-        "결국 무사히 전달"
-      ],
-      "hash": "#해외밈 #아기 #결혼식 #반지 #귀여움 #리액션 #쇼츠 #핑킥",
-      "warn": "원본 아래에 'My Captain' 같은 문구가 살짝 걸려 있어요. 아래쪽을 조금 크롭해도 아이 얼굴은 다 들어옵니다.",
-      "srcNote": "Zihin Sırları · 조회 12.1만 · 2026.12.06 · 15초",
-      "date": "2026.12.06",
-      "views": "12.1만",
-      "len": "15초",
-      "ch": "Zihin Sırları",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "Zihin Sırları · 조회 12.1만 · 2026.12.06 · 15초 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/93J8vVH1BKY"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "헉한컷",
-          "title": "문 닫는 척한 아빠, 아기들 반응 TOP4",
-          "views": "1.3만",
-          "dur": "2026.12.06 · 30초",
-          "url": "https://www.youtube.com/shorts/gieFjIzOQHo"
-        },
-        {
-          "ch": "공감영상박스",
-          "title": "아기들 레이스가 시작됐는데 선수들이 너무 자유롭습니다",
-          "views": "4.2만",
-          "dur": "2026.12.04 · 29초",
-          "url": "https://www.youtube.com/shorts/DsTtIOEpdPg"
-        },
-        {
-          "ch": "굿또또",
-          "title": "아빠가 전수한 수상한 기술에 아기가 보인 반응",
-          "views": "52.9만",
-          "dur": "2026.12.05 · 32초",
-          "url": "https://www.youtube.com/shorts/rKSSG36msk0"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk34",
-      "no": "④",
-      "fmt": "rank",
-      "diff": "🔥 랭킹 컷 (3개)",
-      "emotion": "웃음 😆",
-      "title": "동물이 이기는 순간 TOP 3",
-      "mainTitle": {
-        "l1": "동물이",
-        "l2": "이기는 순간"
-      },
-      "line": "사슴 다리를 붙잡는 고양이부터 눈 위 고양이까지",
-      "summary": "12월 3~5일에 올라온 동물 영상 세 개를 순위로 묶었어요. 3위는 우유 한 방울을 받아먹으려고 목을 길게 빼는 개, 2위는 눈밭에서 혼자 신나게 구르는 주황 고양이, 1위는 마당에 온 사슴 다리에 고양이가 매달려 사슴이 도망가는 장면입니다. 설명이 필요 없는 세 장면이라 순서만 바꾸면 됩니다.",
-      "cuts": [
-        "3위(7초) → 2위(13초) → 1위(마지막 8초) 순서",
-        "1위는 '사슴이 도망가는 2초'만 인트로로 먼저",
-        "동물 이름 자막은 화면 위쪽에만"
-      ],
-      "titles": [
-        "고양이가 이겼다",
-        "사슴이 도망갔다"
-      ],
-      "titles3": [
-        "고양이가 이겼다",
-        "사슴이 도망갔다",
-        "이 집 주인은 누구"
-      ],
-      "subs": [
-        "3위 우유 한 방울",
-        "목이 길어진다",
-        "2위 눈 위 고양이",
-        "1위 사슴 다리를 잡았다"
-      ],
-      "hash": "#해외밈 #동물 #고양이 #사슴 #랭킹 #TOP3 #쇼츠 #핑킥",
-      "warn": "1위 사슴 영상은 밤에 찍혀서 어두워요. 밝기를 10~15% 올리고, 세 영상 다 AFV 워터마크가 있으니 살짝 확대해 밀어내세요.",
-      "srcNote": "AFV · 2026.12.05 / 12.03 / 12.03 · 3개 클립",
-      "date": "2026.12.05",
-      "views": "5.0만 · 11.1만 · 2.0만",
-      "len": "21초 · 13초 · 7초",
-      "ch": "AFV",
-      "sources": [
-        {
-          "role": "3위 우유",
-          "label": "AFV · 조회 2.0만 · 2026.12.03 · 7초",
-          "url": "https://www.youtube.com/shorts/RFvVaeROms0"
-        },
-        {
-          "role": "2위 눈 고양이",
-          "label": "AFV · 조회 11.1만 · 2026.12.03 · 13초",
-          "url": "https://www.youtube.com/shorts/_q2fAWLvWec"
-        },
-        {
-          "role": "1위 사슴",
-          "label": "AFV · 조회 5.0만 · 2026.12.05 · 21초",
-          "url": "https://www.youtube.com/shorts/vnMq2iVaaQ8"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "애니멀숏츠",
-          "title": "댕댕이 주인이 홈캠을 보고 배신감을 느낀 이유",
-          "views": "115.9만",
-          "dur": "2026.10.07 · 18초",
-          "url": "https://www.youtube.com/shorts/JmCha3fgEO4"
-        },
-        {
-          "ch": "링고다냥",
-          "title": "We’d ALL do this for our cats, right?",
-          "views": "413.5만",
-          "dur": "2026.12.05 · 12초",
-          "url": "https://www.youtube.com/shorts/5sNu2hP22JI"
-        },
-        {
-          "ch": "애니멀숏츠",
-          "title": "태어나서 길냥이를 처음 만난 집냥이의 반응",
-          "views": "10.9만",
-          "dur": "2026.11.07 · 15초",
-          "url": "https://www.youtube.com/shorts/_oAP51p_XqY"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    },
-    {
-      "id": "kk36",
-      "no": "⑤",
-      "fmt": "comment",
-      "diff": "⚡ 5분 컷 (본편 1개)",
-      "emotion": "어이없음 😑",
-      "title": "이 단체사진, 뭐가 이상한지 찾아봐",
-      "mainTitle": {
-        "l1": "이 사진에서",
-        "l2": "이상한 것"
-      },
-      "line": "단체사진 한 장인데 한 명만 뭔가 다르다",
-      "summary": "정장을 맞춰 입고 크리스마스 파티에서 찍은 단체사진 영상이에요. 단체사진을 천천히 보여주면서 '뭔가 하나 다르다'만 던지고, 답은 영상에 쓰지 않아서 댓글로 찾게 됩니다. 영상이 8초로 짧아서 두 번 보기가 자연스럽게 붙어요.",
-      "cuts": [
-        "0:00~0:06 사진을 천천히 보여주기 (멈추지 말 것)",
-        "마지막 2초 확대 컷으로 답을 살짝 흘리기",
-        "베스트 댓글 1개는 영상 바로 아래에 캡처로"
-      ],
-      "titles": [
-        "몇 초에 찾았어",
-        "한 명만 다르다"
-      ],
-      "titles3": [
-        "몇 초에 찾았어",
-        "한 명만 다르다",
-        "이 사진 자세히 봐"
-      ],
-      "subs": [
-        "단체사진 한 장",
-        "한 명만 다르다",
-        "몇 초에 찾았어",
-        "댓글로 알려줘"
-      ],
-      "hash": "#해외밈 #댓글 #찾기 #단체사진 #반전 #참여형 #쇼츠 #핑킥",
-      "warn": "8초짜리라 그대로 올리면 너무 짧아요. 사진을 1~2초 정지시켜 12~15초로 늘리고, 답은 영상에 직접 쓰지 말고 댓글에만 남기세요(두 번 보기 유도).",
-      "srcNote": "Simply Ruby · 조회 85.1만 · 2026.12.05 · 8초",
-      "date": "2026.12.05",
-      "views": "85.1만",
-      "len": "8초",
-      "ch": "Simply Ruby",
-      "sources": [
-        {
-          "role": "원본",
-          "label": "Simply Ruby · 조회 85.1만 · 2026.12.05 · 8초 · 0:00부터",
-          "url": "https://www.youtube.com/shorts/N96QN4V6D_I"
-        }
-      ],
-      "refs": [
-        {
-          "ch": "숏랭킹",
-          "title": "역대급 반전있는 사람들 TOP4",
-          "views": "4.9만",
-          "dur": "2026.11.11 · 40초",
-          "url": "https://www.youtube.com/shorts/3iU-9BA2ybk"
-        },
-        {
-          "ch": "숏랭커",
-          "title": "역대급 짜릿한 버저비터",
-          "views": "80.3만",
-          "dur": "2026.11.26 · 47초",
-          "url": "https://www.youtube.com/shorts/G2YEWSwFvnI"
-        },
-        {
-          "ch": "요즘밈",
-          "title": "의외로 헷갈린다는 '강아지 바디랭귀지'",
-          "views": "18.4만",
-          "dur": "2026.11.30 · 7초",
-          "url": "https://www.youtube.com/shorts/ny2eWXhJHZQ"
-        }
-      ],
-      "tab": "pingkick",
-      "kind": "kick",
-      "refTitle": "🔗 한국어 레퍼런스 쇼츠 (같은 포맷이 터진 증거)"
-    }
-  ];
+      {
+        "label": "COCO SMILE · 3.6천",
+        "url": "https://www.youtube.com/shorts/gq11rhlShjo"
+      }
+    ]
+  }
+];
+
+  const SUB = {
+    pingtv: { name: '핑티비', emoji: '📺' },
+    pingkick: { name: '핑킥', emoji: '🎬' }
+  };
+  let activeTab = 'shorts';
+  let activeSub = 'pingtv';
 
   /* ---------------- 유틸 ---------------- */
   const $ = (s, r = document) => r.querySelector(s);
@@ -3159,6 +1382,7 @@
 
   function showToast(msg) {
     const t = $('#toast');
+    if (!t) return;
     t.textContent = msg || '복사했어요! 💕';
     t.classList.add('show');
     clearTimeout(showToast._tm);
@@ -3170,7 +1394,6 @@
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done).catch(() => fallback());
     } else fallback();
-
     function fallback() {
       const ta = document.createElement('textarea');
       ta.value = text;
@@ -3187,7 +1410,7 @@
   /* ---------------- 완료 체크 (Cloudflare Worker + KV) ---------------- */
   const CHK_API = 'https://pingu-office-checks.pingu-0904.workers.dev';
   const CHK_KEY = 'pingu-office-2026-x7k4';
-  let CHECKS = {};        // id -> { checked, title, updatedAt }
+  let CHECKS = {};
   let CHK_LOADED = false;
   const CHK_LS = 'pingu-office-checks-v1';
 
@@ -3202,7 +1425,6 @@
     });
     return out;
   }
-
   const isDone = (id) => !!(CHECKS[id] && CHECKS[id].checked);
 
   function chkWhen(id) {
@@ -3225,22 +1447,7 @@
         const when = lab.querySelector('[data-chk-when]');
         if (when) when.textContent = on ? chkWhen(id) : '';
       }
-      const card = el.closest('.item');
-      if (card) card.classList.toggle('is-done', on);
-      const row = el.closest('.todo-item');
-      if (row) row.classList.toggle('is-done', on);
     });
-    const pill = document.getElementById('donePill');
-    if (pill) {
-      const doneShorts = ITEMS.filter((i) => isDone(i.id)).length;
-      pill.textContent = (CHK_LOADED || Object.keys(CHECKS).length) ? `${doneShorts} / ${ITEMS.length}` : '불러오는 중…';
-    }
-    if (activeTab === 'pingtv' || activeTab === 'pingkick' || activeTab === 'waiting') {
-      const l = ITEMS.filter((i) => i.tab === activeTab);
-      const d = l.filter((i) => isDone(i.id)).length;
-      const c = document.getElementById('listCount');
-      if (c) c.textContent = `${l.length}편 · 완료 ${d}편 · 눌러서 열기`;
-    }
   }
 
   async function loadChecks() {
@@ -3257,6 +1464,7 @@
     }
     chkSaveLocal();
     applyChecks();
+    renderShorts();
   }
 
   async function toggleCheck(id, title, checked) {
@@ -3276,7 +1484,8 @@
       CHK_LOADED = true;
       chkSaveLocal();
       applyChecks();
-      showToast(checked ? '✅ 완료로 저장했어요' : '완료를 풀었어요');
+      showToast(checked ? '✅ 올린 편으로 저장했어요' : '완료를 풀었어요');
+      renderShorts();
     } catch (e) {
       CHECKS[id] = before;
       chkSaveLocal();
@@ -3293,303 +1502,56 @@
 
   document.addEventListener('click', (e) => {
     const keyBtn = e.target.closest('[data-copykey]');
-    if (keyBtn) { copy((window.BLOG_COPY || {})[keyBtn.getAttribute('data-copykey')] || (window.THREAD_COPY || {})[keyBtn.getAttribute('data-copykey')] || ''); return; }
+    if (keyBtn) {
+      copy((window.BLOG_COPY || {})[keyBtn.getAttribute('data-copykey')] || (window.THREAD_COPY || {})[keyBtn.getAttribute('data-copykey')] || '');
+      return;
+    }
     const btn = e.target.closest('[data-copy]');
     if (btn) { copy(btn.getAttribute('data-copy')); }
   });
 
-  /* ---------------- 포맷 배지 헬퍼 (2026.12.06) ---------------- */
-  function fmtLabel(f) {
-    return ({ rank: '🏆 TOP3 랭킹', rank3: '🏆 TOP3 랭킹', compare: '⚖️ 비교형', comment: '💬 댓글유도', single: '⚡ 단일반전', flow: '🎬 단일 흐름' })[f] || '';
-  }
-  function srcSeek(s) {
-    if (!s) return '';
-    if (typeof s.start === 'number' && s.start > 0 && s.vid) return `https://www.youtube.com/watch?v=${s.vid}&t=${s.start}s`;
-    return '';
-  }
+  /* ---------------- 쇼츠 목록 ---------------- pretty compact cards */
+  function renderShorts() {
+    const root = $('#shortsRoot');
+    if (!root) return;
+    const list = ITEMS.filter(i => i.tab === activeSub && !isDone(i.id));
+    document.querySelectorAll('#subTabs .sub-btn').forEach(b => b.classList.toggle('active', b.dataset.sub === activeSub));
 
-  /* ---------------- 난이도 배지 헬퍼 (2026.12.06) ---------------- */
-  function diffLabel(i) {
-    if (i.diff) return i.diff;
-    const n = (i.sources || []).length;
-    if (n >= 2) return `🔥 조합 컷 (${n}개)`;
-    return '⚡ 5분 컷 (영상 1개)';
-  }
-  function diffCls(label) { return label.indexOf('⚡') === 0 ? 'easy' : 'fire'; }
-
-  /* ---------------- 목록 ---------------- */
-  let activeTab = 'pingtv';
-
-  function kindTag(k) {
-    if (k === '원음') return '<span class="kind-tag">원음</span>';
-    if (k === '나레이션') return '<span class="kind-tag narr">나레이션</span>';
-    return '<span class="kind-tag none">무자막</span>';
-  }
-
-  function renderGuide(tab) {
-    const el = $('#channelGuide');
-    const g = CHANNELS[tab];
-    if (!g) { el.innerHTML = ''; el.style.display = 'none'; return; }
-    el.style.display = 'block';
-    const slot = tab === 'pingtv' ? '주말 오전 10:00~11:30' : '주말 밤 22:30~23:00';
-    el.innerHTML = `
-      <div class="guide-card ${g.cls} guide3">
-        <div class="guide-head">
-          <span class="guide-title">${g.icon} ${g.name}</span>
-        </div>
-        <ol class="g3">
-          <li>
-            <b>🖼️ 프레임 받기</b>
-            <a class="fdl" href="assets/pingtv_shorts_frame_v3.png" download="pingtv_shorts_frame_v3.png">핑티비 v3 PNG</a>
-            <a class="fdl alt" href="assets/pingkick_shorts_frame_v3.png" download="pingkick_shorts_frame_v3.png">핑킥 v3 PNG</a>
-          </li>
-          <li><b>💬 자막</b><span>1줄 10자 안팎 · 들리는 말 그대로(음성 = 자막)</span></li>
-          <li><b>✅ 업로드 전 체크</b><span>${slot}에 올리기 · 올린 뒤 24시간은 손대지 않기</span></li>
-        </ol>
-      </div>`;
-  }
-
-  /* 번호 정렬용 (⑩이 ⑨보다 앞서는 collation 문제 회피, 2026.12.10) */
-  const NO_ORDER = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳';
-
-  function renderList() {
-    if (activeTab === 'threads') {
-      $('#listView').style.display = 'none';
-      $('#detailView').style.display = 'none';
-      $('#todayView').style.display = 'none';
-      $('#blogView').style.display = 'none';
-      $('#threadsView').style.display = 'block';
-      renderThreads();
+    if (!list.length) {
+      root.innerHTML = '<div class="empty">지금은 남은 소재가 없어요.<br />올린 편은 목록에서 빠집니다.</div>';
       return;
     }
-    $('#threadsView').style.display = 'none';
-    if (activeTab === 'blog') {
-      $('#listView').style.display = 'none';
-      $('#detailView').style.display = 'none';
-      $('#todayView').style.display = 'none';
-      $('#blogView').style.display = 'block';
-      renderBlog();
-      return;
-    }
-    $('#blogView').style.display = 'none';
-    if (activeTab === 'today') {
-      $('#listView').style.display = 'none';
-      $('#detailView').style.display = 'none';
-      $('#todayView').style.display = 'block';
-      return;
-    }
-    $('#todayView').style.display = 'none';
-    $('#listView').style.display = 'block';
-    $('#detailView').style.display = 'none';
 
-    renderGuide(activeTab);
-    $('#listTitle').textContent = TABS[activeTab].name;
-
-    const list = ITEMS.filter(i => i.tab === activeTab)
-      .sort((a, b) => String(b.added || b.date || '').localeCompare(String(a.added || a.date || '')) || (NO_ORDER.indexOf(String(a.no || '')) - NO_ORDER.indexOf(String(b.no || ''))) || ((b.badge ? 1 : 0) - (a.badge ? 1 : 0)));
-    const doneInList = list.filter((i) => isDone(i.id)).length;
-    $('#listCount').textContent = `${list.length}편 · 완료 ${doneInList}편 · 눌러서 열기`;
-
-    $('#listItems').innerHTML = list.map(i => `
-      <div class="item ${i.badge ? 'hot' : 'new'}" data-open="${i.id}" role="button" tabindex="0">
-        <div class="item-top">
-          <span class="chip ${i.kind}">${TABS[i.tab].icon} ${i.tab === 'pingtv' ? '핑티비' : i.tab === 'pingkick' ? '핑킥' : '대기'}</span>
-          <span class="item-no">${esc(i.no)}</span>
-          ${i.fmt ? `<span class="fmt-chip ${i.fmt}">${fmtLabel(i.fmt)}</span>` : ''}
-          <span class="diff-chip ${diffCls(diffLabel(i))}">${diffLabel(i)}</span>
-          ${i.badge ? `<span class="chip hot">🔥 ${esc(i.badge)}</span>` : ''}
-          ${i.emotion ? `<span class="emo-chip">${esc(i.emotion)}</span>` : ''}
-          ${i.drafts && i.drafts.length ? `<span class="emo-chip" style="background:#efe8fb;border-color:#d9cdf5;color:#5b49a0;">🎥 초안 ${i.drafts.length}개</span>` : ''}
-          <span class="done-flag">✅ 완료</span>
-          <span class="item-go">열기 →</span>
+    root.innerHTML = list.map(i => `
+      <article class="sc">
+        <div class="sc-head">
+          <span class="sc-no">${esc(i.no)}</span>
+          <span>${SUB[i.tab].emoji} ${SUB[i.tab].name}</span>
+          <span>· ${esc(i.date)}</span>
+          <span>· 조회 ${esc(i.views)}</span>
+          <span>· 좋아요 ${esc(i.likes)}</span>
+          <span>· ${esc(i.len)}</span>
         </div>
-        <div class="item-title">${esc(i.title)}</div>
-        <div class="item-line">${esc(i.line)}</div>
-        <div class="item-meta">
-          <span>${esc(i.date)}</span><span>·</span><span>조회 <b>${esc(i.views)}</b></span>
-          <span>·</span><span>${esc(i.len)}</span><span>·</span><span>${esc(i.ch)}</span>
+        <div class="sc-hooks">
+          ${i.titles.map(t => `<div class="hook"><span>${esc(t)}</span><button type="button" data-copy="${esc(t)}">복사</button></div>`).join('')}
         </div>
-        <label class="done-chk" title="올렸으면 체크해 주세요">
-          <input type="checkbox" data-check="${i.id}" data-title="${esc(i.title)}" />
-          <span>이 편 올렸어요</span><span class="done-when" data-chk-when></span>
-        </label>
-      </div>
+        <p class="sc-point">${esc(i.hook)}</p>
+        <div class="sc-links">
+          <a class="lk src" href="${esc(i.srcUrl)}" target="_blank" rel="noopener noreferrer">▶ 원본</a>
+          ${i.refs.map((r, n) => `<a class="lk" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">레퍼런스 ${n + 1} · ${esc(r.label)}</a>`).join('')}
+        </div>
+        <div class="sc-foot">
+          <span class="sc-meta">${esc(i.srcLabel)}</span>
+          <label class="done-chk">
+            <input type="checkbox" data-check="${i.id}" data-title="${esc(i.titles[0])}" />
+            <span>이 편 올렸어요</span><span class="done-when" data-chk-when></span>
+          </label>
+        </div>
+      </article>
     `).join('');
     applyChecks();
   }
 
-  /* ---------------- 상세 (쉬운 4덩어리) ---------------- */
-  const toSec = (at) => {
-    const p = at.split('~')[0].trim().split(':').map(Number);
-    return p.length === 3 ? p[0] * 3600 + p[1] * 60 + p[2] : p[0] * 60 + p[1];
-  };
-
-  function renderDetail(id) {
-    const item = ITEMS.find(i => i.id === id);
-    if (!item) { location.hash = activeTab; return; }
-
-    $('#listView').style.display = 'none';
-    $('#todayView').style.display = 'none';
-    const dv = $('#detailView');
-    dv.style.display = 'block';
-    $('#crumb').textContent = `${TABS[item.tab].icon} ${item.no} · 목록으로 돌아가기`;
-
-    dvBody(item, item.sources[0]);
-    applyChecks();
-    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
-  }
-
-  function dvBody(item, main) {
-    const trims = item.trims || [];
-    const cuts = item.cuts || [];
-    const hot = trims.find(t => t.hot) || trims[0];
-    const fallback = (main && main.url) || ((item.sources && item.sources[0]) ? item.sources[0].url : '#');
-    const jump = (hot && main && main.vid)
-      ? `https://www.youtube.com/watch?v=${main.vid}&t=${toSec(hot.at)}s`
-      : ((main && srcSeek(main)) || fallback);
-    const trimsCopy = trims.map(t => `${t.at} · ${t.what}`).join('\n');
-    const cutsCopy = cuts.join('\n');
-    const packCopy = [
-      ...item.titles.map((t, i) => `${'①②③④'[i] || (i + 1)} ${t}`),
-      '',
-      `[영상 위 2줄] ${item.mainTitle.l1} / ${item.mainTitle.l2}`,
-      '',
-      '[자막]',
-      ...item.subs,
-      '',
-      item.hash
-    ].join('\n');
-
-    const cutRows = trims.length
-      ? trims.map(t => `
-                <div class="trim-row${t.hot ? ' hot' : ''}">
-                  <span class="trim-at">${esc(t.at)}</span>
-                  <span class="trim-what">${esc(t.what)}</span>
-                  ${t.hot ? '<span class="trim-star">여기!</span>' : ''}
-                </div>`).join('')
-      : cuts.map((c, i) => `
-                <div class="cut-line"><i>${i + 1}</i><span>${esc(c)}</span></div>`).join('');
-
-    const srcRows = (item.sources || []).map(s => `
-              <div class="src-row">
-                <span class="src-role">${esc(s.role || '원본')}</span>
-                <span class="src-label">${esc(s.label)}</span>
-                <a class="link-btn" href="${esc(s.url)}" target="_blank" rel="noopener">열기 ↗</a>
-                ${srcSeek(s) ? `<a class="link-btn" href="${esc(srcSeek(s))}" target="_blank" rel="noopener">장면부터 ↗</a>` : ''}
-              </div>`).join('');
-
-    $('#detailBody').innerHTML = `
-      <div class="card">
-        <div class="card-title">${esc(item.title)}</div>
-        <div class="card-sub">${esc(item.srcNote)}</div>
-
-        ${item.fmt ? `<div style="margin-top:10px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-          <span class="fmt-chip fmt-big ${item.fmt}">${fmtLabel(item.fmt)}</span>
-          <span class="diff-chip fmt-big ${diffCls(diffLabel(item))}">${diffLabel(item)}</span>
-          <span class="fmt-note">원본 ${(item.sources || []).length}개${item.introSource ? ' + 인트로 컷' : ''}${(item.refs || []).length ? ' · 레퍼런스 ' + item.refs.length + '건' : ''}</span>
-        </div>` : `<div style="margin-top:10px;"><span class="diff-chip ${diffCls(diffLabel(item))}">${diffLabel(item)}</span></div>`}
-
-        ${item.badge ? `<div style="margin-top:10px;"><span class="chip hot">🔥 ${esc(item.badge)}</span> <span style="font-size:12.5px; color:var(--muted); font-weight:700;">이 편부터 먼저 올리기</span></div>` : ''}
-
-        <label class="done-chk">
-          <input type="checkbox" data-check="${item.id}" data-title="${esc(item.title)}" />
-          <span>이 편 올렸어요</span><span class="done-when" data-chk-when></span>
-        </label>
-
-        ${item.drafts && item.drafts.length ? `
-        <div class="copy-box draft-box" style="margin-top:12px;">
-          <div class="copy-label"><span>🎥 컷 초안 (9:16 · 1080×1920) <span class="hint">바로 재생 · 필요하면 저장</span></span></div>
-          ${item.drafts.map(d => `
-            <div class="draft-item">
-              <div class="draft-head"><b>${esc(d.label)}</b><span class="draft-meta">${esc(d.len)} · ${esc(d.size)}</span></div>
-              <video controls playsinline preload="metadata" src="${esc(d.file)}"></video>
-              <div class="draft-foot">
-                <span>${esc(d.note || '')}</span>
-                <a class="link-btn" href="${esc(d.file)}" download="${esc(d.file.split('/').pop())}">⬇️ 저장</a>
-              </div>
-            </div>`).join('')}
-        </div>` : ''}
-
-        <div class="section">
-          <div class="copy-box">
-            <div class="copy-label"><span>💬 무슨 내용?</span></div>
-            <div class="easy">${esc(item.summary)}</div>
-          </div>
-
-          <div class="copy-box">
-            <div class="copy-label"><span>✂️ 어디 자를까? <span class="hint">${trims.length ? '원본 영상 타임' : '붙이는 순서'}</span></span>
-              <button class="copy-btn" data-copy="${esc(trims.length ? trimsCopy : cutsCopy)}">구간 복사</button></div>
-            ${trims.length ? `<div class="trim-list">${cutRows}</div>` : `<div class="cut-list">${cutRows}</div>`}
-            ${item.sfx ? `<div class="sfx-line"><b>🔉 컷 전환·효과음</b>${esc(item.sfx)}</div>` : ''}
-          </div>
-
-          <div class="copy-box">
-            <div class="copy-label"><span>🏷️ 제목 &amp; 자막</span>
-              <button class="copy-btn" data-copy="${esc(packCopy)}">전부 복사</button></div>
-
-            <div class="mini-label">추천 제목 ${item.titles.length}개</div>
-            <div class="titles">
-              ${item.titles.map((t, i) => `<div><strong>${'①②③④'[i] || (i + 1)}</strong> ${esc(t)}</div>`).join('')}
-            </div>
-
-            <div class="mini-label">영상 위 2줄 제목</div>
-            <div class="frame2"><b>${esc(item.mainTitle.l1)}</b><span>${esc(item.mainTitle.l2)}</span></div>
-
-            <div class="mini-label">자막 (들리는 말 그대로)</div>
-            <div class="subb">${item.subs.map(s => `<div>${esc(s)}</div>`).join('')}</div>
-
-            <div class="mini-label">해시태그 (업로드 설명란에 붙여넣기)</div>
-            <div class="hash">${esc(item.hash)}</div>
-          </div>
-
-          ${item.warn ? `
-          <div class="copy-box warn-box">
-            <div class="copy-label"><span>⚠️ 주의할 점</span></div>
-            <div class="easy">${esc(item.warn)}</div>
-          </div>` : ''}
-
-          ${(item.fmt || ((item.sources || []).length > 1)) ? `
-          <div class="copy-box">
-            <div class="copy-label"><span>${item.fmt ? '🎬 원본 컷' : '🧩 같이 쓰는 영상'} <span class="hint">${(item.fmt === 'rank3' && (item.sources || []).length >= 3) ? '3위 → 2위 → 1위 순서로 붙이기' : '눌러서 바로 열기'}</span></span></div>
-            <div class="src-simple">${srcRows}</div>
-          </div>` : ''}
-
-          ${item.introSource ? `
-          <div class="copy-box">
-            <div class="copy-label"><span>⚡ 인트로 전용 컷 <span class="hint">같은 인물 다른 영상</span></span></div>
-            <div class="src-row">
-              <span class="src-label">${esc(item.introSource.label)}</span>
-              <a class="link-btn" href="${esc(item.introSource.url)}" target="_blank" rel="noopener">열기 ↗</a>
-            </div>
-          </div>` : ''}
-
-          ${!item.fmt ? `
-          <div class="src-actions">
-            <a class="link-btn" href="${esc(fallback)}" target="_blank" rel="noopener">원본 영상 열기 ↗</a>
-            <a class="link-btn" href="${esc(jump)}" target="_blank" rel="noopener">제일 센 장면부터 보기 ↗</a>
-          </div>` : ''}
-
-          ${item.refs && item.refs.length ? `
-          <div class="copy-box ref-box" style="margin-top:12px;">
-            <div class="copy-label"><span>${esc(item.refTitle || '🔗 비슷한 쇼츠 (제목 참고)')}</span><span class="hint">눌러서 바로 보기</span></div>
-            <div class="ref-list">
-              ${item.refs.map(r => `
-                <a class="ref-row" href="${esc(r.url)}" target="_blank" rel="noopener">
-                  <div class="ref-main">
-                    <div class="ref-title">${esc(r.title)}</div>
-                    <div class="ref-meta">${esc(r.kind || '')}${r.ch ? ' · ' + esc(r.ch) : ''}${r.views ? ' · 조회 <b>' + esc(r.views) + '</b>' : ''}${r.dur ? ' · ' + esc(r.dur) : ''}</div>
-                  </div>
-                  <span class="ref-go">보기 ↗</span>
-                </a>`).join('')}
-            </div>
-          </div>` : ''}
-        </div>
-      </div>
-    `;
-  }
-
-
-  /* ---------------- 🧵 해외 스레드 5편 (2026-12-09) ---------------- */
   const THREADS = [
  {
   "no": "1",
@@ -3920,6 +1882,7 @@
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
+
   /* ---------------- 블로그 초안 ---------------- */
   /* 블로그 초안은 한 탭에 여러 편 — 맨 위 버튼으로 편을 바꿉니다 (2026-12-10) */
   const BLOG_DRAFTS = /*__BLOG_DATA_START__*/[{"title": "[산가리아] 마로야카 딸기밀크맛 : 420ml 솔직후기, 칼로리·당류까지", "date": "2026.12.10 (목)", "label": "하빈 님 리뷰 블로그", "cat": "편의점·수입 음료 · 딸기우유 리뷰", "slug": "sangaria", "imgBase": "assets/blog/sangaria/", "dlPrefix": "산가리아딸기우유", "titles": ["[산가리아] 마로야카 딸기밀크맛 : 420ml 솔직후기, 칼로리·당류까지", "산가리아 딸기우유 솔직후기 · 마로야카 이치고밀크 칼로리 당류 총정리", "[산가리아] 마로야카 딸기밀크맛 : 홋카이도 생크림 넣은 일본 딸기우유 후기"], "hashtags": "#산가리아딸기우유 #산가리아 #마로야카딸기밀크 #이치고밀크 #일본딸기우유 #딸기우유추천 #편의점음료 #일본음료 #딸기우유칼로리 #마로야카", "settingsTags": "산가리아딸기우유 산가리아 마로야카딸기밀크 이치고밀크 일본딸기우유 딸기우유추천 편의점음료 일본음료 딸기우유칼로리 마로야카", "editor": ["제목 : 위 3안 중 하나 고르기 ([산가리아] ... 대괄호 형식 그대로)", "소제목 : 생김새, 용량 / 맛 / 라벨 읽어보기 / 아쉬운 점 / 이런 분께 — 5줄에 에디터 ‘소제목’ 서식", "대표사진 : 정면 손에 든 컷(front) — 병이 제일 잘 보여요", "사진 7장 : 자리 표시 그대로 넣기 (이미지 복사가 막히면 저장 후 사진첩에서 업로드)", "주제 선택 : 발행 설정에서 ‘리뷰’나 ‘일상’ 계열 고르기", "태그 : 발행 태그를 # 없이 하단 태그란에 붙여넣기 (본문 끝에는 해시태그 안 붙임)", "맛 표현 : ‘달콤한 쪽’, ‘크리미해요’ 두 줄만 하빈 님 입맛대로 바꿔도 자연스러워요", "확인 : 칼로리·당류·원재료는 라벨 사진 그대로 (지어낸 수치 없음)"], "steps": ["① <b>글 전체 복사</b> → 네이버 글쓰기 본문에 붙여넣기", "② 사진 자리마다 <b>📋 이미지 복사</b> → 그 자리에서 붙여넣기 (안 되면 <b>⬇️ 저장</b> 후 사진첩에서 올리기)", "③ 해시태그는 본문에 안 붙어요 — 글 하단 <b>태그</b>란에 <b>🏷️ 발행 태그 복사</b>(# 없이) 붙여넣기", "④ 대표사진은 맨 위 <b>정면 손에 든 컷</b>으로 잡기", "※ 아이폰 사파리에서 이미지 복사가 막히면 저장 버튼을 써 주세요."], "blocks": [{"t": "photos", "items": [{"id": "front", "label": "제품 정면 · 손에 들고"}], "alt": false}, {"t": "p", "h": "안녕하세요 :)<br />오늘은 회사 책상에서 딸기우유가 땡겨서<br />꺼내 마신 산가리아 마로야카 딸기밀크맛 후기예요 🍓"}, {"t": "p", "h": "일본 음료 코너 지날 때마다 분홍 병이 눈에 밟혀서<br />한 번 사봤는데 생각보다 진해서<br />먹으면서 사진을 다 찍어놨어요 ㅎㅎ"}, {"t": "p", "h": "• 제품명 : 산가리아 마로야카 딸기밀크맛 (SANGARIA まろやか いちご&ミルク)<br />• 내용량 : 420ml · 202kcal<br />• 식품유형 : 혼합음료<br />• 원재료 : 정제수, 설탕, 우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06% 등<br />• 제조사 : JAPAN SANGARIA BEVERAGE CO.,LTD (일본)<br />• 수입원 : (주)엔제이<br />✓ 소비기한 : 뚜껑에 표시된 년월 01일까지 (제 병은 2027년으로 표시돼 있었어요)<br />📦 보관 : 직사광선·고온을 피해서 실온 보관"}, {"t": "sub", "text": "생김새, 용량"}, {"t": "photos", "items": [{"id": "size", "label": "손 크기 비교"}, {"id": "open", "label": "뚜껑 딴 입구"}], "alt": false}, {"t": "p", "h": "420ml라서 한 손에 쏙 들어와요<br />500ml 생수병보다 한 단계 작은 느낌이에요"}, {"t": "p", "h": "가방에 넣어 다니기도 부담 없고<br />책상에 세워두면 라벨이 예뻐서 자꾸 눈이 가요 ㅋㅋ"}, {"t": "p", "h": "근데 한글 라벨에 ‘종전 내용량 500ml’라고 작게 적혀 있더라고요<br />같은 값이면 80ml 줄어든 셈이라 살짝 아쉬웠어요 ㅜㅜ"}, {"t": "sub", "text": "맛"}, {"t": "photos", "items": [{"id": "color", "label": "음료 색감"}], "alt": false}, {"t": "p", "h": "뚜껑 열면 딸기 향이 확 올라와요<br />진짜 딸기보다는 딸기우유 사탕 쪽에 가까운 향이에요"}, {"t": "p", "h": "색은 연한 분홍 우유빛이라<br />보기만 해도 달 것 같은 색이에요 🍓"}, {"t": "p", "h": "마셔보면 우유 3.2%에 생크림까지 들어서인지<br />생각보다 크리미하고 부드러워요"}, {"t": "p", "h": "딸기 맛은 과즙 1%라서 그런지<br />상큼하다기보다는 달콤한 쪽에 가까워요"}, {"t": "p", "h": "차갑게 마셔야 훨씬 맛있어요<br />실온에 두면 단맛이 더 뻑뻑해지는 느낌이더라고요"}, {"t": "p", "h": "목 넘김이 꽤 진해서<br />물처럼 벌컥벌컥보다는 한 모금씩 마시게 돼요"}, {"t": "sub", "text": "라벨 읽어보기"}, {"t": "photos", "items": [{"id": "jp", "label": "일본어 원재료 표시"}, {"id": "kr1", "label": "한글 표시사항"}], "alt": false}, {"t": "p", "h": "일본어 라벨에는 果汁1%가 크게 적혀 있고<br />홋카이도산 생크림 마크도 붙어 있어요"}, {"t": "p", "h": "한글 표시사항을 보면 원재료 1번이 정제수, 2번이 설탕이에요<br />우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06%"}, {"t": "p", "h": "우유가 들어 있어도 식품유형은 ‘혼합음료’예요<br />우유라고 생각하고 마시면 살짝 다르게 느껴질 수 있어요"}, {"t": "p", "h": "단백질은 3g이라<br />우유 대신 마시는 용도는 아니에요"}, {"t": "photos", "items": [{"id": "kr2", "label": "영양정보"}], "alt": false}, {"t": "p", "h": "영양정보는 한 병에 나트륨 185mg, 탄수화물 39g, 당류 37g, 지방 3.8g, 단백질 3g이에요"}, {"t": "p", "h": "202kcal면 음료 한 병 치고는 꽤 있는 편이라<br />간식으로 마시면 그날 단 건 그걸로 끝내는 게 좋아요"}, {"t": "sub", "text": "아쉬운 점"}, {"t": "p", "h": "제일 걸리는 건 당류 37g이에요<br />하루 기준 37%라 각설탕으로 치면 12개쯤 되는 양이에요"}, {"t": "p", "h": "달콤한 게 좋아서 맛있게 마셨지만<br />한 병 다 비우고 나면 입이 좀 텁텁해져요"}, {"t": "p", "h": "그리고 420ml로 줄어든 점!<br />예전 500ml 생각하고 사면 살짝 서운할 수 있어요"}, {"t": "p", "h": "색은 카민 색소로 낸 거고 감미료로 스테비아가 들어가요<br />이런 성분 신경 쓰는 분들은 라벨 한 번 보고 사세요"}, {"t": "p", "h": "저는 맛있게 마셨지만<br />매일 한 병씩 마시기엔 부담스러운 단맛이에요"}, {"t": "p", "h": "다 마시고 나면 뚜껑이랑 라벨은 떼서 따로 버려주세요<br />라벨에도 분리배출 표시가 그려져 있어요"}, {"t": "sub", "text": "이런 분께"}, {"t": "p", "h": "딸기우유 좋아하고 가끔 확 달콤한 게 땡기는 날<br />그런 날 한 병이면 기분이 꽤 좋아져요"}, {"t": "p", "h": "반대로 깔끔한 맛을 찾거나 당 줄이는 중이면<br />패스하는 게 좋아요 ㅎㅎ"}, {"t": "p", "h": "일본에는 같은 시리즈로 바나나맛도 있는 모양이에요<br />다음엔 그거도 사서 비교해볼까 해요"}, {"t": "p", "h": "오늘도 끝까지 읽어주셔서 감사합니다 :)<br />다음에 또 솔직한 후기 들고 올게요!"}], "photoCount": 7, "paraCount": 28, "copy": {"p0": "안녕하세요 :)\n오늘은 회사 책상에서 딸기우유가 땡겨서\n꺼내 마신 산가리아 마로야카 딸기밀크맛 후기예요 🍓", "p1": "일본 음료 코너 지날 때마다 분홍 병이 눈에 밟혀서\n한 번 사봤는데 생각보다 진해서\n먹으면서 사진을 다 찍어놨어요 ㅎㅎ", "p2": "• 제품명 : 산가리아 마로야카 딸기밀크맛 (SANGARIA まろやか いちご&ミルク)\n• 내용량 : 420ml · 202kcal\n• 식품유형 : 혼합음료\n• 원재료 : 정제수, 설탕, 우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06% 등\n• 제조사 : JAPAN SANGARIA BEVERAGE CO.,LTD (일본)\n• 수입원 : (주)엔제이\n✓ 소비기한 : 뚜껑에 표시된 년월 01일까지 (제 병은 2027년으로 표시돼 있었어요)\n📦 보관 : 직사광선·고온을 피해서 실온 보관", "p3": "420ml라서 한 손에 쏙 들어와요\n500ml 생수병보다 한 단계 작은 느낌이에요", "p4": "가방에 넣어 다니기도 부담 없고\n책상에 세워두면 라벨이 예뻐서 자꾸 눈이 가요 ㅋㅋ", "p5": "근데 한글 라벨에 ‘종전 내용량 500ml’라고 작게 적혀 있더라고요\n같은 값이면 80ml 줄어든 셈이라 살짝 아쉬웠어요 ㅜㅜ", "p6": "뚜껑 열면 딸기 향이 확 올라와요\n진짜 딸기보다는 딸기우유 사탕 쪽에 가까운 향이에요", "p7": "색은 연한 분홍 우유빛이라\n보기만 해도 달 것 같은 색이에요 🍓", "p8": "마셔보면 우유 3.2%에 생크림까지 들어서인지\n생각보다 크리미하고 부드러워요", "p9": "딸기 맛은 과즙 1%라서 그런지\n상큼하다기보다는 달콤한 쪽에 가까워요", "p10": "차갑게 마셔야 훨씬 맛있어요\n실온에 두면 단맛이 더 뻑뻑해지는 느낌이더라고요", "p11": "목 넘김이 꽤 진해서\n물처럼 벌컥벌컥보다는 한 모금씩 마시게 돼요", "p12": "일본어 라벨에는 果汁1%가 크게 적혀 있고\n홋카이도산 생크림 마크도 붙어 있어요", "p13": "한글 표시사항을 보면 원재료 1번이 정제수, 2번이 설탕이에요\n우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06%", "p14": "우유가 들어 있어도 식품유형은 ‘혼합음료’예요\n우유라고 생각하고 마시면 살짝 다르게 느껴질 수 있어요", "p15": "단백질은 3g이라\n우유 대신 마시는 용도는 아니에요", "p16": "영양정보는 한 병에 나트륨 185mg, 탄수화물 39g, 당류 37g, 지방 3.8g, 단백질 3g이에요", "p17": "202kcal면 음료 한 병 치고는 꽤 있는 편이라\n간식으로 마시면 그날 단 건 그걸로 끝내는 게 좋아요", "p18": "제일 걸리는 건 당류 37g이에요\n하루 기준 37%라 각설탕으로 치면 12개쯤 되는 양이에요", "p19": "달콤한 게 좋아서 맛있게 마셨지만\n한 병 다 비우고 나면 입이 좀 텁텁해져요", "p20": "그리고 420ml로 줄어든 점!\n예전 500ml 생각하고 사면 살짝 서운할 수 있어요", "p21": "색은 카민 색소로 낸 거고 감미료로 스테비아가 들어가요\n이런 성분 신경 쓰는 분들은 라벨 한 번 보고 사세요", "p22": "저는 맛있게 마셨지만\n매일 한 병씩 마시기엔 부담스러운 단맛이에요", "p23": "다 마시고 나면 뚜껑이랑 라벨은 떼서 따로 버려주세요\n라벨에도 분리배출 표시가 그려져 있어요", "p24": "딸기우유 좋아하고 가끔 확 달콤한 게 땡기는 날\n그런 날 한 병이면 기분이 꽤 좋아져요", "p25": "반대로 깔끔한 맛을 찾거나 당 줄이는 중이면\n패스하는 게 좋아요 ㅎㅎ", "p26": "일본에는 같은 시리즈로 바나나맛도 있는 모양이에요\n다음엔 그거도 사서 비교해볼까 해요", "p27": "오늘도 끝까지 읽어주셔서 감사합니다 :)\n다음에 또 솔직한 후기 들고 올게요!", "body": "안녕하세요 :)\n오늘은 회사 책상에서 딸기우유가 땡겨서\n꺼내 마신 산가리아 마로야카 딸기밀크맛 후기예요 🍓\n\n일본 음료 코너 지날 때마다 분홍 병이 눈에 밟혀서\n한 번 사봤는데 생각보다 진해서\n먹으면서 사진을 다 찍어놨어요 ㅎㅎ\n\n• 제품명 : 산가리아 마로야카 딸기밀크맛 (SANGARIA まろやか いちご&ミルク)\n• 내용량 : 420ml · 202kcal\n• 식품유형 : 혼합음료\n• 원재료 : 정제수, 설탕, 우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06% 등\n• 제조사 : JAPAN SANGARIA BEVERAGE CO.,LTD (일본)\n• 수입원 : (주)엔제이\n✓ 소비기한 : 뚜껑에 표시된 년월 01일까지 (제 병은 2027년으로 표시돼 있었어요)\n📦 보관 : 직사광선·고온을 피해서 실온 보관\n\n생김새, 용량\n\n420ml라서 한 손에 쏙 들어와요\n500ml 생수병보다 한 단계 작은 느낌이에요\n\n가방에 넣어 다니기도 부담 없고\n책상에 세워두면 라벨이 예뻐서 자꾸 눈이 가요 ㅋㅋ\n\n근데 한글 라벨에 ‘종전 내용량 500ml’라고 작게 적혀 있더라고요\n같은 값이면 80ml 줄어든 셈이라 살짝 아쉬웠어요 ㅜㅜ\n\n맛\n\n뚜껑 열면 딸기 향이 확 올라와요\n진짜 딸기보다는 딸기우유 사탕 쪽에 가까운 향이에요\n\n색은 연한 분홍 우유빛이라\n보기만 해도 달 것 같은 색이에요 🍓\n\n마셔보면 우유 3.2%에 생크림까지 들어서인지\n생각보다 크리미하고 부드러워요\n\n딸기 맛은 과즙 1%라서 그런지\n상큼하다기보다는 달콤한 쪽에 가까워요\n\n차갑게 마셔야 훨씬 맛있어요\n실온에 두면 단맛이 더 뻑뻑해지는 느낌이더라고요\n\n목 넘김이 꽤 진해서\n물처럼 벌컥벌컥보다는 한 모금씩 마시게 돼요\n\n라벨 읽어보기\n\n일본어 라벨에는 果汁1%가 크게 적혀 있고\n홋카이도산 생크림 마크도 붙어 있어요\n\n한글 표시사항을 보면 원재료 1번이 정제수, 2번이 설탕이에요\n우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06%\n\n우유가 들어 있어도 식품유형은 ‘혼합음료’예요\n우유라고 생각하고 마시면 살짝 다르게 느껴질 수 있어요\n\n단백질은 3g이라\n우유 대신 마시는 용도는 아니에요\n\n영양정보는 한 병에 나트륨 185mg, 탄수화물 39g, 당류 37g, 지방 3.8g, 단백질 3g이에요\n\n202kcal면 음료 한 병 치고는 꽤 있는 편이라\n간식으로 마시면 그날 단 건 그걸로 끝내는 게 좋아요\n\n아쉬운 점\n\n제일 걸리는 건 당류 37g이에요\n하루 기준 37%라 각설탕으로 치면 12개쯤 되는 양이에요\n\n달콤한 게 좋아서 맛있게 마셨지만\n한 병 다 비우고 나면 입이 좀 텁텁해져요\n\n그리고 420ml로 줄어든 점!\n예전 500ml 생각하고 사면 살짝 서운할 수 있어요\n\n색은 카민 색소로 낸 거고 감미료로 스테비아가 들어가요\n이런 성분 신경 쓰는 분들은 라벨 한 번 보고 사세요\n\n저는 맛있게 마셨지만\n매일 한 병씩 마시기엔 부담스러운 단맛이에요\n\n다 마시고 나면 뚜껑이랑 라벨은 떼서 따로 버려주세요\n라벨에도 분리배출 표시가 그려져 있어요\n\n이런 분께\n\n딸기우유 좋아하고 가끔 확 달콤한 게 땡기는 날\n그런 날 한 병이면 기분이 꽤 좋아져요\n\n반대로 깔끔한 맛을 찾거나 당 줄이는 중이면\n패스하는 게 좋아요 ㅎㅎ\n\n일본에는 같은 시리즈로 바나나맛도 있는 모양이에요\n다음엔 그거도 사서 비교해볼까 해요\n\n오늘도 끝까지 읽어주셔서 감사합니다 :)\n다음에 또 솔직한 후기 들고 올게요!", "all": "안녕하세요 :)\n오늘은 회사 책상에서 딸기우유가 땡겨서\n꺼내 마신 산가리아 마로야카 딸기밀크맛 후기예요 🍓\n\n일본 음료 코너 지날 때마다 분홍 병이 눈에 밟혀서\n한 번 사봤는데 생각보다 진해서\n먹으면서 사진을 다 찍어놨어요 ㅎㅎ\n\n• 제품명 : 산가리아 마로야카 딸기밀크맛 (SANGARIA まろやか いちご&ミルク)\n• 내용량 : 420ml · 202kcal\n• 식품유형 : 혼합음료\n• 원재료 : 정제수, 설탕, 우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06% 등\n• 제조사 : JAPAN SANGARIA BEVERAGE CO.,LTD (일본)\n• 수입원 : (주)엔제이\n✓ 소비기한 : 뚜껑에 표시된 년월 01일까지 (제 병은 2027년으로 표시돼 있었어요)\n📦 보관 : 직사광선·고온을 피해서 실온 보관\n\n생김새, 용량\n\n420ml라서 한 손에 쏙 들어와요\n500ml 생수병보다 한 단계 작은 느낌이에요\n\n가방에 넣어 다니기도 부담 없고\n책상에 세워두면 라벨이 예뻐서 자꾸 눈이 가요 ㅋㅋ\n\n근데 한글 라벨에 ‘종전 내용량 500ml’라고 작게 적혀 있더라고요\n같은 값이면 80ml 줄어든 셈이라 살짝 아쉬웠어요 ㅜㅜ\n\n맛\n\n뚜껑 열면 딸기 향이 확 올라와요\n진짜 딸기보다는 딸기우유 사탕 쪽에 가까운 향이에요\n\n색은 연한 분홍 우유빛이라\n보기만 해도 달 것 같은 색이에요 🍓\n\n마셔보면 우유 3.2%에 생크림까지 들어서인지\n생각보다 크리미하고 부드러워요\n\n딸기 맛은 과즙 1%라서 그런지\n상큼하다기보다는 달콤한 쪽에 가까워요\n\n차갑게 마셔야 훨씬 맛있어요\n실온에 두면 단맛이 더 뻑뻑해지는 느낌이더라고요\n\n목 넘김이 꽤 진해서\n물처럼 벌컥벌컥보다는 한 모금씩 마시게 돼요\n\n라벨 읽어보기\n\n일본어 라벨에는 果汁1%가 크게 적혀 있고\n홋카이도산 생크림 마크도 붙어 있어요\n\n한글 표시사항을 보면 원재료 1번이 정제수, 2번이 설탕이에요\n우유 3.2%, 전지분유 1.9%, 딸기과쥬스 1%, 유크림 0.06%\n\n우유가 들어 있어도 식품유형은 ‘혼합음료’예요\n우유라고 생각하고 마시면 살짝 다르게 느껴질 수 있어요\n\n단백질은 3g이라\n우유 대신 마시는 용도는 아니에요\n\n영양정보는 한 병에 나트륨 185mg, 탄수화물 39g, 당류 37g, 지방 3.8g, 단백질 3g이에요\n\n202kcal면 음료 한 병 치고는 꽤 있는 편이라\n간식으로 마시면 그날 단 건 그걸로 끝내는 게 좋아요\n\n아쉬운 점\n\n제일 걸리는 건 당류 37g이에요\n하루 기준 37%라 각설탕으로 치면 12개쯤 되는 양이에요\n\n달콤한 게 좋아서 맛있게 마셨지만\n한 병 다 비우고 나면 입이 좀 텁텁해져요\n\n그리고 420ml로 줄어든 점!\n예전 500ml 생각하고 사면 살짝 서운할 수 있어요\n\n색은 카민 색소로 낸 거고 감미료로 스테비아가 들어가요\n이런 성분 신경 쓰는 분들은 라벨 한 번 보고 사세요\n\n저는 맛있게 마셨지만\n매일 한 병씩 마시기엔 부담스러운 단맛이에요\n\n다 마시고 나면 뚜껑이랑 라벨은 떼서 따로 버려주세요\n라벨에도 분리배출 표시가 그려져 있어요\n\n이런 분께\n\n딸기우유 좋아하고 가끔 확 달콤한 게 땡기는 날\n그런 날 한 병이면 기분이 꽤 좋아져요\n\n반대로 깔끔한 맛을 찾거나 당 줄이는 중이면\n패스하는 게 좋아요 ㅎㅎ\n\n일본에는 같은 시리즈로 바나나맛도 있는 모양이에요\n다음엔 그거도 사서 비교해볼까 해요\n\n오늘도 끝까지 읽어주셔서 감사합니다 :)\n다음에 또 솔직한 후기 들고 올게요!", "tags": "#산가리아딸기우유 #산가리아 #마로야카딸기밀크 #이치고밀크 #일본딸기우유 #딸기우유추천 #편의점음료 #일본음료 #딸기우유칼로리 #마로야카", "settingsTags": "산가리아딸기우유 산가리아 마로야카딸기밀크 이치고밀크 일본딸기우유 딸기우유추천 편의점음료 일본음료 딸기우유칼로리 마로야카", "title0": "[산가리아] 마로야카 딸기밀크맛 : 420ml 솔직후기, 칼로리·당류까지", "title1": "산가리아 딸기우유 솔직후기 · 마로야카 이치고밀크 칼로리 당류 총정리", "title2": "[산가리아] 마로야카 딸기밀크맛 : 홋카이도 생크림 넣은 일본 딸기우유 후기"}}, {"title": "[삼립] 호빵 발효미종 정통단팥 : 4개입 솔직후기, 253kcal·당류까지", "date": "2026.12.10 (목)", "label": "하빈 님 리뷰 블로그", "cat": "편의점·겨울 간식 · 삼립호빵 리뷰", "slug": "samlip", "imgBase": "assets/blog/samlip/", "dlPrefix": "삼립호빵", "titles": ["[삼립] 호빵 발효미종 정통단팥 : 4개입 솔직후기, 253kcal·당류까지", "삼립호빵 정통단팥 솔직후기 · 편의점 겨울 간식 호빵, 데우는 법까지", "[삼립호빵] 발효미종 정통단팥 4개입 : 보송보송 단팥호빵 찐후기"], "hashtags": "#삼립호빵 #삼립호빵정통단팥 #발효미종 #편의점호빵 #겨울간식 #호빵추천 #단팥호빵 #삼립호빵칼로리 #회사간식 #호빵데우는법", "settingsTags": "삼립호빵 삼립호빵정통단팥 발효미종 편의점호빵 겨울간식 호빵추천 단팥호빵 삼립호빵칼로리 회사간식 호빵데우는법", "editor": ["제목 : 위 3안 중 하나 고르기 ([삼립] 대괄호 형식 그대로)", "소제목 : 생김새, 4개입 / 데우는 법 / 맛, 식감 / 영양정보 / 아쉬운 점 / 이런 분께 — 6줄에 에디터 ‘소제목’ 서식", "대표사진 : 맨 위 앞면 공명 컷(front) — 봉지가 제일 잘 보여요", "사진 9장 : 자리 표시 그대로 넣기 (이미지 복사가 막히면 저장 후 사진첩에서 업로드)", "주제 선택 : 발행 설정에서 ‘리뷰’나 ‘일상’ 계열 고르기", "태그 : 발행 태그를 # 없이 하단 태그란에 붙여넣기 (본문 끝에는 해시태그 안 붙임)", "맛 표현 : ‘보송보송’, ‘진한 단팥’ 두세 줄만 하빈 님 입맛대로 바꿔도 자연스러워요", "확인 : 253kcal·당류 26g·조리법은 라벨 사진 그대로 (지어낸 수치 없음)"], "steps": ["① <b>글 전체 복사</b> → 네이버 글쓰기 본문에 붙여넣기", "② 사진 자리마다 <b>📋 이미지 복사</b> → 그 자리에서 붙여넣기 (안 되면 <b>⬇️ 저장</b> 후 사진첩에서 올리기)", "③ 해시태그는 본문에 안 붙어요 — 글 하단 <b>태그</b>란에 <b>🏷️ 발행 태그 복사</b>(# 없이) 붙여넣기", "④ 대표사진은 맨 위 <b>앞면 공명 컷</b>으로 잡기", "※ 탭 위 <b>🫘 삼립호빵</b> 버튼을 누르면 이 초안으로 바뀌어요 (산가리아 초안은 그대로 남아 있어요)."], "blocks": [{"t": "photos", "items": [{"id": "front", "label": "제품 앞면 · 공명 모델"}], "alt": false}, {"t": "p", "h": "안녕하세요 :)<br />오늘은 회사에서 간식으로 나온<br />삼립호빵 발효미종 정통단팥 후기예요 🫘"}, {"t": "p", "h": "겨울만 되면 편의점 앞에서<br />호빵 쪄지는 냄새가 진짜 못 참잖아요<br />오늘은 회사에서 하나 받아서<br />전자레인지로 촉촉하게 데워 먹어봤어요 ㅎㅎ"}, {"t": "p", "h": "• 제품명 : 삼립호빵 발효미종 정통단팥 (4개입)<br />• 내용량 : 총 380g (95g × 4개) · 1개 253kcal<br />• 식품유형 : 빵류<br />• 보관 : 직사광선을 피해 실온 보관<br />✓ 소비기한 : 제 건 딱 오늘(2026.12.10)까지였어요<br />🍽️ 데우기 : 찜 약 10분 / 프라이팬 구이 / 에어프라이어 160℃ 약 10분"}, {"t": "sub", "text": "생김새, 4개입"}, {"t": "photos", "items": [{"id": "logo", "label": "로고 · 모델 근접"}, {"id": "cut", "label": "단면 일러스트"}], "alt": false}, {"t": "p", "h": "포장지는 보라색에 삼립호빵 로고가 딱 붙어 있어요<br />봉지 모델이 배우 공명이라<br />얼굴이 크게 나와 있는데<br />이거 때문에 학생들이 더 많이 사 갈 것 같더라고요 ㅋㅋ"}, {"t": "p", "h": "앞면에는 ‘오늘 촉촉한 빵 먹었어?’라는 문구랑<br />단팥이 꽉 찬 단면 일러스트가 그려져 있어요<br />4개입 한 봉에 380g이라<br />들어보면 생각보다 묵직해요"}, {"t": "p", "h": "옆면에는 ‘발효미종α’ 표시가 있어요<br />특허받은 토종 유산균 4종에 쌀가루를<br />혼합 발효했다고 라벨에 적혀 있더라고요"}, {"t": "photos", "items": [{"id": "mijong", "label": "발효미종α 안내"}], "alt": false}, {"t": "sub", "text": "데우는 법"}, {"t": "photos", "items": [{"id": "cook", "label": "뒷면 조리법"}], "alt": false}, {"t": "p", "h": "봉지 뒷면에 데우는 법이 그림으로 다 나와 있어요<br />저는 전자레인지 찜기 용기에 물을 조금 붓고<br />호빵 넣고 뚜껑 덮어서 데웠어요"}, {"t": "p", "h": "라벨에 적힌 방법은 이래요<br />찜기 — 물이 끓으면 약한 불로 줄이고 뚜껑 덮어 약 10분<br />프라이팬 — 기름 살짝 두르고 앞뒤로 노릇노릇<br />에어프라이어 — 기름 살짝 바르고 160℃에서 약 10분"}, {"t": "p", "h": "전자레인지에 그냥 돌리면 빵 끝이 딱딱해질 때가 있는데<br />찜기 용기로 돌리니까 겉이 촉촉하게 잘 됐어요<br />전자레인지밖에 없으면 젖은 키친타월을 감싸서<br />30~40초만 돌려도 촉촉해져요"}, {"t": "photos", "items": [{"id": "whole", "label": "데운 호빵 그대로"}], "alt": false}, {"t": "p", "h": "봉지에서 꺼내면 이렇게 반질반질해요<br />색은 완전 흰색이 아니라 살짝 아이보리빛이고<br />김이 팍 올라오는 게 겨울 냄새 나요 ㅎㅎ"}, {"t": "sub", "text": "맛, 식감"}, {"t": "p", "h": "한입 베어물면 빵이 진짜 보송보송해요<br />편의점 호빵이 겉만 딱딱하고 속은 허전할 때가 있는데<br />이건 끝까지 폭신해요"}, {"t": "photos", "items": [{"id": "half", "label": "반 갈라서 본 단면"}, {"id": "paste", "label": "팥 앙금 속"}], "alt": false}, {"t": "p", "h": "반 갈라보면 팥 앙금이 가운데 진하게 들어 있어요<br />색이 까만 편이라 처음엔 팥보다 초콜릿 같아 보였는데<br />먹어보면 달콤하고 진한 단팥 맛이에요"}, {"t": "p", "h": "팥 알갱이가 씹히는 앙금이 아니라<br />부드럽게 갈린 타입이라 식감이 깔끔해요<br />저는 이게 오히려 좋더라고요 ㅎㅎ"}, {"t": "p", "h": "우유랑 먹으면 진짜 딱이에요<br />입 안이 살짝 텁텁할 때 우유 한 모금이면 정리돼요"}, {"t": "sub", "text": "영양정보"}, {"t": "photos", "items": [{"id": "nutri", "label": "영양정보"}], "alt": false}, {"t": "p", "h": "1개 95g에 253kcal예요<br />나트륨 270mg, 탄수화물 53g, 당류 26g, 지방 1.9g, 단백질 6g이고<br />지방은 낮은 편인데 탄수화물은 꽤 있어요"}, {"t": "p", "h": "간식으로 하나 먹기엔 괜찮은데<br />밥 먹고 디저트로 하나 더 먹으면<br />그날 탄수화물은 좀 넘치겠더라고요"}, {"t": "sub", "text": "아쉬운 점"}, {"t": "p", "h": "제일 걸리는 건 당류 26g이에요<br />1개로 하루 당류 기준 26%라<br />단 걸 별로 안 좋아하는 분은 꽤 달게 느껴질 수 있어요"}, {"t": "p", "h": "그리고 식으면 빵이 금방 퍽퍽해져요<br />데운 지 10분만 지나도 결이 살짝 거칠어지니까<br />따뜻할 때 바로 먹는 게 제일 맛있어요"}, {"t": "p", "h": "4개입이라 다 먹으면 1,012kcal예요<br />한 봉지 다 먹을 생각이면<br />우유랑 같이 나눠 먹는 게 좋겠더라고요"}, {"t": "p", "h": "소비기한이 짧은 편이라<br />제 건 딱 오늘까지였어요<br />사두고 천천히 먹기보다는 사면 바로 먹는 게 좋아요"}, {"t": "sub", "text": "이런 분께"}, {"t": "p", "h": "겨울에 따뜻한 간식이 땡기는 날<br />회사 탕비실이나 편의점에서 호빵 앞에서 고민될 때<br />이거 그냥 집어도 실패는 없어요 ㅎㅎ"}, {"t": "p", "h": "진한 단팥 앙금을 좋아하는 분이면 더 만족할 거예요<br />반대로 단 거 줄이는 중이거나<br />팥 알갱이 씹히는 앙금을 좋아하면 패스하세요"}, {"t": "p", "h": "오늘도 끝까지 읽어주셔서 감사합니다 :)<br />다음에 또 솔직한 후기 들고 올게요!"}], "photoCount": 9, "paraCount": 23, "copy": {"p0": "안녕하세요 :)\n오늘은 회사에서 간식으로 나온\n삼립호빵 발효미종 정통단팥 후기예요 🫘", "p1": "겨울만 되면 편의점 앞에서\n호빵 쪄지는 냄새가 진짜 못 참잖아요\n오늘은 회사에서 하나 받아서\n전자레인지로 촉촉하게 데워 먹어봤어요 ㅎㅎ", "p2": "• 제품명 : 삼립호빵 발효미종 정통단팥 (4개입)\n• 내용량 : 총 380g (95g × 4개) · 1개 253kcal\n• 식품유형 : 빵류\n• 보관 : 직사광선을 피해 실온 보관\n✓ 소비기한 : 제 건 딱 오늘(2026.12.10)까지였어요\n🍽️ 데우기 : 찜 약 10분 / 프라이팬 구이 / 에어프라이어 160℃ 약 10분", "p3": "포장지는 보라색에 삼립호빵 로고가 딱 붙어 있어요\n봉지 모델이 배우 공명이라\n얼굴이 크게 나와 있는데\n이거 때문에 학생들이 더 많이 사 갈 것 같더라고요 ㅋㅋ", "p4": "앞면에는 ‘오늘 촉촉한 빵 먹었어?’라는 문구랑\n단팥이 꽉 찬 단면 일러스트가 그려져 있어요\n4개입 한 봉에 380g이라\n들어보면 생각보다 묵직해요", "p5": "옆면에는 ‘발효미종α’ 표시가 있어요\n특허받은 토종 유산균 4종에 쌀가루를\n혼합 발효했다고 라벨에 적혀 있더라고요", "p6": "봉지 뒷면에 데우는 법이 그림으로 다 나와 있어요\n저는 전자레인지 찜기 용기에 물을 조금 붓고\n호빵 넣고 뚜껑 덮어서 데웠어요", "p7": "라벨에 적힌 방법은 이래요\n찜기 — 물이 끓으면 약한 불로 줄이고 뚜껑 덮어 약 10분\n프라이팬 — 기름 살짝 두르고 앞뒤로 노릇노릇\n에어프라이어 — 기름 살짝 바르고 160℃에서 약 10분", "p8": "전자레인지에 그냥 돌리면 빵 끝이 딱딱해질 때가 있는데\n찜기 용기로 돌리니까 겉이 촉촉하게 잘 됐어요\n전자레인지밖에 없으면 젖은 키친타월을 감싸서\n30~40초만 돌려도 촉촉해져요", "p9": "봉지에서 꺼내면 이렇게 반질반질해요\n색은 완전 흰색이 아니라 살짝 아이보리빛이고\n김이 팍 올라오는 게 겨울 냄새 나요 ㅎㅎ", "p10": "한입 베어물면 빵이 진짜 보송보송해요\n편의점 호빵이 겉만 딱딱하고 속은 허전할 때가 있는데\n이건 끝까지 폭신해요", "p11": "반 갈라보면 팥 앙금이 가운데 진하게 들어 있어요\n색이 까만 편이라 처음엔 팥보다 초콜릿 같아 보였는데\n먹어보면 달콤하고 진한 단팥 맛이에요", "p12": "팥 알갱이가 씹히는 앙금이 아니라\n부드럽게 갈린 타입이라 식감이 깔끔해요\n저는 이게 오히려 좋더라고요 ㅎㅎ", "p13": "우유랑 먹으면 진짜 딱이에요\n입 안이 살짝 텁텁할 때 우유 한 모금이면 정리돼요", "p14": "1개 95g에 253kcal예요\n나트륨 270mg, 탄수화물 53g, 당류 26g, 지방 1.9g, 단백질 6g이고\n지방은 낮은 편인데 탄수화물은 꽤 있어요", "p15": "간식으로 하나 먹기엔 괜찮은데\n밥 먹고 디저트로 하나 더 먹으면\n그날 탄수화물은 좀 넘치겠더라고요", "p16": "제일 걸리는 건 당류 26g이에요\n1개로 하루 당류 기준 26%라\n단 걸 별로 안 좋아하는 분은 꽤 달게 느껴질 수 있어요", "p17": "그리고 식으면 빵이 금방 퍽퍽해져요\n데운 지 10분만 지나도 결이 살짝 거칠어지니까\n따뜻할 때 바로 먹는 게 제일 맛있어요", "p18": "4개입이라 다 먹으면 1,012kcal예요\n한 봉지 다 먹을 생각이면\n우유랑 같이 나눠 먹는 게 좋겠더라고요", "p19": "소비기한이 짧은 편이라\n제 건 딱 오늘까지였어요\n사두고 천천히 먹기보다는 사면 바로 먹는 게 좋아요", "p20": "겨울에 따뜻한 간식이 땡기는 날\n회사 탕비실이나 편의점에서 호빵 앞에서 고민될 때\n이거 그냥 집어도 실패는 없어요 ㅎㅎ", "p21": "진한 단팥 앙금을 좋아하는 분이면 더 만족할 거예요\n반대로 단 거 줄이는 중이거나\n팥 알갱이 씹히는 앙금을 좋아하면 패스하세요", "p22": "오늘도 끝까지 읽어주셔서 감사합니다 :)\n다음에 또 솔직한 후기 들고 올게요!", "body": "안녕하세요 :)\n오늘은 회사에서 간식으로 나온\n삼립호빵 발효미종 정통단팥 후기예요 🫘\n\n겨울만 되면 편의점 앞에서\n호빵 쪄지는 냄새가 진짜 못 참잖아요\n오늘은 회사에서 하나 받아서\n전자레인지로 촉촉하게 데워 먹어봤어요 ㅎㅎ\n\n• 제품명 : 삼립호빵 발효미종 정통단팥 (4개입)\n• 내용량 : 총 380g (95g × 4개) · 1개 253kcal\n• 식품유형 : 빵류\n• 보관 : 직사광선을 피해 실온 보관\n✓ 소비기한 : 제 건 딱 오늘(2026.12.10)까지였어요\n🍽️ 데우기 : 찜 약 10분 / 프라이팬 구이 / 에어프라이어 160℃ 약 10분\n\n생김새, 4개입\n\n포장지는 보라색에 삼립호빵 로고가 딱 붙어 있어요\n봉지 모델이 배우 공명이라\n얼굴이 크게 나와 있는데\n이거 때문에 학생들이 더 많이 사 갈 것 같더라고요 ㅋㅋ\n\n앞면에는 ‘오늘 촉촉한 빵 먹었어?’라는 문구랑\n단팥이 꽉 찬 단면 일러스트가 그려져 있어요\n4개입 한 봉에 380g이라\n들어보면 생각보다 묵직해요\n\n옆면에는 ‘발효미종α’ 표시가 있어요\n특허받은 토종 유산균 4종에 쌀가루를\n혼합 발효했다고 라벨에 적혀 있더라고요\n\n데우는 법\n\n봉지 뒷면에 데우는 법이 그림으로 다 나와 있어요\n저는 전자레인지 찜기 용기에 물을 조금 붓고\n호빵 넣고 뚜껑 덮어서 데웠어요\n\n라벨에 적힌 방법은 이래요\n찜기 — 물이 끓으면 약한 불로 줄이고 뚜껑 덮어 약 10분\n프라이팬 — 기름 살짝 두르고 앞뒤로 노릇노릇\n에어프라이어 — 기름 살짝 바르고 160℃에서 약 10분\n\n전자레인지에 그냥 돌리면 빵 끝이 딱딱해질 때가 있는데\n찜기 용기로 돌리니까 겉이 촉촉하게 잘 됐어요\n전자레인지밖에 없으면 젖은 키친타월을 감싸서\n30~40초만 돌려도 촉촉해져요\n\n봉지에서 꺼내면 이렇게 반질반질해요\n색은 완전 흰색이 아니라 살짝 아이보리빛이고\n김이 팍 올라오는 게 겨울 냄새 나요 ㅎㅎ\n\n맛, 식감\n\n한입 베어물면 빵이 진짜 보송보송해요\n편의점 호빵이 겉만 딱딱하고 속은 허전할 때가 있는데\n이건 끝까지 폭신해요\n\n반 갈라보면 팥 앙금이 가운데 진하게 들어 있어요\n색이 까만 편이라 처음엔 팥보다 초콜릿 같아 보였는데\n먹어보면 달콤하고 진한 단팥 맛이에요\n\n팥 알갱이가 씹히는 앙금이 아니라\n부드럽게 갈린 타입이라 식감이 깔끔해요\n저는 이게 오히려 좋더라고요 ㅎㅎ\n\n우유랑 먹으면 진짜 딱이에요\n입 안이 살짝 텁텁할 때 우유 한 모금이면 정리돼요\n\n영양정보\n\n1개 95g에 253kcal예요\n나트륨 270mg, 탄수화물 53g, 당류 26g, 지방 1.9g, 단백질 6g이고\n지방은 낮은 편인데 탄수화물은 꽤 있어요\n\n간식으로 하나 먹기엔 괜찮은데\n밥 먹고 디저트로 하나 더 먹으면\n그날 탄수화물은 좀 넘치겠더라고요\n\n아쉬운 점\n\n제일 걸리는 건 당류 26g이에요\n1개로 하루 당류 기준 26%라\n단 걸 별로 안 좋아하는 분은 꽤 달게 느껴질 수 있어요\n\n그리고 식으면 빵이 금방 퍽퍽해져요\n데운 지 10분만 지나도 결이 살짝 거칠어지니까\n따뜻할 때 바로 먹는 게 제일 맛있어요\n\n4개입이라 다 먹으면 1,012kcal예요\n한 봉지 다 먹을 생각이면\n우유랑 같이 나눠 먹는 게 좋겠더라고요\n\n소비기한이 짧은 편이라\n제 건 딱 오늘까지였어요\n사두고 천천히 먹기보다는 사면 바로 먹는 게 좋아요\n\n이런 분께\n\n겨울에 따뜻한 간식이 땡기는 날\n회사 탕비실이나 편의점에서 호빵 앞에서 고민될 때\n이거 그냥 집어도 실패는 없어요 ㅎㅎ\n\n진한 단팥 앙금을 좋아하는 분이면 더 만족할 거예요\n반대로 단 거 줄이는 중이거나\n팥 알갱이 씹히는 앙금을 좋아하면 패스하세요\n\n오늘도 끝까지 읽어주셔서 감사합니다 :)\n다음에 또 솔직한 후기 들고 올게요!", "all": "안녕하세요 :)\n오늘은 회사에서 간식으로 나온\n삼립호빵 발효미종 정통단팥 후기예요 🫘\n\n겨울만 되면 편의점 앞에서\n호빵 쪄지는 냄새가 진짜 못 참잖아요\n오늘은 회사에서 하나 받아서\n전자레인지로 촉촉하게 데워 먹어봤어요 ㅎㅎ\n\n• 제품명 : 삼립호빵 발효미종 정통단팥 (4개입)\n• 내용량 : 총 380g (95g × 4개) · 1개 253kcal\n• 식품유형 : 빵류\n• 보관 : 직사광선을 피해 실온 보관\n✓ 소비기한 : 제 건 딱 오늘(2026.12.10)까지였어요\n🍽️ 데우기 : 찜 약 10분 / 프라이팬 구이 / 에어프라이어 160℃ 약 10분\n\n생김새, 4개입\n\n포장지는 보라색에 삼립호빵 로고가 딱 붙어 있어요\n봉지 모델이 배우 공명이라\n얼굴이 크게 나와 있는데\n이거 때문에 학생들이 더 많이 사 갈 것 같더라고요 ㅋㅋ\n\n앞면에는 ‘오늘 촉촉한 빵 먹었어?’라는 문구랑\n단팥이 꽉 찬 단면 일러스트가 그려져 있어요\n4개입 한 봉에 380g이라\n들어보면 생각보다 묵직해요\n\n옆면에는 ‘발효미종α’ 표시가 있어요\n특허받은 토종 유산균 4종에 쌀가루를\n혼합 발효했다고 라벨에 적혀 있더라고요\n\n데우는 법\n\n봉지 뒷면에 데우는 법이 그림으로 다 나와 있어요\n저는 전자레인지 찜기 용기에 물을 조금 붓고\n호빵 넣고 뚜껑 덮어서 데웠어요\n\n라벨에 적힌 방법은 이래요\n찜기 — 물이 끓으면 약한 불로 줄이고 뚜껑 덮어 약 10분\n프라이팬 — 기름 살짝 두르고 앞뒤로 노릇노릇\n에어프라이어 — 기름 살짝 바르고 160℃에서 약 10분\n\n전자레인지에 그냥 돌리면 빵 끝이 딱딱해질 때가 있는데\n찜기 용기로 돌리니까 겉이 촉촉하게 잘 됐어요\n전자레인지밖에 없으면 젖은 키친타월을 감싸서\n30~40초만 돌려도 촉촉해져요\n\n봉지에서 꺼내면 이렇게 반질반질해요\n색은 완전 흰색이 아니라 살짝 아이보리빛이고\n김이 팍 올라오는 게 겨울 냄새 나요 ㅎㅎ\n\n맛, 식감\n\n한입 베어물면 빵이 진짜 보송보송해요\n편의점 호빵이 겉만 딱딱하고 속은 허전할 때가 있는데\n이건 끝까지 폭신해요\n\n반 갈라보면 팥 앙금이 가운데 진하게 들어 있어요\n색이 까만 편이라 처음엔 팥보다 초콜릿 같아 보였는데\n먹어보면 달콤하고 진한 단팥 맛이에요\n\n팥 알갱이가 씹히는 앙금이 아니라\n부드럽게 갈린 타입이라 식감이 깔끔해요\n저는 이게 오히려 좋더라고요 ㅎㅎ\n\n우유랑 먹으면 진짜 딱이에요\n입 안이 살짝 텁텁할 때 우유 한 모금이면 정리돼요\n\n영양정보\n\n1개 95g에 253kcal예요\n나트륨 270mg, 탄수화물 53g, 당류 26g, 지방 1.9g, 단백질 6g이고\n지방은 낮은 편인데 탄수화물은 꽤 있어요\n\n간식으로 하나 먹기엔 괜찮은데\n밥 먹고 디저트로 하나 더 먹으면\n그날 탄수화물은 좀 넘치겠더라고요\n\n아쉬운 점\n\n제일 걸리는 건 당류 26g이에요\n1개로 하루 당류 기준 26%라\n단 걸 별로 안 좋아하는 분은 꽤 달게 느껴질 수 있어요\n\n그리고 식으면 빵이 금방 퍽퍽해져요\n데운 지 10분만 지나도 결이 살짝 거칠어지니까\n따뜻할 때 바로 먹는 게 제일 맛있어요\n\n4개입이라 다 먹으면 1,012kcal예요\n한 봉지 다 먹을 생각이면\n우유랑 같이 나눠 먹는 게 좋겠더라고요\n\n소비기한이 짧은 편이라\n제 건 딱 오늘까지였어요\n사두고 천천히 먹기보다는 사면 바로 먹는 게 좋아요\n\n이런 분께\n\n겨울에 따뜻한 간식이 땡기는 날\n회사 탕비실이나 편의점에서 호빵 앞에서 고민될 때\n이거 그냥 집어도 실패는 없어요 ㅎㅎ\n\n진한 단팥 앙금을 좋아하는 분이면 더 만족할 거예요\n반대로 단 거 줄이는 중이거나\n팥 알갱이 씹히는 앙금을 좋아하면 패스하세요\n\n오늘도 끝까지 읽어주셔서 감사합니다 :)\n다음에 또 솔직한 후기 들고 올게요!", "tags": "#삼립호빵 #삼립호빵정통단팥 #발효미종 #편의점호빵 #겨울간식 #호빵추천 #단팥호빵 #삼립호빵칼로리 #회사간식 #호빵데우는법", "settingsTags": "삼립호빵 삼립호빵정통단팥 발효미종 편의점호빵 겨울간식 호빵추천 단팥호빵 삼립호빵칼로리 회사간식 호빵데우는법", "title0": "[삼립] 호빵 발효미종 정통단팥 : 4개입 솔직후기, 253kcal·당류까지", "title1": "삼립호빵 정통단팥 솔직후기 · 편의점 겨울 간식 호빵, 데우는 법까지", "title2": "[삼립호빵] 발효미종 정통단팥 4개입 : 보송보송 단팥호빵 찐후기"}}]/*__BLOG_DATA_END__*/;
@@ -4162,59 +2125,50 @@
   }
 
 
+
+
   /* ---------------- 라우팅 ---------------- */
+  const TOP_TABS = ['shorts', 'blog', 'threads', 'ebook'];
+
   function parseHash() {
     const raw = location.hash.replace(/^#\/?/, '');
-    const [tab, id] = raw.split('/');
-    return { tab: TABS[tab] || tab === 'today' ? tab : 'pingtv', id: id || null };
+    const [tab, sub] = raw.split('/');
+    if (tab === 'pingtv' || tab === 'pingkick') return { tab: 'shorts', sub: tab };
+    return { tab: TOP_TABS.indexOf(tab) >= 0 ? tab : 'shorts', sub: sub || null };
   }
 
   function route() {
-    const { tab, id } = parseHash();
-    if (tab && TABS[tab]) activeTab = tab;
-    if (tab === 'today') activeTab = 'today';
+    const { tab, sub } = parseHash();
+    activeTab = tab;
+    if (sub === 'pingtv' || sub === 'pingkick') activeSub = sub;
 
-    document.querySelectorAll('.tab-btn').forEach(b => {
-      b.classList.toggle('active', b.dataset.tab === activeTab);
-    });
+    document.querySelectorAll('#tabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === activeTab));
 
-    if (id) renderDetail(id); else renderList();
+    const show = (id, on) => { const el = $(id); if (el) el.style.display = on ? 'block' : 'none'; };
+    show('#shortsView', activeTab === 'shorts');
+    show('#blogView', activeTab === 'blog');
+    show('#threadsView', activeTab === 'threads');
+    show('#ebookView', activeTab === 'ebook');
+
+    if (activeTab === 'shorts') renderShorts();
+    if (activeTab === 'blog' && typeof renderBlog === 'function') renderBlog();
+    if (activeTab === 'threads' && typeof renderThreads === 'function') renderThreads();
   }
 
   document.addEventListener('click', (e) => {
-    const tabBtn = e.target.closest('.tab-btn');
-    if (tabBtn) {
-      location.hash = tabBtn.dataset.tab;
-      return;
-    }
+    const tabBtn = e.target.closest('#tabs .tab-btn');
+    if (tabBtn) { location.hash = tabBtn.dataset.tab; return; }
+    const subBtn = e.target.closest('#subTabs .sub-btn');
+    if (subBtn) { location.hash = subBtn.dataset.sub; return; }
     if (e.target.closest('[data-check]') || e.target.closest('.done-chk')) return;
-    const open = e.target.closest('[data-open]');
-    if (open) {
-      location.hash = activeTab + '/' + open.getAttribute('data-open');
-      return;
-    }
-  });
-
-  $('#backBtn').addEventListener('click', () => {
-    if (history.length > 1) history.back();
-    else location.hash = activeTab;
-    setTimeout(() => { if (parseHash().id) location.hash = activeTab; }, 120);
   });
 
   window.addEventListener('hashchange', route);
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' && e.key !== ' ') return;
-    const card = e.target.closest('[data-open]');
-    if (!card || e.target.closest('[data-check]') || e.target.closest('.done-chk')) return;
-    e.preventDefault();
-    location.hash = activeTab + '/' + card.getAttribute('data-open');
-  });
-
-  // 시작
   if (!location.hash) location.hash = 'pingtv';
   else route();
   loadChecks();
+
   </script>
 </body>
 </html>

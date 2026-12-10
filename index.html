@@ -1084,6 +1084,7 @@
       border:1px solid var(--border); border-radius:999px; padding:6px 12px; background:#fff;
     }
     .tabs.cat { display:flex; flex-wrap:wrap; gap:8px; background:transparent; border:0; padding:0; margin:0 0 22px; justify-content:flex-start; }
+    .tabs.cat.sticky-cat { position:sticky; top:0; z-index:20; padding:8px 0 10px; margin:-8px 0 12px; background:rgba(255,245,248,.86); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
     .tabs.cat .tab-btn {
       font-size:14px; font-weight:800; padding:9px 16px; border-radius:999px;
       border:1.5px solid var(--border); background:#fff; color:var(--muted); box-shadow:none;
@@ -1175,7 +1176,7 @@
     </div>
   </header>
 
-  <nav class="tabs cat" id="tabs">
+  <nav class="tabs cat sticky-cat" id="tabs">
     <button class="tab-btn active" data-tab="shorts">🎬 쇼츠</button>
     <button class="tab-btn" data-tab="blog">📝 블로그</button>
     <button class="tab-btn" data-tab="threads">🧵 스레드</button>

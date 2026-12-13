@@ -1566,8 +1566,8 @@
           <span class="sc-no">${esc(i.no)}</span>
           <span>${SUB[i.tab].emoji} ${SUB[i.tab].name}</span>
           <span>· ${esc(i.date)}</span>
-          <span>· 조회 ${esc(i.views)}</span>
-          <span>· 좋아요 ${esc(i.likes)}</span>
+          ${i.views && i.views !== '—' ? `<span>· 조회 ${esc(i.views)}</span>` : ''}
+          ${i.likes && i.likes !== '—' ? `<span>· 좋아요 ${esc(i.likes)}</span>` : ''}
           <span>· ${esc(i.len)}</span>
         </div>
         <div class="sc-hooks">

@@ -1177,6 +1177,89 @@
       .pl-stat b { font-size:17px; }
       .pl-table { font-size:12px; }
     }
+
+    /* ===== 2026.12.14 🔗 PC 퀵 링크 · 메모함 ===== */
+    .qll {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 15px 16px 14px;
+      margin: 0 0 20px;
+      box-shadow: 0 8px 22px rgba(251,111,146,.08);
+    }
+    .qll-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+    .qll-title { display:flex; flex-direction:column; gap:1px; min-width:0; }
+    .qll-title strong { font-size:15px; font-weight:800; letter-spacing:-0.01em; color:var(--text); }
+    .qll-title em { font-style:normal; font-size:11.5px; font-weight:600; color:var(--muted); }
+    .qll-acts { margin-left:auto; display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+    .qll-count { font-size:11.5px; font-weight:800; color:var(--pink-500); background:var(--pink-100); border-radius:999px; padding:4px 10px; }
+    .qll-mini {
+      font-family:inherit; font-size:11.5px; font-weight:800; cursor:pointer;
+      border:1px solid var(--pink-200); background:#fff; color:var(--pink-500);
+      border-radius:9px; padding:5px 9px; transition:all .15s ease;
+    }
+    .qll-mini:hover { border-color:var(--pink-300); background:var(--bg); }
+    .qll-mini.danger { color:#b02a44; border-color:#ffc9d5; }
+    .qll-mini.danger:hover { background:#fff2f5; }
+    .qll-body { margin-top:12px; }
+    .qll.folded .qll-body { display:none; }
+    .qll-form { display:grid; grid-template-columns: 1.2fr 1fr auto; gap:8px; }
+    .qll-in {
+      width:100%; font-family:inherit; font-size:13.5px; color:var(--text);
+      background:var(--bg); border:1.5px solid var(--border); border-radius:12px;
+      padding:10px 13px; outline:none;
+      transition:border-color .15s ease, background .15s ease;
+    }
+    .qll-in::placeholder { color:#bda3ab; font-weight:600; }
+    .qll-in:focus { border-color:var(--pink-300); background:#fff; }
+    .qll-add {
+      font-family:inherit; font-size:13.5px; font-weight:800; color:#fff; cursor:pointer;
+      background:linear-gradient(135deg,#e84a76,#fb6f92); border:0; border-radius:12px;
+      padding:10px 20px; box-shadow:0 6px 16px rgba(232,74,118,.26); white-space:nowrap;
+    }
+    .qll-add:active { transform:translateY(1px); }
+    .qll-list { display:flex; flex-direction:column; gap:7px; margin-top:11px; max-height:300px; overflow-y:auto; }
+    .qll-list::-webkit-scrollbar { width:6px; }
+    .qll-list::-webkit-scrollbar-thumb { background:var(--pink-200); border-radius:999px; }
+    .qll-item {
+      display:flex; align-items:center; gap:8px;
+      background:var(--bg); border:1px solid var(--border); border-radius:14px;
+      padding:8px 10px;
+    }
+    .qll-jump {
+      flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:1px;
+      text-decoration:none; color:inherit;
+    }
+    .qll-line { display:flex; align-items:baseline; gap:7px; min-width:0; }
+    .qll-name {
+      flex:0 1 auto; min-width:0; font-size:13.5px; font-weight:800; color:#c81e55; line-height:1.42;
+      word-break:keep-all; overflow-wrap:anywhere;
+    }
+    .qll-jump:hover .qll-name { text-decoration:underline; }
+    .qll-time { flex:0 0 auto; font-size:11px; font-weight:700; color:#a98f97; white-space:nowrap; }
+    .qll-url { font-size:11.5px; font-weight:600; color:var(--muted); line-height:1.35; word-break:break-all; }
+    .qll-btn {
+      flex:0 0 auto; font-family:inherit; font-size:11.5px; font-weight:800; cursor:pointer;
+      border:1px solid var(--pink-200); background:#fff; color:var(--pink-500);
+      border-radius:8px; padding:5px 8px;
+    }
+    .qll-btn:hover { background:var(--pink-100); }
+    .qll-btn.del { color:#a17c86; border-color:#f3dbe2; }
+    .qll-btn.del:hover { background:#fff0f4; color:#b02a44; }
+    .qll-empty { text-align:center; padding:16px 10px; font-size:12.5px; font-weight:600; color:var(--muted); line-height:1.7; }
+    .qll-empty b { color:var(--pink-500); }
+    @media (max-width: 720px) {
+      .qll { padding:13px 13px 12px; border-radius:18px; }
+      .qll-title strong { font-size:14px; }
+      .qll-title em { font-size:11px; }
+      .qll-form { grid-template-columns: 1fr auto; gap:7px; }
+      .qll-in.url { grid-column:1; grid-row:1; }
+      .qll-add { grid-column:2; grid-row:1; padding:10px 16px; }
+      .qll-in.memo { grid-column:1 / -1; grid-row:2; }
+      .qll-list { max-height:260px; }
+      .qll-item { flex-wrap:wrap; }
+      .qll-name { font-size:13px; }
+    }
 </style>
 </head>
 <body>
@@ -1196,6 +1279,30 @@
     <button class="tab-btn" data-tab="threads">🧵 스레드</button>
     <button class="tab-btn" data-tab="ebook">📘 전자책</button>
   </nav>
+
+  <!-- ===== 2026.12.14 🔗 PC 퀵 링크 · 메모함 (모든 탭에서 보임) ===== -->
+  <section class="qll" id="qllBox">
+    <div class="qll-head">
+      <div class="qll-title">
+        <strong>🔗 PC 퀵 링크 · 메모함</strong>
+        <em>링크 붙여넣고 [추가] — 이 브라우저에 저장돼서 새로고침해도 그대로 있어요</em>
+      </div>
+      <div class="qll-acts">
+        <span class="qll-count" id="qllCount">0개</span>
+        <button type="button" class="qll-mini" id="qllCopyAll">전체 복사</button>
+        <button type="button" class="qll-mini danger" id="qllClearAll">전체 비우기</button>
+        <button type="button" class="qll-mini" id="qllFold" aria-expanded="true">접기</button>
+      </div>
+    </div>
+    <div class="qll-body">
+      <form class="qll-form" id="qllForm" autocomplete="off">
+        <input class="qll-in url" id="qllUrl" type="text" inputmode="url" enterkeyhint="done" placeholder="링크 붙여넣기 (https://...)" aria-label="링크 주소" />
+        <input class="qll-in memo" id="qllMemo" type="text" maxlength="120" placeholder="메모·제목 (선택)" aria-label="메모 또는 제목" />
+        <button type="submit" class="qll-add">추가</button>
+      </form>
+      <div class="qll-list" id="qllList"></div>
+    </div>
+  </section>
 
   <section id="shortsView">
     <div class="subtabs" id="subTabs">
@@ -1449,6 +1556,44 @@
       {
         "label": "후보 · 미니 트리 고양이 (13초)",
         "url": "https://www.youtube.com/watch?v=k5izE9P-U74"
+      }
+    ]
+  },
+  {
+    "id": "kk1214y",
+    "tab": "pingkick",
+    "no": "⑥",
+    "date": "2026.12.14",
+    "views": "—",
+    "likes": "—",
+    "len": "1:01 · 원본 4편",
+    "srcLabel": "틱톡 @goofypetst · The Cat vs. The Christmas Tree (1분 1초) 원본 소스 정리",
+    "srcUrl": "https://www.tiktok.com/@goofypetst/video/7714514199438757133",
+    "titles": [
+      "🎄 틱톡 goofypetst 고양이 vs 트리 원본 클립 모음",
+      "고양이 1마리가 크리스마스를 1분 만에 끝냈습니다 ㅋㅋ",
+      "트리 세우고 나서 벌어지는 일 모음 ㅋㅋ"
+    ],
+    "flow": "틱톡 @goofypetst의 「The Cat vs. The Christmas Tree」(1분 1초) 속 주요 바이럴 장면을 원본 소스로 정리한 모음. 흰 트리 덮치기 → 천장에 매단 트리로 공중 습격 → 트리 꼭대기 점령 후 트리째 붕괴 순서로 사고가 커지고, 마지막에 참고용 틱톡 원영상으로 마무리.",
+    "cut": "원본 4편에서 장면 하나씩만 8~15초로 떼기 — ① 흰(화이트) 트리를 정면으로 덮치는 고양이 Simba(틱톡 @yoilseari) ② 천장에 거꾸로 매달아 둔 트리로 뛰어드는 고양이(Rocky Kanaka) ③ 트리 꼭대기 올라가 트리째 무너뜨리는 고양이(Budrick3Gaming, 121만 뷰) ④ 참고용 틱톡 원영상은 도입 3초 훅으로만. 실제 인·아웃 타임코드는 아직 확인 전이라 각 원본을 열어 보고 잡기. 틱톡 편은 세로 그대로 쓰고, 유튜브 두 편은 9:16으로 크롭.",
+    "onscreen": "상단 제목: “🎄 고양이 vs 크리스마스 트리” / 자막 — “트리 세운 지 1분” “이건 못 참지” “트리가 사라졌다” (상황 설명 한 줄씩만, 원문 자막 없음)",
+    "caution": "이 소재는 원본이 여러 번 재업로드된 클립(틱톡·유튜브 재가공본)이라 재사용 판정이 가장 위험 — 워터마크·계정 아이디는 프레임 밖으로 밀어내고 원본 음성은 끄고 효과음·자체 자막으로 덮기. 특히 1위로 쓰는 Budrick3Gaming 편은 ⑤번 카드와 같은 영상이라 두 카드에서 중복으로 올리지 말기. 틱톡 @yoilseari 편은 조회 6,000만 뷰짜리라 원본 계정 워터마크가 선명해 크롭이 필요.",
+    "refs": [
+      {
+        "label": "① 화이트 트리 덮친 고양이 Simba (틱톡 @yoilseari · 6,000만 뷰)",
+        "url": "https://www.tiktok.com/@yoilseari"
+      },
+      {
+        "label": "② 천장에 거꾸로 매단 트리 공중 습격 (Rocky Kanaka)",
+        "url": "https://www.youtube.com/watch?v=YyTqmy1Rc1g"
+      },
+      {
+        "label": "③ 트리 꼭대기 점령·붕괴 고양이 (Budrick3Gaming · 121만 뷰)",
+        "url": "https://www.youtube.com/watch?v=DAwj6CYgGQ8"
+      },
+      {
+        "label": "④ 참고용 틱톡 원영상 (1분 1초)",
+        "url": "https://www.tiktok.com/@goofypetst/video/7714514199438757133"
       }
     ]
   }
@@ -2413,6 +2558,139 @@
     const w = '일월화수목금토'[d.getDay()];
     const el = $('#todayLabel');
     if (el) el.textContent = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')} (${w})`;
+  })();
+
+  /* ---------------- 🔗 PC 퀵 링크 · 메모함 (2026.12.14) ---------------- */
+  const QLL_LS = 'pingu-office-quicklinks-v1';
+  const QLL_FOLD_LS = 'pingu-office-quicklinks-folded';
+  let QLLINKS = [];
+
+  function qllRead() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(QLL_LS) || '[]');
+      if (!Array.isArray(raw)) return [];
+      return raw.filter((x) => x && x.url)
+        .map((x) => ({ url: String(x.url), memo: String(x.memo || ''), at: String(x.at || '') }));
+    } catch (e) { return []; }
+  }
+
+  function qllSave() {
+    try { localStorage.setItem(QLL_LS, JSON.stringify(QLLINKS)); }
+    catch (e) { showToast('저장 공간이 꽉 찼어요 — 몇 개 지워 주세요'); }
+  }
+
+  function qllWhen(at) {
+    const d = new Date(at);
+    if (isNaN(d.getTime())) return '';
+    const p = (n) => String(n).padStart(2, '0');
+    return `${p(d.getMonth() + 1)}/${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  }
+
+  function qllNormalize(v) {
+    const s = String(v || '').trim();
+    if (!s) return '';
+    if (/^[a-z][a-z0-9+.-]*:\/\//i.test(s)) return s;
+    if (/^(www\.)?[^\s/]+\.[^\s]{2,}/i.test(s)) return 'https://' + s;
+    return s;
+  }
+
+  function qllRender() {
+    const list = $('#qllList');
+    if (!list) return;
+    const cnt = $('#qllCount');
+    if (cnt) cnt.textContent = QLLINKS.length + '개';
+    if (!QLLINKS.length) {
+      list.innerHTML = '<div class="qll-empty">아직 비어 있어요. 위에 링크를 붙여넣고 <b>추가</b>를 누르면 여기 차곡차곡 쌓여요.</div>';
+      return;
+    }
+    list.innerHTML = QLLINKS.map((it, i) => {
+      const label = it.memo || it.url;
+      return `
+        <div class="qll-item">
+          <a class="qll-jump" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" title="${esc(it.url)}">
+            <span class="qll-line"><span class="qll-name">${esc(label)}</span><span class="qll-time">${esc(qllWhen(it.at))}</span></span>
+            ${it.memo ? `<span class="qll-url">${esc(it.url)}</span>` : ''}
+          </a>
+          <button type="button" class="qll-btn" data-qll-copy="${i}">복사</button>
+          <button type="button" class="qll-btn del" data-qll-del="${i}">삭제</button>
+        </div>`;
+    }).join('');
+  }
+
+  function qllAdd() {
+    const urlEl = $('#qllUrl'), memoEl = $('#qllMemo');
+    if (!urlEl || !memoEl) return;
+    const url = qllNormalize(urlEl.value);
+    const memo = memoEl.value.trim();
+    if (!url) { showToast('링크를 먼저 붙여넣어 주세요'); urlEl.focus(); return; }
+    if (!/^https?:\/\//i.test(url)) { showToast('http:// 또는 https:// 링크만 담을 수 있어요'); urlEl.focus(); return; }
+    const at = new Date().toISOString();
+    const found = QLLINKS.findIndex((x) => x.url === url);
+    if (found >= 0) {
+      const it = QLLINKS.splice(found, 1)[0];
+      it.at = at;
+      if (memo) it.memo = memo;
+      QLLINKS.unshift(it);
+      showToast('이미 있던 링크예요 — 맨 위로 올렸어요');
+    } else {
+      QLLINKS.unshift({ url, memo, at });
+      showToast('링크 담았어요! 💕');
+    }
+    qllSave(); qllRender();
+    urlEl.value = ''; memoEl.value = '';
+    urlEl.focus();
+  }
+
+  function qllCopyAll() {
+    if (!QLLINKS.length) { showToast('담아둔 링크가 없어요'); return; }
+    copy(QLLINKS.map((it, i) => `${i + 1}. ${it.memo ? it.memo + ' — ' : ''}${it.url}`).join('\n'));
+  }
+
+  function qllClearAll() {
+    if (!QLLINKS.length) { showToast('이미 비어 있어요'); return; }
+    if (!window.confirm(`담아둔 링크 ${QLLINKS.length}개를 모두 지울까요? 되돌릴 수 없어요.`)) return;
+    QLLINKS = []; qllSave(); qllRender(); showToast('링크함을 비웠어요');
+  }
+
+  function qllFold(on) {
+    const box = $('#qllBox'), btn = $('#qllFold');
+    if (!box || !btn) return;
+    box.classList.toggle('folded', !!on);
+    btn.textContent = on ? '펼치기' : '접기';
+    btn.setAttribute('aria-expanded', on ? 'false' : 'true');
+    try { localStorage.setItem(QLL_FOLD_LS, on ? '1' : '0'); } catch (e) {}
+  }
+
+  (function initQuickLinks() {
+    QLLINKS = qllRead();
+    qllRender();
+    let folded = false;
+    try { folded = localStorage.getItem(QLL_FOLD_LS) === '1'; } catch (e) {}
+    qllFold(folded);
+
+    const form = $('#qllForm');
+    if (form) form.addEventListener('submit', (e) => { e.preventDefault(); qllAdd(); });
+    const copyAll = $('#qllCopyAll');
+    if (copyAll) copyAll.addEventListener('click', qllCopyAll);
+    const clearAll = $('#qllClearAll');
+    if (clearAll) clearAll.addEventListener('click', qllClearAll);
+    const foldBtn = $('#qllFold');
+    if (foldBtn) foldBtn.addEventListener('click', () => qllFold(!$('#qllBox').classList.contains('folded')));
+
+    document.addEventListener('click', (e) => {
+      const c = e.target.closest('[data-qll-copy]');
+      if (c) {
+        const it = QLLINKS[Number(c.getAttribute('data-qll-copy'))];
+        if (it) copy(it.url);
+        return;
+      }
+      const d = e.target.closest('[data-qll-del]');
+      if (d) {
+        const i = Number(d.getAttribute('data-qll-del'));
+        if (!QLLINKS[i]) return;
+        QLLINKS.splice(i, 1); qllSave(); qllRender(); showToast('삭제했어요');
+      }
+    });
   })();
 
   if (!location.hash) location.hash = 'pingtv';

@@ -1260,6 +1260,31 @@
       .qll-item { flex-wrap:wrap; justify-content:flex-end; }
       .qll-name { font-size:13px; }
     }
+
+    /* ===== 2026.12.14 🎵 캡컷 음원 (크리스마스 재즈) ===== */
+    .mus {
+      background:#fff; border:1.5px solid var(--border); border-radius:22px;
+      padding:17px 18px 16px; margin:0 0 18px;
+      box-shadow:0 8px 22px rgba(251,111,146,.07);
+    }
+    .mus-head { display:flex; align-items:center; gap:9px; flex-wrap:wrap; margin-bottom:11px; }
+    .mus-emoji { font-size:19px; line-height:1; }
+    .mus-title { display:flex; flex-direction:column; gap:2px; min-width:0; }
+    .mus-title strong { font-size:14.5px; font-weight:800; letter-spacing:-0.01em; color:var(--text); }
+    .mus-title em { font-style:normal; font-size:11.5px; font-weight:700; color:var(--muted); }
+    .mus-badge { margin-left:auto; font-size:11px; font-weight:800; color:#b26a00; background:#fff2d9; border-radius:999px; padding:4px 10px; white-space:nowrap; }
+    .mus-desc { font-size:13px; line-height:1.72; color:#4f3a41; margin:0 0 13px; word-break:keep-all; }
+    .mus-desc b { color:var(--pink-500); }
+    .mus-links { display:flex; flex-wrap:wrap; gap:9px; }
+    .mus-links .lk { display:flex; flex-direction:column; align-items:flex-start; gap:2px; padding:9px 15px; }
+    .mus-links .lk small { font-size:10.5px; font-weight:700; opacity:.85; }
+    @media (max-width: 640px) {
+      .mus { padding:15px 15px 14px; border-radius:18px; }
+      .mus-title strong { font-size:13.5px; }
+      .mus-desc { font-size:12.5px; }
+      .mus-links { flex-direction:column; }
+      .mus-links .lk { align-items:center; text-align:center; }
+    }
 </style>
 </head>
 <body>
@@ -1305,6 +1330,26 @@
   </section>
 
   <section id="shortsView">
+    <!-- ===== 2026.12.14 🎵 캡컷 음원 (크리스마스 재즈) ===== -->
+    <div class="mus">
+      <div class="mus-head">
+        <span class="mus-emoji">🎵</span>
+        <div class="mus-title">
+          <strong>크리스마스 재즈 음원 · 캡컷 무료 우회용</strong>
+          <em>E's Jammy Jams — We Wish You a Merry Christmas (Instrumental Jazz) · 2분 54초</em>
+        </div>
+        <span class="mus-badge">PC에서 받기</span>
+      </div>
+      <p class="mus-desc">
+        <b>① 검은 화면 MP4</b> — 캡컷에 오버레이로 올리고 오른쪽 [불투명도]만 0%로 내리면 소리만 남아요. '사운드 추출(Pro)' 안 걸리고 무료 내보내기 됩니다.<br />
+        <b>② 순수 WAV</b> — 메타데이터 뺀 원본 소리. 배경음으로 바로 깔 때.
+      </p>
+      <div class="mus-links">
+        <a class="lk src" href="./files/christmas_jazz_video.mp4" download="christmas_jazz_video.mp4">⬇️ 검은 화면 MP4 <small>4.1MB · 캡컷 오버레이용</small></a>
+        <a class="lk" href="./files/christmas_jazz_clean.wav" download="christmas_jazz_clean.wav">⬇️ 순수 WAV <small>30MB · 배경음용</small></a>
+      </div>
+    </div>
+
     <div class="subtabs" id="subTabs">
       <button class="sub-btn active" data-sub="pingtv">📺 핑티비</button>
       <button class="sub-btn" data-sub="pingkick">🎬 핑킥</button>

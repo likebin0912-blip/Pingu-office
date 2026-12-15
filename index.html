@@ -1276,6 +1276,17 @@
       .qll-name { font-size:13px; }
     }
 
+    /* ===== 2026.12.15 🔥 오늘의 추천 카드(최상단 1편) ===== */
+    .sc.pick {
+      border:2px solid #ff9dbb;
+      box-shadow:0 0 0 4px rgba(255,157,187,.16), 0 12px 26px rgba(251,111,146,.16);
+    }
+    .pick-badge {
+      margin-left:auto; font-size:11px; font-weight:900; letter-spacing:-0.01em;
+      color:#fff; background:linear-gradient(90deg,#ff7aa8,#ff9f43);
+      border-radius:999px; padding:4px 11px; white-space:nowrap;
+    }
+
     /* ===== 2026.12.14 🎵 캡컷 음원 (크리스마스 재즈) ===== */
     .mus {
       background:#fff; border:1.5px solid var(--border); border-radius:22px;
@@ -1308,7 +1319,7 @@
   <header class="topbar">
     <div class="brand">핑구 비서실</div>
     <div class="topbar-right">
-      <span class="today" id="todayLabel">2026.12.13 (일)</span>
+      <span class="today" id="todayLabel">2026.12.15 (화)</span>
       <a class="mini" href="https://chat.gonipro.app/#k=RyWQFnKpma7DYsE2diioYDcTJuBFhEoywFQQX5uPLSX" target="_blank" rel="noopener noreferrer">셋톡</a>
     </div>
   </header>
@@ -1420,9 +1431,32 @@
   /* ---------------- 데이터 ---------------- */
   const ITEMS = [
   {
-    "id": "tv1214a",
+    "id": "tv1215a",
     "tab": "pingtv",
     "no": "①",
+    "pick": true,
+    "date": "2026.12.14",
+    "views": "7.5천",
+    "likes": "8",
+    "len": "13:57",
+    "srcLabel": "디글 :Diggle(공식) · 뿅뿅지구오락실 ‘7단엔 46이 없다’ 클립 (12/14 20:00 업로드 · 13:57 · 12/15 09:30 기준 조회 7,575 / 좋아요 8 · 아래 타임코드는 내가 원본 프레임 1초 단위로 확인)",
+    "srcUrl": "https://www.youtube.com/watch?v=1bIsqcrqwFs",
+    "titles": [
+      "미미 9X7에 내놓은 답ㅋㅋ",
+      "자신만만 미미의 7단 실력ㅋㅋ",
+      "9X7 듣고 미미가 한 말ㅋㅋ"
+    ],
+    "hash": "#뿅뿅지구오락실 #지구오락실 #미미 #이은지 #구구단 #예능쇼츠 #쇼츠 #핑티비",
+    "flow": "0~3초 훅은 ‘9X7=’ 자막이 뜨는 순간 미미 입에서 튀어나오는 답만 크게 보여주고 정답은 숨깁니다. 본론은 편의점 매점 상식 퀴즈에서 ‘구구단(난이도 하)’ 문제가 나오고, 미미가 망설임 없이 답한 뒤 이은지가 웃음 터지면서 ‘오늘도 상식 퀴즈의 한 획을 그은 기록 김미미’ 자막이 붙는 대목. 마무리는 정답 ‘9X7=63’ 자막 → 7단 구구단 표에 ‘7단엔 46이 없다’ 그래픽에서 뚝 끊기.",
+    "cut": "원본 13:57 중 5:47~6:24 (37초)예요. 원본 프레임을 1초 단위로 떠서 확인한 타임코드입니다 — 5:47 이은지 ‘얘들아 상식 나왔다’ / 5:49 ‘지구오락실 상식 컨테스트’ 자막 / 5:51 ‘구구단(난이도 하)’ / 5:54 ‘9X7=’ 문제 / 5:55 ‘9X7=46’ 오답 자막 / 5:56~6:04 웃음 + ‘오늘도 상식 퀴즈의 한 획을 그은 기록 김미미’ / 6:05 미미 ‘구구단 이따 해’ / 6:13 ‘9X7=63’ 정답 / 6:15~6:17 ‘46이래…’, ‘7만 나오면 46인 줄 알아’ / 6:18~6:24 7단 표 + ‘7단엔 46이 없다’. 더 짧게 가려면 5:51~6:20(29초)만 떠도 됩니다.",
+    "onscreen": "제목 “미미 9X7에 내놓은 답ㅋㅋ” / 자막 — ‘구구단 (난이도 하)’ → ‘9X7=’ → ‘46’ (여기서 0.3초 멈춤 + Bass 효과음) → ‘잠깐, 이게 맞아?’ → ‘9X7=63’ → ‘7단엔 46이 없다’. 원본에 깔린 자막과 겹치니 우리 자막은 위쪽 여백으로 올리고 원본 자막은 가리기.",
+    "caution": "디글(CJ ENM) 공식 클립이에요. 통째로 재업로드하면 재사용이고, 20~37초 핵심 컷만 떠서 우리 프레임·자막·효과음으로 변형하세요. 정답(63)도 ‘46’도 제목에 쓰면 결론 스포라 제목에서는 뺐습니다 — 영상 안에서 ‘46’이 오답이라고 미리 설명하지 말고 정답 자막에서 터뜨리는 게 포인트. 수익은 CJ ENM으로 귀속될 수 있습니다(채널 경고 아님).",
+    "ytcat": "엔터테인먼트"
+  },
+  {
+    "id": "tv1214a",
+    "tab": "pingtv",
+    "no": "②",
     "date": "2026.12.13",
     "views": "10만",
     "likes": "171",
@@ -1454,7 +1488,7 @@
   {
     "id": "tv1214b",
     "tab": "pingtv",
-    "no": "②",
+    "no": "③",
     "date": "2026.12.12",
     "views": "230만",
     "likes": "—",
@@ -1486,7 +1520,7 @@
   {
     "id": "tv1214c",
     "tab": "pingtv",
-    "no": "③",
+    "no": "④",
     "date": "2026.11.02",
     "views": "100만+",
     "likes": "—",
@@ -2010,7 +2044,7 @@
     }
 
     root.innerHTML = list.map(i => `
-      <article class="sc">
+      <article class="sc${i.pick ? ' pick' : ''}">
         <div class="sc-head">
           <span class="sc-no">${esc(i.no)}</span>
           <span>${SUB[i.tab].emoji} ${SUB[i.tab].name}</span>
@@ -2018,6 +2052,7 @@
           ${i.views && i.views !== '—' ? `<span>· 조회 ${esc(i.views)}</span>` : ''}
           ${i.likes && i.likes !== '—' ? `<span>· 좋아요 ${esc(i.likes)}</span>` : ''}
           <span>· ${esc(i.len)}</span>
+          ${i.pick ? '<span class="pick-badge">🔥 오늘 이거 하나</span>' : ''}
         </div>
         <div class="sc-hooks">
           ${i.titles.map(t => `<div class="hook"><span>${esc(t)}</span><button type="button" data-copy="${esc(t)}">복사</button></div>`).join('')}

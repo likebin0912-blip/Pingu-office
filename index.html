@@ -1190,6 +1190,13 @@
     .pl-draft pre { font-family:inherit; font-size:13.5px; line-height:1.72; white-space:pre-wrap; word-break:break-word; color:#3f2c32; }
     .pl-tip { font-size:12px; color:var(--muted); line-height:1.65; margin-top:8px; }
     .pl-tip b { color:var(--pink-500); }
+    /* ===== 쿠파스 고성과 분석 (2026-12-17) ===== */
+    .cp-pfp { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:12px 0 6px; align-items:start; }
+    .cp-pfp figure { margin:0; }
+    .cp-pfp img { display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:18px; border:1.5px solid var(--border); background:#fff; }
+    .cp-pfp figcaption { font-size:11.5px; color:var(--muted); line-height:1.55; margin-top:7px; }
+    .cp-pfp figcaption b { color:var(--pink-500); }
+    .cp-pfp-prev { width:84px !important; height:84px; aspect-ratio:1/1; border-radius:50% !important; object-fit:cover; border:2px solid #fff !important; box-shadow:0 3px 10px rgba(0,0,0,.14); }
     .pl-det summary { cursor:pointer; font-size:12.5px; font-weight:800; color:var(--muted); list-style:none; padding:4px 0; }
     .pl-det summary::-webkit-details-marker { display:none; }
     .pl-det summary::before { content:'▸ '; color:var(--pink-400); }
@@ -1401,7 +1408,7 @@
 
   <section id="threadsView" style="display:none;">
     <div class="subtabs" id="threadTabs">
-      <button class="sub-btn" data-thsub="coupas">🛒 쿠파스 가이드·초안</button>
+      <button class="sub-btn" data-thsub="coupas">🛒 쿠파스 분석·가이드</button>
       <button class="sub-btn" data-thsub="promo">📘 치트키 홍보 타래</button>
       <button class="sub-btn" data-thsub="invite">🎟️ 피클 초대 요청</button>
       <button class="sub-btn" data-thsub="plan">📊 진단·개편안</button>
@@ -2789,10 +2796,564 @@
       warn: '글 올리기 전에 실제 그 상품 3~4점 후기를 읽고 문장을 맞추세요. 후기에 없는 단점을 지어내면 그게 거짓 후기예요.' }
   ];
 
+  /* ============ 2026-12-17 17:20 쿠파스 고성과 14곳 정밀 분석 — 전체 보고서 ============ */
+  const CP_BENCH_COPY = {
+    'cb-bio': `사기 전에 단가부터 계산하는 사람
+화장지·세제·청소용품 한 개에 얼마인지 따져봐요
+계산 끝난 건 아래에 모아뒀어요 👇`,
+    'cb-bio2': `얼마길래? 하고 따져보는 계정
+생필품 단가 계산 + 살림 불편 해결
+오늘 계산한 것 👇`,
+    'cb-w1': `화장지 살 때 롤 수만 보고 사는 사람 손🙋
+나는 1롤에 얼마인지부터 계산해.
+
+예를 들어 30롤 12,900원이면 한 롤 430원.
+24롤 9,900원이면 한 롤 412원.
+권 수가 많아 보여도 단가가 더 비싼 경우가 많아.
+
+세제도 똑같아. 3L 8,900원이면 100ml에 297원.
+용량이 커 보이는 게 항상 싼 건 아니야.
+
+너는 장 볼 때 뭐부터 계산해?
+나는 롤이랑 ml만 봐. 그거 두 개면 거의 다 걸러져.`,
+    'cb-w2': `12월엔 빨래를 방에서 말리게 되잖아.
+그때 수건에서만 쉰내 나는 집 있어.
+
+그거 실내건조 탓으로만 돌리면 계속 반복돼.
+확인 순서는 이렇게 해.
+1. 빨래 끝나고 바로 꺼냈는지
+2. 세탁조 청소를 반년 안에 했는지
+3. 섬유유연제를 너무 많이 넣지 않았는지
+
+3번이 의외로 많아. 유연제가 남아서 냄새를 잡아먹어.
+나는 유연제 반만 넣고, 대신 탈수 시간을 늘렸어.
+
+너는 빨래 언제 꺼내?`,
+    'cb-w3': `세탁조 청소, 너는 몇 달에 한 번 해?
+
+나는 계절 바뀔 때 한 번. 1년에 네 번이야.
+주변에 물어보면 1년에 한 번 하는 집도 많더라.
+
+근데 냄새 난다고 하는 집은
+세탁조를 의심해 본 적이 없는 경우가 대부분이야.
+청소 주기보다 '냄새 날 때 뭘 먼저 보는지'가 중요한 것 같아.
+
+너는 냄새 나면 뭐부터 확인해?`,
+    'cb-w4': `싱크대 아래 문 열면 올라오는 그 냄새.
+배수구 트랩 바꾼다고 다 잡히는 건 아니야.
+
+사기 전에 확인할 게 세 개 있어.
+1. 물은 잘 빠지는데 냄새만 올라오는지
+2. 물이 천천히 빠지는지
+3. 트랩에 물이 고여 있는지
+
+1번이면 트랩(냄새 차단) 문제라 그것만 바꿔도 잡혀.
+2번이면 관이 막힌 거라 트랩으로는 안 잡혀.
+3번이 비어 있으면 물 한 컵 부어주는 것만으로도 잡혀.
+
+이거 모르고 트랩부터 사는 집 많아.
+우리 집은 2번이었어. 너희 집은 어느 쪽?`,
+    'cb-w5': `전기요 살 때 W랑 kWh 헷갈리면 비교가 안 돼.
+
+W는 '틀 때 순간 얼마나 먹는지',
+kWh는 '한 달에 얼마나 썼는지'야.
+
+소비전력 200W짜리를 하루 8시간 틀면 1.6kWh.
+30일이면 48kWh.
+이 곱셈 하나면 어느 제품이 전기를 덜 먹는지 비교돼.
+
+나는 이 계산 안 하고 샀다가 한 달 뒤에 알았어.
+전기요 고지서 보고 놀란 적 있어?`,
+    'cb-a1': `화장지 30롤이 12,900원이면 한 롤 430원이야. 이게 싼 걸까?
+※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 일정액의 수수료를 제공받습니다.
+
+화장지는 롤 수보다 '한 롤에 몇 미터'가 먼저야.
+27m 30롤과 35m 24롤은 롤 수가 달라도 총 길이가 비슷해.
+그래서 단가는 총액 ÷ (롤 수 × 미터)로 봐야 해.
+
+나는 3겹이면 27m 이상, 상품평 1,000개 넘는 것만 봐.
+평점은 4.5 아래로는 안 내려.
+너는 화장지 살 때 뭐 봐?`,
+    'cb-a2': `이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+〔상품명〕 〔구성: 3겹 27m × 30롤〕 (확인 시점 〔총액〕 · 1롤 〔단가〕)
+가격·후기·배송 조건은 상품 페이지에서 다시 확인해 주세요.
+너희 집은 몇 m짜리 써?
+〔link.coupang.com 링크〕`,
+    'cb-b1': `옷장 문 열면 퀴퀴한 냄새, 12월에만 나는 집 있어.
+※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 일정액의 수수료를 제공받습니다.
+
+그거 곰팡이 시작된 신호야. 겨울엔 밖이 추워서 창을 안 열잖아.
+제습제 봉투가 젤리처럼 불었으면 이미 늦은 거고, 그 전에 갈아야 해.
+
+나는 옷장 두 칸에 하나씩, 신발장에 하나.
+한 달에 한 번 갈아. 봉투에 날짜를 적어두면 안 까먹어.
+너는 제습제 언제 갈아?`,
+    'cb-b2': `이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+〔상품명〕 〔구성: n개입〕 (확인 시점 〔가격〕 · 1개 〔단가〕)
+가격·후기·배송 조건은 상품 페이지에서 다시 확인해 주세요.
+옷장이랑 신발장 중에 어디가 먼저 불어?
+〔link.coupang.com 링크〕`,
+    'cb-c1': `샤워부스 유리에 하얗게 낀 거, 그거 물때야.
+닦아도 다시 생기는 건 남은 걸 안 지워서야.
+※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 일정액의 수수료를 제공받습니다.
+
+순서가 있어. 물기 있는 상태에서 문지르면 그냥 물이 돼.
+물기 없이 바르고 3분 두고 헹구는 쪽이 돼.
+3분을 못 기다려서 다들 실패해. 나도 그랬고.
+
+나는 주 1회, 샤워 끝나고 물기 있을 때 쓰는 타입으로 바꿨어.
+너는 물때 언제 닦아?`,
+    'cb-c2': `이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+〔상품명〕 〔용량〕 (확인 시점 〔가격〕 · 100ml당 〔단가〕)
+가격·후기·배송 조건은 상품 페이지에서 다시 확인해 주세요.
+유리랑 타일 중에 어디가 더 심해?
+〔link.coupang.com 링크〕`
+  };
+  Object.keys(CP_BENCH_COPY).forEach((k) => { window.THREAD_COPY[k] = CP_BENCH_COPY[k]; });
+
+  function renderCoupasBench() {
+    return `
+      <div class="th-note">
+        <b>📊 쿠파스(쿠팡 파트너스) 고성과 계정 14곳 정밀 분석 — 전체 보고서</b><br />
+        조사 2026-12-17 17:12~17:20 (KST) · 스레드 계정 <b>14곳 직접 열람</b>(프로필에 표시되는 최근 조회수·팔로워·게시물 반응 실측) + 인포크링크·쿠팡 스토어프론트 2곳 + 인스타 공개 집계 1곳<br />
+        이 탭이 채팅에 요약만 나간 분석의 <b>전체본</b>이에요. 12-17 00:40에 올린 1차 가이드(공정위·쿠팡 규정 표, 도구, 초안 5개)는 맨 아래 <b>부록</b>에 접어 뒀습니다.
+        <div class="th-jump">
+          <button data-scroll="cpsec-1">1. 결론·조사 한계</button>
+          <button data-scroll="cpsec-2">2. 14곳 실측표</button>
+          <button data-scroll="cpsec-3">3. 계정별 상세</button>
+          <button data-scroll="cpsec-4">4. 성공 공식 5</button>
+          <button data-scroll="cpsec-5">5. 우리 세팅안 · 프사</button>
+          <button data-scroll="cpsec-6">6. AI 티 대조표</button>
+          <button data-scroll="cpsec-7">7. 웜업 5편</button>
+          <button data-scroll="cpsec-8">8. 전환 3편</button>
+          <button data-scroll="cpsec-9">9. 2주 캘린더·KPI</button>
+          <button data-scroll="cpsec-10">10. 확인 못 한 것</button>
+          <button data-scroll="cpsec-11">11. 참고 링크</button>
+        </div>
+      </div>
+
+      <article class="sc" id="cpsec-1">
+        <div class="sc-head"><span class="sc-no">1</span> 결론 3줄 + 조사 방법과 한계</div>
+        <ul class="pl-rules">
+          <li><span class="n">1</span><span><b>조회수는 팔로워가 아니라 '읽히는 글'에서 나온다.</b> 49명 계정이 최근 14만회, 289명 계정이 112.9만회를 찍었다. 반대로 팔로워 5,000명대 계정의 새 광고 글은 좋아요 0~1개였다.</span></li>
+          <li><span class="n">2</span><span><b>이기는 구조는 '1/2 = 정보·질문(링크 없음), 2/2 = 대가성 문구 + 상품 + 링크'.</b> 한 글 안에서 광고와 콘텐츠를 분리한다. 우리가 그대로 베낄 표본은 <b>@bohemian_minwook</b>(49명·14만회) — 지금도 하루 1~2편씩 이 형식으로 돌아가는 계정이다.</span></li>
+          <li><span class="n">3</span><span><b>영상 없이도 된다.</b> 텍스트 카드 3장 + 계산 한 줄 + 질문으로 14만회가 나왔다. 하빈 님은 영상 촬영 없이 <b>'단가 계산' 컨셉</b>으로 가는 게 제일 현실적이다(추천 1안: <b>단가 보는 언니</b> / <b>@danga_unni</b> — 스레드에서 아이디 비어 있는 것 확인).</span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>읽을 수 있었던 것</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span>스레드 프로필의 <b>팔로워 N명 · 최근 조회수 N회</b> (계정 주인만 보는 인사이트가 아니라 공개 프로필에 표시되는 값)</span></li>
+          <li><span class="n">·</span><span>게시물별 <b>좋아요·답글·리포스트·공유</b> 수, 게시물 상세의 <b>조회 N회</b></span></li>
+          <li><span class="n">·</span><span>프로필 사진·닉네임·소개글·프로필 링크, 주제 태그, 1/2·2/2 타래 구성, 대가성 문구 위치</span></li>
+          <li><span class="n">·</span><span>인포크링크 페이지 구조(살림역), 쿠팡 스토어프론트 페이지(이르케살림), 인스타 팔로워 공개 집계 1건(살림역 377,417명)</span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>읽지 못한 것 (먼저 밝힘)</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>인스타그램 프로필 본문 전부</b> — <code>instagram.com</code>이 이 브라우저에서 로그인 벽으로 막혔다. 인스타는 아이디 연결 여부와 공개 집계 수치(살림역 1건)만 확인.</span></li>
+          <li><span class="n">·</span><span><b>계정별 링크 클릭·구매·수익</b> — 각 계정 소유자만 보는 값. 아래 표의 조회수·반응은 전부 공개로 보이는 값이고, <b>전환은 확인 불가</b>다.</span></li>
+          <li><span class="n">·</span><span><b>개별 글의 조회수는 일부만</b> — 프로필 목록에는 조회수가 안 뜨고, 게시물 상세를 열어야 뜬다(1건 확인: 까다로운 언니 763좋아요 글 = 조회 15만회).</span></li>
+          <li><span class="n">·</span><span>가격은 각 계정이 적어 둔 값(예: 미누기 "세탁조 클리너 30개 9,990원 · 개당 333원")을 그대로 인용했다. <b>우리 상품 가격은 아직 확인 못 했다</b>(10번 항목 참고).</span></li>
+        </ul>
+      </article>
+
+      <article class="sc" id="cpsec-2">
+        <div class="sc-head"><span class="sc-no">2</span> 고성과 계정 14곳 실측표 (2026-12-17 17:12~17:20 조회)</div>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>#</th><th>계정</th><th>닉네임</th><th>팔로워</th><th>최근 조회수</th><th>프로필 링크</th><th>프사 유형</th><th>한 줄 성격</th></tr></thead>
+          <tbody>
+            <tr><td class="n">1</td><td><b>@noob_jubu</b></td><td>눕주부</td><td><b>289명</b></td><td><b>112.9만회</b></td><td>인포크(noob_jubu)</td><td>수채화 일러스트(크림 니트·기댄 자세)</td><td>정보+질문형, 최고 조회</td></tr>
+            <tr><td class="n">2</td><td><b>@choosy_sy</b></td><td>까다로운 언니</td><td><b>525명</b></td><td><b>63만회</b></td><td><b>없음</b>(인스타만)</td><td>카툰(선글라스 쓴 여성)</td><td>살림 팁+질문, 링크는 2/2만</td></tr>
+            <tr><td class="n">3</td><td><b>@saltdoll_0421</b></td><td>고스트캠프 | 음악 야구 맛집 여행 쇼핑</td><td><b>435명</b></td><td><b>21만회</b></td><td>인포크(gocamp)</td><td>애니 캐릭터(야구 유니폼)</td><td>스토리형 영상+2/2 링크</td></tr>
+            <tr><td class="n">4</td><td><b>@bohemian_minwook</b></td><td>미누기</td><td><b>49명</b></td><td><b>14만회</b></td><td>블로그(jinsibong) +1</td><td>주제 아이콘(돼지저금통)</td><td><b>단가 계산+생활비, 우리 표본</b></td></tr>
+            <tr><td class="n">5</td><td><b>@salim_station</b></td><td>살림역</td><td>5,348명</td><td>12만회</td><td>인포크(salim_station)</td><td>텍스트 로고(역명판)</td><td>BEST5 묶음 영상, 인스타 377,417명</td></tr>
+            <tr><td class="n">6</td><td><b>@irke_salrim</b></td><td>이르케살림</td><td><b>190명</b></td><td><b>10만회</b></td><td><b>쿠팡 스토어프론트(s/irke_salrim)</b></td><td>(미확인)</td><td>육아살림, 영상+3가지 이유</td></tr>
+            <tr><td class="n">7</td><td><b>@un_ni_item</b></td><td>언니의 아이템 | 꿀템 말아줌</td><td>5,247명</td><td>3.0만회</td><td>인포크(un_ni_item)</td><td>(미확인)</td><td>사진 8~10장, 댓글 키워드→DM(위험)</td></tr>
+            <tr><td class="n">8</td><td><b>@ttaktem2</b></td><td>딱템 · 상황별 꿀템</td><td>338명</td><td>4,050회</td><td>GitHub Pages(ttaktem)</td><td>(미확인)</td><td>자동화 영상+번호 링크페이지</td></tr>
+            <tr><td class="n">9</td><td><b>@sseulmo.zi</b></td><td>은근히</td><td>186명</td><td>1,394회</td><td>pages.dev</td><td>(미확인)</td><td>자동화 영상+2/2 링크</td></tr>
+            <tr><td class="n">10</td><td><b>@kkul.pick.daily</b></td><td>꿀템노트 | 생활꿀템 후기🛒</td><td>68명</td><td>미표시</td><td>인포크</td><td>(미확인)</td><td>스하리(맞팔)로 반응 만들기</td></tr>
+            <tr><td class="n">11</td><td><b>@jinju.jjim</b></td><td>진주찜</td><td>3명</td><td>미표시</td><td>인포크(kbs1807)</td><td>(미확인)</td><td>신규, 스하리 유도 문구</td></tr>
+            <tr><td class="n">12</td><td><b>@salim_pick_home</b></td><td>살림픽 | 내 돈 아껴주는 생활꿀템</td><td>0명</td><td>미표시</td><td>없음</td><td>(미확인)</td><td>본문 직링크+맨 끝 문구</td></tr>
+            <tr><td class="n">13</td><td><b>@honsal.kr</b></td><td>혼살 | 혼자 사는 생활팁</td><td>0명</td><td>미표시</td><td>자체 사이트(catchsell)</td><td>(미확인)</td><td>가격 리스트형, 12/16 시작</td></tr>
+            <tr><td class="n">14</td><td><b>@item_buy_or_not</b></td><td>아이템 살까말까 | 가성비 꿀템 리뷰</td><td>0명</td><td>미표시</td><td>없음</td><td><b>"AI 콘텐츠" 라벨</b></td><td>AI 생성 영상, 9월 이후 정지</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="pl-tip"><b>"최근 조회수"는 30일 안에 들어온 조회 합계로 보이는 값</b>이고, 팔로워 수와 거의 무관하다. 1~6번이 실제로 조회가 나오는 계정, 8~14번은 형식만 쿠파스고 도달이 안 나오는 계정이다.</p>
+
+        <p class="sc-point" style="margin-top:16px;"><b>2-1. 아이디 네이밍 패턴 (14곳 전수)</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>패턴</th><th>계정</th><th>비고</th></tr></thead>
+          <tbody>
+            <tr><td><b>한글 발음 두 단어 + _</b></td><td>salim_station(살림+역), irke_salrim, un_ni_item(3단), salim_pick_home(3단), noob_jubu(붙여쓰기)</td><td><b>가장 흔하고 가장 안전한 형태</b></td></tr>
+            <tr><td>단어 + 숫자</td><td>saltdoll_0421, ttaktem2</td><td>신규 생성 계정에서 자주 나옴. 숫자는 신뢰를 깎진 않지만 기억엔 안 남음</td></tr>
+            <tr><td>점(.) 구분</td><td>sseulmo.zi, jinju.jjim, kkul.pick.daily</td><td>요즘 생성된 계정 문법. 짧고 읽힘</td></tr>
+            <tr><td>도메인형 .kr</td><td>honsal.kr</td><td>'사이트 같은' 인상. 자체 사이트와 같이 쓸 때만</td></tr>
+            <tr><td>형용사+이름</td><td>bohemian_minwook, choosy_sy</td><td><b>사람 냄새가 제일 강한 형태</b>. 대화형 계정에 유리</td></tr>
+            <tr><td>문장형</td><td>item_buy_or_not</td><td>기억 안 됨. 팔로워 0</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <ul class="pl-rules">
+          <li><span class="n">1</span><span><b>발음되는 우리말 두 단어</b>(살림/단가/장보기 같은 생활어)를 로마자로. <b>쿠팡·꿀템·핫딜 같은 광고 단어는 아이디에 넣지 않는다</b> — 넣은 계정들은 전부 중소형이다.</span></li>
+          <li><span class="n">2</span><span><b>숫자는 꼭 필요할 때만.</b> <code>danga_unni</code>처럼 단어 두 개로 끝나면 검색·기억·입력이 전부 쉬워진다.</span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:16px;"><b>2-2. 게시물 단위 실측 (좋아요 / 답글 / 리포스트 / 공유)</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>계정</th><th>글</th><th>반응</th><th>링크</th></tr></thead>
+          <tbody>
+            <tr><td>까다로운 언니</td><td>"살림 고수한테 배운 꿀팁 중에 아직도 써먹는 거 하나씩 풀어보자" (1일 전, <b>조회 15만회</b>)</td><td><b>763 / 200 / 264 / 84</b></td><td>없음</td></tr>
+            <tr><td>까다로운 언니</td><td>"우리 집 주방에서 제일 오래된 살림 하나만 말해줘"</td><td>17 / <b>42</b></td><td>없음</td></tr>
+            <tr><td>까다로운 언니</td><td>텀블러 뚜껑 물때 팁 (1/2 영상)</td><td>1 / 1 / – / 1</td><td>2/2에 링크</td></tr>
+            <tr><td>눕주부</td><td>코스트코 코코 멤버십 정보 (사진+긴 글)</td><td><b>309 / 114 / 51 / 532</b></td><td>없음</td></tr>
+            <tr><td>눕주부</td><td>"여기 모서리 공간 다들 어떻게 쓰고 있어?" (17일 00:10 조회)</td><td>59 / <b>138</b></td><td>없음</td></tr>
+            <tr><td>살림역</td><td>"무슨 이런게 다있나.. BEST5" (4/26 영상)</td><td>483 / 87 / 63 / 149</td><td>프로필</td></tr>
+            <tr><td>살림역</td><td>최근 글(욕실 BEST5)</td><td>20 / 6 / 2 / 6</td><td>프로필</td></tr>
+            <tr><td>고스트캠프</td><td>"이거 진짜 신박템 아닌가요?" (6/28)</td><td>196 / 32 / 21 / 82</td><td>프로필</td></tr>
+            <tr><td>고스트캠프</td><td>오늘 올린 3편</td><td>각 1 / 1</td><td>2/2 직링크</td></tr>
+            <tr><td>이르케살림</td><td>영상+이유 3개 (2편)</td><td>12 / 14 / 11 · 19 / 12 / 13</td><td>쿠팡 스토어프론트</td></tr>
+            <tr><td><b>미누기</b></td><td>세탁조 클리너 <b>단가</b> 글 (17:16, 3분 전)</td><td>0 / 1</td><td><b>2/2 직링크</b></td></tr>
+            <tr><td>미누기</td><td>"2027년 1월 1일부터 내 통장에서 빠지는 돈"</td><td>0 / 1 / – / 1</td><td>2/2 블로그</td></tr>
+            <tr><td>언니의 아이템</td><td>최근 댓글 키워드 이벤트 글</td><td>1 / 0</td><td>댓글→DM</td></tr>
+            <tr><td>딱템 / 은근히</td><td>자동화 영상 글</td><td>0 / 0</td><td>2/2 링크</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>조회수와 좋아요는 따로 논다.</b> 미누기는 좋아요 0~1인데 계정 조회수 14만회다. 스레드 랭킹은 '읽은 시간'을 보고, 사람들은 숫자 정보 글을 <b>읽고 저장만 하고 하트는 안 누른다.</b> → 하트 수로 기죽을 필요 없고, <b>클릭이 목표</b>다.</span></li>
+          <li><span class="n">·</span><span><b>광고 글은 터지지 않는다.</b> 터지는 건 질문·정보 글이다. 광고는 '조회가 붙은 계정'에서 조용히 전환을 만드는 역할이다.</span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:16px;"><b>2-3. 검색으로 확인한 '질문 글' 위력 (같은 날 스레드 검색)</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>글</th><th>좋아요 / 답글 / 리포스트 / 공유</th></tr></thead>
+          <tbody>
+            <tr><td>"다들 쿠팡 우회? 적립 뭘로해?!" <b>@bimileaeyo_</b></td><td>377 / <b>246</b> / 115 / 159</td></tr>
+            <tr><td>"코스트코 가는데 치니들이 추천하는 꿀템 있을까?" <b>@elpis25</b></td><td>28 / 50 / 1</td></tr>
+            <tr><td>"코스트코 꿀템 뭐 사?" <b>@dajung_kim5</b></td><td>163 / <b>151</b> / 49 / 43</td></tr>
+            <tr><td>다이소 살림템 질문 <b>@eve_bule12</b></td><td>121 / <b>179</b> / 16 / 21</td></tr>
+            <tr><td>코스트코 질문 <b>@cocoholic_official</b></td><td>134 / 109</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="pl-tip">12월의 스레드 한국 살림판에서 <b>가장 잘 터지는 형식은 광고가 아니라 질문</b>이다. 코스트코·다이소·쿠팡 적립처럼 <b>가격을 아는 사람이 많은 오프라인 매장 주제</b>가 폭발한다.</p>
+      </article>
+
+      <article class="sc" id="cpsec-3">
+        <div class="sc-head"><span class="sc-no">3</span> 계정별 상세 — 우리가 베낄 것 / 버릴 것</div>
+
+        <p class="sc-point"><b>① @bohemian_minwook 미누기 — 우리 1순위 표본</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>프로필</b>: <code>미누기</code> / "자영업·IT 10년차, 생활비 방어 노트 • 매일 새는 돈 하나씩 계산 • 점검표는 jinsibong.tistory.com" / 링크 2개(블로그·티스토리) / 프사 <b>돼지저금통 아이콘(짙은 초록 바탕)</b></span></li>
+          <li><span class="n">·</span><span><b>49명 · 14만회.</b> 팔로워 49명으로 14만회.</span></li>
+          <li><span class="n">·</span><span><b>글 구조(17:16에 올라온 글 그대로)</b><br />
+            1/2: "세탁조 클리너 30개가 9,990원이야. 하나에 333원이야." → <b>둘째 줄 대가성 문구</b> → 제품 사실(15g 발포정, 드럼·통돌이 겸용, 30개면 두 해, 상품평 2,529개·평점 4.5) → 사용 팁 2줄 → <b>질문</b>("너는 세탁조 청소 얼마 만에 해?")<br />
+            2/2: 문구 → "상품명 (확인 시점 9,990원 · 개당 333원)" → "가격·후기·배송 조건은 상품 페이지에서 다시 확인해 주세요" → <b>질문 한 줄</b> → <code>link.coupang.com/a/jyg…</code> + 쿠팡 상품 카드</span></li>
+          <li><span class="n">·</span><span>다른 글: 2027년 최저임금·국민연금·월세 세액공제·IRP = <b>정책 정보 글</b>(링크는 2/2 블로그). 텍스트 카드 3장, 영상 없음.</span></li>
+          <li><span class="n">·</span><span>말투: 전부 <code>~야</code> 반말. "~해요" 없음. 문장 길이 짧고 <b>숫자가 문장 앞에 온다.</b></span></li>
+          <li><span class="n">·</span><span>업로드: 13시간 전·3분 전 등 <b>하루 2~4편</b>(정보 1 + 상품 1 세트).</span></li>
+          <li><span class="n">·</span><span><b>베낄 것: 단가 첫 문장 / 문구 둘째 줄 / 제품 사실 3개 / 질문 마무리 / 2/2 링크</b></span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>② @choosy_sy 까다로운 언니 — 도달 1위</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>프로필</b>: <code>까다로운 언니</code> / "까다롭지만 착한 언니 스레드 구경중🤳🏻" / <b>프로필 링크 없음(인스타 아이콘만)</b> / 카툰 프사</span></li>
+          <li><span class="n">·</span><span><b>525명 · 63만회.</b> 게시물 조회 15만회 1건 확인.</span></li>
+          <li><span class="n">·</span><span><b>구조</b>: 1/2 = 팁 2~3줄 + 10~20초 영상 + 사진 1장, 2/2 = <b>축약 문구</b>("쿠팡파트너스 활동의 일환으로 구매 시 수수료를 제공받습니다.") + <b>데코로 감싼 상품명</b>(<code>𓂃 ࣪˖ 🐊 𓂃 ࣪˖ …👇</code>, <code>╭────── 🛞 ──────╮ …</code>) + <code>link.coupang.com</code> 직링크</span></li>
+          <li><span class="n">·</span><span>주제 태그를 <b>한 글에 하나만</b>: <code>살림</code> / <code>살림템</code> 번갈아. 팁 글은 <code>살림템</code>, 질문·정보 글은 <code>살림</code>.</span></li>
+          <li><span class="n">·</span><span>터진 글은 <b>질문 글</b>(링크 없음). 답글 200개에 <b>작성자가 거의 다 답글</b>을 달았다(2레벨 대화).</span></li>
+          <li><span class="n">·</span><span>업로드: 하루 4~6편(광고 세트 포함).</span></li>
+          <li><span class="n">·</span><span><b>베낄 것: 주제 태그 1개 / 답글마다 되묻기 / 질문 글 주 1~2회</b></span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>③ @noob_jubu 눕주부 — 정보 글 최강</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>프로필</b>: <code>눕주부</code> / "귀찮은 건 딱 질색인 40대 육아맘 / 누워서 보는 살림·주방·육아 꿀템 / 돈값 하는 것만 골라와요 🛒" / 인포크 / 수채화 일러스트(크림 니트, 기댄 자세)</span></li>
+          <li><span class="n">·</span><span><b>289명 · 112.9만회.</b> 코스트코 멤버십 정보 글 <b>공유 532</b>.</span></li>
+          <li><span class="n">·</span><span>최근 광고 글은 4~5좋아요. <b>조회는 정보 글에서 나오고, 전환은 프로필 링크에서 나오는 구조.</b></span></li>
+          <li><span class="n">·</span><span><b>베낄 것: '계정 소개 = 사람 한 명' / 정보 글 70% 비중</b></span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>④ @salim_station 살림역 — 완성형(따라 하면 안 되는 부분 포함)</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span>역명판 로고 프사, 인포크 상품 400여 개, "이번역은 살림역 입니다." / 인스타 <b>377,417명</b></span></li>
+          <li><span class="n">·</span><span>인스타 소개글: "🟢AI 없는 직접 촬영한 영상만 올려요 🟢꼭! 필요한 꿀템 소개합니다 🟢매주 금,일 저녁9시 업로드"</span></li>
+          <li><span class="n">·</span><span><b>2026년의 신뢰 포인트가 'AI 없는 직접 촬영'이라는 걸 이 계정이 직접 말하고 있다.</b> 반대로 <b>@item_buy_or_not</b>은 "AI 콘텐츠" 라벨이 붙어 팔로워 0.</span></li>
+          <li><span class="n">·</span><span>단, <b>최근 글은 좋아요 20 / 5</b> — 옛 바이럴 글이 계정 조회수를 계속 끌고 있는 상태. 계정이 커도 새 글 반응은 별개.</span></li>
+          <li><span class="n">·</span><span><b>베낄 것: '직접'을 내세우는 소개 / 버릴 것: 문구 없는 광고(규정 위반)</b></span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>⑤ @irke_salrim 이르케살림 — 링크 세팅의 다른 답</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>190명 · 10만회.</b> 프로필 링크가 <b><code>influencers.coupang.com/s/irke_salrim</code>(쿠팡 스토어프론트)</b> — 인포크 같은 외부 링크페이지를 안 거치고 <b>쿠팡 도메인 안에서</b> 상품이 열린다.</span></li>
+          <li><span class="n">·</span><span>스토어프론트 실측: "irke_salrim | 쿠팡 스토어프론트 / 이르케살림 / INTJ 엄마의 극강의 효율템+꿀팁 / 4.1천 구독자 / 영상 속 제품들" 식으로 <b>영상별 상품 묶음</b>을 만든다.</span></li>
+          <li><span class="n">·</span><span><b>베낄 것(2순위): 쿠팡 인플루언서를 같이 쓰면 링크 1단계가 줄어든다</b> (가입 조건은 확인 필요)</span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:14px;"><b>⑥ 버릴 것 — 도달이 안 나오는 형식</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>형식</th><th>증거</th><th>왜 안 되나</th></tr></thead>
+          <tbody>
+            <tr><td>자동화 영상 + 번호 링크페이지</td><td>@ttaktem2 338명·4,050회, @sseulmo.zi 186명·1,394회</td><td>영상이 다 비슷하고 'AI 티'가 나서 스크롤 통과</td></tr>
+            <tr><td>AI 생성 영상</td><td>@item_buy_or_not 0명, "AI 콘텐츠" 라벨</td><td>라벨이 붙으면 신뢰 0</td></tr>
+            <tr><td>스하리(맞팔) 성장</td><td>@kkul.pick.daily 스하리 글 26❤, 실제 콘텐츠 12❤</td><td>메타가 스팸으로 분류, 팔로워가 자산이 안 됨</td></tr>
+            <tr><td>댓글 키워드 → DM 링크</td><td>@un_ni_item "댓글에 '연말' 남기면 링크 보내드릴게용"</td><td>반응 낚시 금지 + 쿠팡 '클릭 유도' 위반</td></tr>
+            <tr><td>본문 직링크 + 맨 끝 문구</td><td>@salim_pick_home 0명</td><td>문구가 '더보기' 뒤로 밀려 표시 위반 소지</td></tr>
+            <tr><td>품절·가격오류 표현</td><td>@yu_ji__nn "품절되기 전에 서둘러야"</td><td>쿠팡 규정 금지 표현</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </article>
+
+      <article class="sc" id="cpsec-4">
+        <div class="sc-head"><span class="sc-no">4</span> 공통 성공 공식 5가지 (숫자 붙여서)</div>
+        <ul class="pl-rules">
+          <li><span class="n">1</span><span><b>팔로워를 모으지 말고 '읽히는 글'을 써라.</b> 49명→14만회, 289명→112.9만회, 525명→63만회. 반면 5,348명 계정 최근 글은 20하트. 스레드는 <b>글 하나가 계정과 무관하게 배포</b>된다. → 1주차 목표를 '팔로워'가 아니라 '조회수·읽은 시간'으로 잡는다.</span></li>
+          <li><span class="n">2</span><span><b>첫 문장은 '숫자' 아니면 '질문'.</b> 잘 된 첫 줄: "세탁조 클리너 30개가 9,990원이야. 하나에 333원이야." / "우리 집 주방에서 제일 오래된 살림 하나만 말해줘" / "살림 고수한테 배운 꿀팁 중에 아직도 써먹는 거 하나씩 풀어보자". 안 된 첫 줄: "내돈내산", "후기", "리뷰", "오늘은", "요즘"(앞선 조사에서 1,000하트 도달률 0.0~0.1).</span></li>
+          <li><span class="n">3</span><span><b>답글을 부르는 글을 주 1~2회 깔아라.</b> 질문 글 답글 수: 246 / 200 / 179 / 151 / 138 / 111 / 109. <b>좋아요보다 답글이 많은 글</b>이 계속 나온다. 그리고 작성자가 <b>답글마다 한 줄씩 되묻는다</b>(까다로운 언니가 실제로 그렇게 한다). 2레벨 대화가 다음 노출을 태운다.</span></li>
+          <li><span class="n">4</span><span><b>광고는 '2번째 글'로 분리하고 문구는 지켜라.</b> 1/2: 정보·질문(링크 없음, 문구는 둘째 줄에 ※로) / 2/2: <b>첫 줄 대가성 문구</b> + 상품명·구성·확인 시점 가격 + 링크 + 질문 한 줄. 문구를 지키고도 63만·14만이 나왔다. <b>문구를 빼서 얻는 건 없고, 잃는 건 수익 전부</b>다.</span></li>
+          <li><span class="n">5</span><span><b>카테고리는 '저가·반복·계절·불편'만.</b> 터진 주제: 욕실(물때·변기솔·배수구), 세탁(냄새·세탁조), 주방(배수구·틈새), 자취(온수·수납), 겨울(핫팩·제습·단열). 반대로 명품·가전·취미는 조회수가 나와도 구매가 안 붙는다(3% 수수료라 1만원 팔면 300원).</span></li>
+        </ul>
+      </article>
+
+      <article class="sc" id="cpsec-5">
+        <div class="sc-head"><span class="sc-no">5</span> 우리 계정 최종안 (1안) — 단가 보는 언니 · @danga_unni</div>
+
+        <p class="sc-point"><b>5-1. 왜 '단가 계산' 컨셉인가</b> — 하빈 님 제약 3개를 그대로 넣고 골랐다.</p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>제약</th><th>영향</th><th>이 컨셉이 해결하는 방식</th></tr></thead>
+          <tbody>
+            <tr><td>서버 IP에서 <code>coupang.com</code> 상품 페이지 차단</td><td>상품 사진·스펙을 내가 직접 못 봄</td><td>파트너스 화면에서 상품명·가격만 확인하면 됨. <b>사진 없이 텍스트 카드로 완결</b></td></tr>
+            <tr><td>남의 영상·사진 도용 금지, 직접 촬영은 시간 없음</td><td>영상형(A형 BEST5) 불가</td><td>미누기가 증명한 <b>텍스트 카드 3장 형식</b></td></tr>
+            <tr><td>평일 9~6 근무, 폰만 있음</td><td>하루 1~2편이 한계</td><td>글 1편 = 계산 1개. 15~20분이면 1편</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="pl-tip"><b>컨셉 한 줄:</b> "사기 전에 단가부터 계산하는 사람. 생필품 하나에 얼마인지 따져서 올린다."</p>
+
+        <p class="sc-point" style="margin-top:16px;"><b>5-2. 추천 세팅 (그대로 입력)</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>항목</th><th>1안 (추천)</th><th>2안 (대안)</th></tr></thead>
+          <tbody>
+            <tr><td><b>아이디</b></td><td><code>@danga_unni</code> — 스레드에서 <b>비어 있는 것 확인</b>(17:19)</td><td><code>@eolmagillae</code> — 비어 있는 것 확인(17:19)</td></tr>
+            <tr><td><b>닉네임</b></td><td><b>단가 보는 언니</b></td><td>얼마길래</td></tr>
+            <tr><td><b>소개글</b></td><td>아래 복사 버튼 참고</td><td>아래 복사 버튼 참고</td></tr>
+            <tr><td><b>프사</b></td><td>5-3 시안 참고 (인물 일러스트 또는 아이콘)</td><td>〃</td></tr>
+            <tr><td><b>프로필 링크</b></td><td>인포크링크 <code>link.inpock.co.kr/danga_unni</code> (중복이면 <code>danga.unni</code>)</td><td>리틀리 대신 인포크 권장(전자책 계정과 분리)</td></tr>
+            <tr><td><b>주제 태그</b></td><td>글마다 1개: 정보·질문 = <code>살림</code>, 상품 = <code>살림템</code></td><td>〃</td></tr>
+          </tbody>
+        </table>
+        </div>
+        ${plDraft('cb-bio', '1안 소개글 (복붙)', CP_BENCH_COPY['cb-bio'], '')}
+        ${plDraft('cb-bio2', '2안 소개글 (복붙)', CP_BENCH_COPY['cb-bio2'], '')}
+        <p class="pl-tip"><b>이미 <code>subin0708</code>로 만들어 두셨다면:</b> 아이디는 그대로 둬도 된다. 대신 <b>닉네임·소개글·프사는 위 값으로</b> 바꾸는 게 중요하다(아이디보다 닉네임이 먼저 읽힌다). 아이디를 바꾸려면 지금이 가장 싸다(팔로워 0일 때).</p>
+        <p class="pl-tip">⚠️ 실명·전화번호·<code>pingu</code> 흔적 금지. 본계정 <code>@pingu_0904</code>와 인스타 계정을 <b>연결(팔로우·태그)하지 않는다.</b></p>
+
+        <p class="sc-point" style="margin-top:16px;"><b>5-3. 프사 — 실측으로 본 결론</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>유형</th><th>쓴 계정</th><th>결과</th></tr></thead>
+          <tbody>
+            <tr><td><b>인물 일러스트</b>(수채화·카툰·애니)</td><td>눕주부 / 까다로운 언니 / 고스트캠프</td><td>3곳 전부 21만~112만회. <b>가장 안전하게 먹히는 유형</b></td></tr>
+            <tr><td><b>주제 아이콘</b>(플랫)</td><td>미누기(돼지저금통)</td><td>49명→14만회. 주제가 선명하면 아이콘도 강함</td></tr>
+            <tr><td>텍스트 로고</td><td>살림역(역명판)</td><td>브랜드가 굳은 뒤에만. 초기엔 약함</td></tr>
+            <tr><td>실사 얼굴</td><td>고성과 계정 중 확인 못 함</td><td>노출 부담 + 신뢰 리스크. <b>비추천</b></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="pl-tip"><b>추천: 인물 일러스트(얼굴 안 보이게) 또는 플랫 아이콘.</b> 시안 2장을 아래에 올렸어요. 스레드에서 프로필 사진은 <b>84px 동그라미</b>로 보이기 때문에, 작은 크기로도 어떻게 읽히는지 같이 봐주세요.</p>
+        <div class="cp-pfp">
+          <figure>
+            <img src="assets/coupas/pfp_woman_basket.png" alt="프사 시안 1 — 장바구니 든 여자 뒷모습" loading="lazy" />
+            <figcaption><b>시안 A · 장바구니 든 여자 뒷모습</b><br />따뜻한 손그림 수채화. 눕주부 계열의 정서, 얼굴 노출 없음.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/coupas/pfp_basket_icon.png" alt="프사 시안 2 — 초록 라인 장바구니 가격표 아이콘" loading="lazy" />
+            <figcaption><b>시안 B · 초록 장바구니 + 가격표 아이콘</b><br />플랫 라인 아이콘. 미누기 계열, 주제(단가·장보기)가 선명.</figcaption>
+          </figure>
+        </div>
+        <div class="cp-pfp" style="grid-template-columns:repeat(2,auto); justify-content:start; gap:22px; margin-top:14px;">
+          <figure style="text-align:center;">
+            <img class="cp-pfp-prev" src="assets/coupas/pfp_woman_basket.png" alt="시안 A 84px 미리보기" loading="lazy" />
+            <figcaption style="text-align:center;">시안 A · 84px</figcaption>
+          </figure>
+          <figure style="text-align:center;">
+            <img class="cp-pfp-prev" src="assets/coupas/pfp_basket_icon.png" alt="시안 B 84px 미리보기" loading="lazy" />
+            <figcaption style="text-align:center;">시안 B · 84px</figcaption>
+          </figure>
+        </div>
+        <p class="pl-tip"><b>내 선택은 시안 A(뒷모습 일러스트)</b>다. 이유: 스레드에서 프로필 사진은 84px 동그라미로 보이는데, 아이콘은 '도구'로 읽히고 일러스트는 '사람'으로 읽힌다. 팔로우는 사람에게 붙는다.</p>
+
+        <p class="sc-point" style="margin-top:16px;"><b>5-4. 프로필 링크 세팅 (순서 고정)</b></p>
+        <ul class="pl-rules">
+          <li><span class="n">1</span><span><b>인포크링크 가입</b> → 페이지 아이디 <code>danga_unni</code> → 링크 <code>link.inpock.co.kr/danga_unni</code></span></li>
+          <li><span class="n">2</span><span>페이지 상단에 <b>고정 배너</b>로 대가성 문구를 넣는다. 살림역이 쓰는 문장이 참고된다: <code>하단 링크로 구매하면 일정액의 수수료를 이 채널이 제공받아 운영에 도움이 됩니다.</code></span></li>
+          <li><span class="n">3</span><span>상품은 <b>"번호 + 상품명"</b>으로 등록(예: <code>01 화장지 3겹 30롤</code>). 살림역이 <code>611 양방향 욕실 슬리퍼</code>처럼 번호를 붙이는 이유는 글에서 "번호로 찾아"라고 쓰기 위해서다.</span></li>
+          <li><span class="n">4</span><span><b>쿠팡 파트너스 → 내 정보 → 계정관리 → 웹사이트 목록</b>에 <b>링크 올리기 전에</b> 두 개를 등록: <code>https://www.threads.com/@danga_unni</code> · <code>https://link.inpock.co.kr/danga_unni</code></span></li>
+          <li><span class="n">5</span><span>등록 화면에서 요구하는 스크린샷(링크 + 대가성 문구가 함께 보이는 화면)을 준비.</span></li>
+          <li><span class="n">6</span><span>(선택·2순위) 쿠팡 인플루언서 스토어프론트를 같이 만들면 링크 클릭이 1단계 줄어든다. 이르케살림이 이 방식으로 10만회를 냈다. <b>가입 조건은 아직 확인 못 했으니 파트너스 승인 뒤에 확인.</b></span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:16px;"><b>5-5. 링크 위치는 어디에 두나</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>단계</th><th>링크 위치</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>1주차</td><td><b>없음</b> (프로필에 인포크만)</td><td>신규 계정에 링크를 넣으면 노출이 급감한다는 실측 다수</td></tr>
+            <tr><td>2주차</td><td><b>2/2 첫 줄 문구 + 직링크</b></td><td>미누기·까다로운 언니 둘 다 이 방식으로 14만·63만</td></tr>
+            <tr><td>4주 후</td><td>반응 좋은 1편만 본문 직링크 테스트</td><td>클릭 1단계 감소</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </article>
+
+      <article class="sc" id="cpsec-6">
+        <div class="sc-head"><span class="sc-no">6</span> AI 티 대조표 — "AI처럼 해서 망할 것 같다"를 막는 규칙</div>
+        <p class="sc-point">벤치마크에서 확인된 사실: <b>AI 티 나는 계정은 도달이 아예 안 나온다.</b> <code>@item_buy_or_not</code>은 "AI 콘텐츠" 라벨이 붙어 팔로워 0명, 자동화 영상 계정(<code>@ttaktem2</code> 4,050회 · <code>@sseulmo.zi</code> 1,394회)은 형식은 그럴듯한데 조회가 안 나온다. 반대로 살림역은 소개글에 <b>"AI 없는 직접 촬영한 영상만 올려요"</b>를 첫 줄에 박아 두고 인스타 37만명을 만들었다. <b>2026년엔 'AI 아님'이 곧 신뢰</b>다.</p>
+        <p class="sc-point" style="margin-top:12px;"><b>AI 티가 나는 지점과 우리가 피하는 방법</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>AI 티 나는 신호</th><th>벤치마크에서 통한 방식</th></tr></thead>
+          <tbody>
+            <tr><td>첫 줄이 "오늘은~", "안녕하세요", "요즘~"</td><td>첫 줄이 <b>숫자나 질문</b>("30개가 9,990원이야. 하나에 333원이야.")</td></tr>
+            <tr><td>같은 문장 구조 3번 반복(~해요. ~해요.)</td><td><code>~야</code> 반말, 문장 12자 안팎, 문단 2줄에서 끊기</td></tr>
+            <tr><td>이모지 도배(✅🔥💯)</td><td>이모지 <b>한 글에 0~1개</b>, 본문엔 거의 없음</td></tr>
+            <tr><td>그럴듯한 수치·효능을 지어냄</td><td><b>내가 확인한 값만</b> 쓴다. 모르면 "확인 시점"을 붙인다</td></tr>
+            <tr><td>"도움이 되셨길 바랍니다"로 끝</td><td><b>질문 한 줄</b>로 끝("너는 언제 갈아?")</td></tr>
+            <tr><td>완벽하게 정리된 대칭 문장</td><td>말하다 만 느낌 한 군데("나도 그랬고.")</td></tr>
+            <tr><td>어디서 본 듯한 정보만 나열</td><td><b>내 계산·내 실패 한 줄</b>을 꼭 섞는다</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="sc-point" style="margin-top:12px;"><b>AI 초안 → 사람 말투 (실제 대조)</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>AI가 쓰면 이렇게</th><th>우리가 쓰는 방식</th></tr></thead>
+          <tbody>
+            <tr><td>"화장지는 단가를 비교하는 것이 중요합니다."</td><td>"화장지는 롤 수보다 한 롤에 몇 미터가 먼저야."</td></tr>
+            <tr><td>"세탁조 청소는 주기적으로 해주시는 것이 좋습니다."</td><td>"나는 계절 바뀔 때 한 번. 1년에 네 번이야."</td></tr>
+            <tr><td>"다양한 제품을 비교해보시길 권장드립니다."</td><td>"나는 3겹이면 27m 이상, 상품평 1,000개 넘는 것만 봐."</td></tr>
+            <tr><td>"이러한 방법으로 냄새를 제거할 수 있습니다."</td><td>"3분을 못 기다려서 다들 실패해. 나도 그랬고."</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="pl-tip"><b>최종 안전장치:</b> 내가 초안을 주면 하빈 님이 <b>소리 내어 한 번 읽고 어색한 단어 하나만 바꿔서</b> 올린다. 그 한 단어가 계정 전체의 말투를 만든다.</p>
+      </article>
+
+      <article class="sc" id="cpsec-7">
+        <div class="sc-head"><span class="sc-no">7</span> 1주차 웜업 글 5편 (링크 없음 · 그대로 복붙)</div>
+        <p class="sc-point">규칙: <b>링크 없음</b> · 주제 태그 1개 · 마지막은 질문 · 하루 1편, <b>20~21시</b> · 올린 뒤 15분은 수정 가능 시간이니 첫 문장을 확인하고 올린다.</p>
+        ${plDraft('cb-w1', '웜업 1 · 컨셉 인사 글 (주제 태그 살림)', CP_BENCH_COPY['cb-w1'], '단가 계산을 첫 글에서 보여줘서 계정이 뭘 하는 곳인지 바로 알린다.')}
+        ${plDraft('cb-w2', '웜업 2 · 겨울 실내건조 냄새 (주제 태그 살림)', CP_BENCH_COPY['cb-w2'], '계절 불편 + 확인 순서 3개. 저장용 정보형.')}
+        ${plDraft('cb-w3', '웜업 3 · 세탁조 청소 주기 (질문형 · 주제 태그 살림)', CP_BENCH_COPY['cb-w3'], '답글을 부르는 글. 답글이 오면 전부 한 줄씩 되묻는다.')}
+        ${plDraft('cb-w4', '웜업 4 · 주방 배수구 냄새 (정보형 · 주제 태그 살림)', CP_BENCH_COPY['cb-w4'], '원인 진단 3단계 — 틀릴 수 없는 내용이라 신뢰가 쌓인다.')}
+        ${plDraft('cb-w5', '웜업 5 · 전기요 W와 kWh (정보형 · 주제 태그 살림)', CP_BENCH_COPY['cb-w5'], '"내가 계산 안 하고 샀다가 알았다" — 내 실패 한 줄이 들어간 형식.')}
+      </article>
+
+      <article class="sc" id="cpsec-8">
+        <div class="sc-head"><span class="sc-no">8</span> 전환 글 3편 (2주차부터 · 2/2 링크)</div>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><b>1/2 둘째 줄에 ※ 대가성 문구</b>, <b>2/2 첫 줄에 표준 문구</b> (미누기 방식이 가장 안전하고 실제로 통했다)</span></li>
+          <li><span class="n">·</span><span><code>〔 〕</code> 칸은 <b>파트너스에서 실제 값 확인 후 채운다</b> — 지어내지 않는다</span></li>
+          <li><span class="n">·</span><span>2/2 마지막에 질문 한 줄 (답글 유도)</span></li>
+          <li><span class="n">·</span><span>상품은 <b>리뷰 100개 이상·평점 4.5 이상·3천~3만원·반복구매·12월 계절</b> 기준으로 고른다</span></li>
+        </ul>
+
+        <p class="sc-point" style="margin-top:16px;"><b>전환 A — 화장지 단가 (첫 광고로 추천)</b></p>
+        ${plDraft('cb-a1', 'A · 1/2 (복붙)', CP_BENCH_COPY['cb-a1'], '')}
+        ${plDraft('cb-a2', 'A · 2/2 (복붙 · 〔 〕 자리 채우기)', CP_BENCH_COPY['cb-a2'], '')}
+
+        <p class="sc-point" style="margin-top:16px;"><b>전환 B — 겨울 제습제 (옷장·신발장)</b></p>
+        ${plDraft('cb-b1', 'B · 1/2 (복붙)', CP_BENCH_COPY['cb-b1'], '')}
+        ${plDraft('cb-b2', 'B · 2/2 (복붙 · 〔 〕 자리 채우기)', CP_BENCH_COPY['cb-b2'], '')}
+
+        <p class="sc-point" style="margin-top:16px;"><b>전환 C — 욕실 물때 (샤워부스·타일)</b></p>
+        ${plDraft('cb-c1', 'C · 1/2 (복붙)', CP_BENCH_COPY['cb-c1'], '')}
+        ${plDraft('cb-c2', 'C · 2/2 (복붙 · 〔 〕 자리 채우기)', CP_BENCH_COPY['cb-c2'], '')}
+        <p class="pl-tip">가격·상품명·상품평 수는 <b>파트너스 승인 뒤 내가 실제 화면에서 확인해서 채워 넣을 수 있어요.</b> 지금은 숫자를 지어내지 않으려고 비워 뒀습니다.</p>
+      </article>
+
+      <article class="sc" id="cpsec-9">
+        <div class="sc-head"><span class="sc-no">9</span> 2주 운영 캘린더 · KPI</div>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>날</th><th>올릴 것</th><th>링크</th><th>비고</th></tr></thead>
+          <tbody>
+            <tr><td>D1</td><td>계정 세팅(닉네임·소개글·프사·인포크) + 웜업1</td><td>없음</td><td>프로필 링크 등록도 파트너스에 먼저</td></tr>
+            <tr><td>D2</td><td>웜업2</td><td>없음</td><td>답글 오면 전부 되묻기</td></tr>
+            <tr><td>D3</td><td>웜업3(질문)</td><td>없음</td><td>답글 수 = 다음 노출</td></tr>
+            <tr><td>D4</td><td>웜업4</td><td>없음</td><td></td></tr>
+            <tr><td>D5</td><td>웜업5</td><td>없음</td><td></td></tr>
+            <tr><td>D6</td><td>질문 글 1편(코스트코·다이소형)</td><td>없음</td><td>12월 최고 반응 주제</td></tr>
+            <tr><td>D7</td><td>인사이트 확인 — 조회수·프로필 클릭만 본다</td><td>—</td><td>컨셉 유지/교체 판단</td></tr>
+            <tr><td>D8~</td><td>전환 A(화장지)부터 2/2 링크 시작</td><td>2/2</td><td>하루 정보 1 + 광고 1</td></tr>
+            <tr><td>D9~</td><td>전환 B, C</td><td>2/2</td><td></td></tr>
+            <tr><td>2주 후</td><td>반응 좋은 정보 글 1편을 본문 직링크로 테스트</td><td>본문</td><td></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="sc-point" style="margin-top:12px;"><b>KPI (현실 수치)</b></p>
+        <div style="overflow-x:auto;">
+        <table class="pl-table">
+          <thead><tr><th>시점</th><th>조회수</th><th>링크 클릭</th><th>수익</th></tr></thead>
+          <tbody>
+            <tr><td>1주</td><td>3,000~10,000</td><td class="n">0</td><td class="n">0</td></tr>
+            <tr><td>2주</td><td>1만~5만</td><td class="n">10~30</td><td class="n">0~1,000원</td></tr>
+            <tr><td>4주</td><td>5만~</td><td class="n">50~100</td><td class="n">1,000~5,000원</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="pl-tip">3% 수수료라 <b>1만원 벌려면 33만원어치가 팔려야 한다.</b> 첫 달 목표는 수익이 아니라 <b>링크 클릭 50회</b>다.</p>
+      </article>
+
+      <article class="sc" id="cpsec-10">
+        <div class="sc-head"><span class="sc-no">10</span> 확인 못 한 것 · 주의 (솔직하게)</div>
+        <ul class="pl-rules">
+          <li><span class="n">1</span><span><b>우리 상품 가격을 아직 확인하지 못했다.</b> 서버 IP에서 <code>coupang.com</code> 상품·검색 페이지가 <code>Access Denied</code>로 막히고, 파트너스는 로그인(가입) 전이라 상품 검색·링크 생성이 안 된다. 그래서 전환 글 3편의 <code>〔 〕</code> 칸을 비워 뒀다. <b>가입·승인만 되면 파트너스에서 실제 상품·가격·상품평 수를 확인해 그 칸을 채워서 완성본으로 줄 수 있다.</b> 지어낸 숫자를 넣지 않은 건 일부러다.</span></li>
+          <li><span class="n">2</span><span><b>인스타그램 본문은 못 봤다.</b> <code>instagram.com</code>이 이 브라우저에서 로그인 요구 화면으로 넘어간다. 인스타는 연결 여부와 살림역 공개 집계(377,417명)만 확인. 하빈 님 인스타 계정 로그인은 아직 하지 않았다.</span></li>
+          <li><span class="n">3</span><span><b>링크 클릭·구매는 어떤 계정도 볼 수 없다.</b> 계정 주인만 보는 값이다. 위 표의 '전환'은 추정이 아니라 <b>미확인</b>이다.</span></li>
+          <li><span class="n">4</span><span><b>문구 표기.</b> 벤치마크 상위 계정 2곳(미누기·까다로운 언니)은 문구를 <b>2번째 글에만</b> 넣고, 까다로운 언니는 축약형("구매 시 수수료를 제공받습니다")을 쓴다. 안전한 쪽은 <b>1/2 둘째 줄 + 2/2 첫 줄, 표준 문장 그대로</b>다. 우리는 안전한 쪽으로 간다.</span></li>
+          <li><span class="n">5</span><span><b>큰 계정의 문구 누락을 따라 하면 안 된다.</b> 살림역의 483하트 글에는 문구가 없다. 반응이 좋아 보여도 규정 위반이다.</span></li>
+          <li><span class="n">6</span><span><b>AI 티.</b> 2026년 스레드 살림판은 'AI 티'에 이미 민감하다(살림역이 소개글에 "AI 없는 직접 촬영"을 내세우고, AI 라벨 붙은 계정은 팔로워 0). 글은 내가 초안을 주되 <b>하빈 님이 한 번 읽고 말투를 고쳐 올리는 것</b>이 가장 안전하다.</span></li>
+          <li><span class="n">7</span><span><b>스하리 금지.</b> 지금 스레드에 맞팔 프로젝트가 많지만 메타가 스팸으로 분류한다. 팔로워 숫자는 안 늘고 계정만 상한다.</span></li>
+        </ul>
+      </article>
+
+      <article class="sc" id="cpsec-11">
+        <div class="sc-head"><span class="sc-no">11</span> 참고 링크 (실제 확인한 페이지)</div>
+        <ul class="pl-rules">
+          <li><span class="n">·</span><span><a href="https://www.threads.com/@bohemian_minwook" target="_blank" rel="noopener">@bohemian_minwook</a> · <a href="https://www.threads.com/@choosy_sy" target="_blank" rel="noopener">@choosy_sy</a> · <a href="https://www.threads.com/@noob_jubu" target="_blank" rel="noopener">@noob_jubu</a> · <a href="https://www.threads.com/@saltdoll_0421" target="_blank" rel="noopener">@saltdoll_0421</a></span></li>
+          <li><span class="n">·</span><span><a href="https://www.threads.com/@salim_station" target="_blank" rel="noopener">@salim_station</a> · <a href="https://link.inpock.co.kr/salim_station" target="_blank" rel="noopener">인포크(salim_station)</a></span></li>
+          <li><span class="n">·</span><span><a href="https://www.threads.com/@irke_salrim" target="_blank" rel="noopener">@irke_salrim</a> · <a href="https://influencers.coupang.com/s/irke_salrim" target="_blank" rel="noopener">쿠팡 스토어프론트(s/irke_salrim)</a></span></li>
+          <li><span class="n">·</span><span><a href="https://www.threads.com/@un_ni_item" target="_blank" rel="noopener">@un_ni_item</a> · <a href="https://www.threads.com/@ttaktem2" target="_blank" rel="noopener">@ttaktem2</a> · <a href="https://www.threads.com/@sseulmo.zi" target="_blank" rel="noopener">@sseulmo.zi</a></span></li>
+          <li><span class="n">·</span><span>@kkul.pick.daily · @jinju.jjim · @salim_pick_home · @honsal.kr · @item_buy_or_not</span></li>
+          <li><span class="n">·</span><span>인포크 <a href="https://inpock.co.kr" target="_blank" rel="noopener">https://inpock.co.kr</a></span></li>
+        </ul>
+        <p class="pl-tip">이 보고서는 2026-12-17 17:20에 찍은 값이에요. 조회수·팔로워는 계속 변하니, 나중에 다시 재면 같은 계정이 다른 숫자로 보일 수 있어요.</p>
+      </article>
+    `;
+  }
+
   function renderThreadCoupas() {
     const root = $('#threadsRoot');
     if (!root) return;
-    root.innerHTML = `
+    root.innerHTML = renderCoupasBench() + `
+      <details class="pl-det" style="margin:30px 0 0; background:var(--card); border:1.5px solid var(--border); border-radius:18px; padding:14px 16px;">
+        <summary>📎 부록 — 12/17 00:40 1차 가이드 (공정위·쿠팡 규정 표 · 도구 목록 · 초안 5개 · 첫 줄 20개)</summary>
+        <div style="margin-top:14px;">${renderCoupasArchive()}</div>
+      </details>`;
+  }
+
+  function renderCoupasArchive() {
+    return `
       <div class="th-note">
         <b>🛒 쿠팡 파트너스(쿠파스) 스레드 실전 가이드 &amp; 첫 글 초안 5개</b> — 2026-12-17 00:40 작성 · 쿠팡 파트너스 전용 <b>새 스레드 부계정</b>용(본계정 @pingu_0904와 완전 분리)<br />
         조사 근거: 스레드 계정·검색 페이지 직접 조회(2026-12-17 00:10~00:35), 공정거래위원회 보도자료·예규, 쿠팡 파트너스 공지 정리글, 스레드 알고리즘 공개 자료, 실사용자 수익 공개글.
@@ -3276,6 +3837,13 @@
     if (!jump) return;
     const el = document.getElementById('thcard-' + jump.getAttribute('data-thjump'));
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  document.addEventListener('click', (e) => {
+    const s = e.target.closest('[data-scroll]');
+    if (!s) return;
+    const target = document.getElementById(s.getAttribute('data-scroll'));
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
 

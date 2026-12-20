@@ -988,6 +988,20 @@
       padding: 12px 14px; font-size: 13px; color: #7b4bb7;
       word-break: break-all; line-height: 1.75; margin-top: 10px;
     }
+    .tag-copy-guide {
+      margin-top: 12px; font-size: 12px; font-weight: 800; line-height: 1.7;
+      color: #8a5a1a; background: #fff7e6; border: 1px dashed #f0cf95;
+      border-radius: 10px; padding: 8px 11px;
+    }
+    .tag-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
+    .tag-chip {
+      font-family: inherit; font-size: 12.5px; font-weight: 800; line-height: 1.35;
+      color: #7b4bb7; background: #fff; border: 1.5px solid var(--pink-200);
+      border-radius: 999px; padding: 7px 12px; cursor: pointer;
+      -webkit-tap-highlight-color: transparent; transition: background .12s, border-color .12s, color .12s;
+    }
+    .tag-chip:hover { border-color: var(--pink-300); background: var(--bg-soft); }
+    .tag-chip.copied { background: #eafaf0; border-color: #7fd3a1; color: #1c7c45; }
     .ba-endbar { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 22px; }
 
     .title-picker { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
@@ -2106,8 +2120,8 @@
     showToast._tm = setTimeout(() => t.classList.remove('show'), 1800);
   }
 
-  function copy(text) {
-    const done = () => showToast('복사 완료! 💕');
+  function copy(text, okMsg) {
+    const done = () => showToast(okMsg || '복사 완료! 💕');
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done).catch(() => fallback());
     } else fallback();
@@ -4807,6 +4821,12 @@ kWh는 한 달에 얼마나 썼는지야.
       return;
     }
 
+    /* 피자마루 첨단점은 하빈 님이 직접 쓰는 중이라 화면·문구를 손대지 않는다 */
+    const isPizzaDraft = BLOG.slug === 'pizzamaru';
+    const settingTagList = String(BLOG.settingsTags || '').split(/[\s,]+/).filter(Boolean);
+    const tagChipsHtml = settingTagList.map(tag =>
+      `<button type="button" class="tag-chip" data-tagcopy="${esc(tag)}">${esc(tag)}</button>`).join('');
+
     const titleChips = BLOG.titles.map((t, i) => `
       <button class="title-chip${i === 0 ? ' on' : ''}" data-titlepick="${i}">
         <b>${i + 1}</b> ${esc(t)}
@@ -4849,6 +4869,9 @@ kWh는 한 달에 얼마나 썼는지야.
         <div class="ba-tags">
           <div class="copy-label"><span>#️⃣ 해시태그</span><span class="hint">에디터 하단 태그란용</span><button class="copy-btn" data-copykey="tags">복사</button></div>
           <div class="blog-hash">${esc(BLOG.hashtags)}</div>
+          ${isPizzaDraft ? '' : `
+          <div class="tag-copy-guide">네이버 [태그 편집]은 쉼표 일괄 복붙 미지원 → 아래 칩을 하나씩 탭해 붙여넣기+Enter</div>
+          <div class="tag-chips" id="tagChips">${tagChipsHtml}</div>`}
         </div>
 
         <div class="ba-endbar">
@@ -4875,7 +4898,8 @@ kWh는 한 달에 얼마나 썼는지야.
           ${(BLOG.editor || []).map(x => '☑️ ' + esc(x)).join('<br />')}
         </div>
         <div style="margin-top:10px;">
-          <button class="btn-ghost" data-copykey="settingsTags">🏷️ 발행 태그 복사 (# 없이)</button>
+          ${isPizzaDraft ? `<button class="btn-ghost" data-copykey="settingsTags">🏷️ 발행 태그 복사 (# 없이)</button>` : `<button class="btn-ghost" data-copykey="settingsTags">🏷️ 발행 태그 전체 복사 (공백 구분)</button>
+          <div class="blog-note" style="margin-top:6px;">태그 편집에서는 한 번에 안 나뉘어요 — 위 해시태그 칸의 <b>태그 칩</b>을 하나씩 탭해 붙여넣기+Enter</div>`}
         </div>
       </div>
     `;
@@ -4891,6 +4915,14 @@ kWh는 한 달에 얼마나 썼는지야.
     });
     document.querySelectorAll('[data-imgcopy]').forEach(b => {
       b.addEventListener('click', () => copyImage(b.getAttribute('data-imgcopy')));
+    });
+    document.querySelectorAll('[data-tagcopy]').forEach(b => {
+      b.addEventListener('click', () => {
+        const tag = b.getAttribute('data-tagcopy');
+        copy(tag, '🏷️ ' + tag + ' 복사! 붙여넣고 Enter');
+        b.classList.add('copied');
+        b.textContent = '✓ ' + tag;
+      });
     });
     const rich = document.getElementById('richCopyBtn');
     if (rich) rich.addEventListener('click', copyRichPost);

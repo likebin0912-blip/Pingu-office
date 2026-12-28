@@ -1475,8 +1475,8 @@
     .mg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
     .mg-item { background: #fffafc; border: 1.5px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
     .mg-item.mosaic { border-color: #a9e3bf; background: #f6fdf9; }
-    .mg-thumb { position: relative; aspect-ratio: 4 / 3; background: var(--bg-soft); }
-    .mg-thumb img, .mg-thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .mg-thumb { position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: var(--bg-soft); }
+    .mg-thumb img, .mg-thumb video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
     .mg-badge { position: absolute; left: 6px; top: 6px; font-size: 10.5px; font-weight: 900; color: #fff; background: rgba(31,125,71,.92); border-radius: 999px; padding: 3px 8px; }
     .mg-badge.vid { background: rgba(59,42,110,.9); }
     .mg-body { padding: 8px 9px 9px; display: flex; flex-direction: column; gap: 5px; }
